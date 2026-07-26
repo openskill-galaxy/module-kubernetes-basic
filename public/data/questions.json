@@ -1,146 +1,428 @@
 [
   {
     "id": "mod-kubernetes-basic-q-1",
-    "slug": "question-course-1-2",
+    "slug": "question-1",
     "type": "single",
-    "stem": "在学习 [Kubernetes与容器编排基础] 的过程里，关于“容器的生命周期与运行控制”的核心考点，以下表述最为准确的是？",
+    "stem": "Kubernetes 中最小的可调度部署单元是？",
     "options": [
-      {
-        "key": "A",
-        "text": "在通常场景下，该机制设计能有效规避高并发阻塞，确保操作的高可用性。"
-      },
-      {
-        "key": "B",
-        "text": "该机制主要依赖外部环境变量进行硬编码注入，缺乏高并发条件下的安全锁机制。"
-      },
-      {
-        "key": "C",
-        "text": "在运行态无法进行动态横向伸缩，属于轻量单机调试环境特有的只读过渡方案。"
-      },
-      {
-        "key": "D",
-        "text": "这是一种完全淘汰的历史过渡方案，在新版本框架下会导致无法通过静态编译器校验。"
-      }
+      {"key": "A", "text": "Container（容器）"},
+      {"key": "B", "text": "Pod"},
+      {"key": "C", "text": "Deployment"},
+      {"key": "D", "text": "Node（节点）"}
     ],
-    "answer": [
-      "0"
-    ],
-    "explanation": "关于“容器的生命周期与运行控制”的正确答案为 A。解析：在 Kubernetes与容器编排基础 的设计最佳实践中，该机制不仅对运行时进行了优化，更在多核处理器并发下实现了底层的并发保护机制，属于生产环境下推荐的高性能应用模式。",
-    "tags": [
-      "Kubernetes与容器编排基础",
-      "基础考点"
-    ],
-    "difficulty": "medium",
-    "chapter": "course-1",
+    "answer": ["B"],
+    "explanation": "Pod 是 K8s 的最小调度单元，包含一个或多个共享网络命名空间和存储卷的容器——同一 Pod 内的容器共享同一个 IP，可通过 localhost 互访。容器不能被 K8s 直接调度（A 错）；Deployment 是管理 Pod 副本的上层控制器（C 错）；Node 是运行 Pod 的工作机器（D 错）。",
+    "tags": ["Pod", "核心概念"],
+    "difficulty": "easy",
+    "chapter": "mod-kubernetes-basic-c-1",
     "knowledge_points": [],
-    "estimated_time": 5
+    "estimated_time": 2
   },
   {
     "id": "mod-kubernetes-basic-q-2",
-    "slug": "question-course-1-3",
+    "slug": "question-2",
     "type": "single",
-    "stem": "在学习 [Kubernetes与容器编排基础] 的过程里，关于“日志查看与交互式终端执行”的核心考点，以下表述最为准确的是？",
+    "stem": "Deployment 声明 replicas: 3，某节点宕机导致一个 Pod 消失后，集群会发生什么？",
     "options": [
-      {
-        "key": "A",
-        "text": "在通常场景下，该机制设计能有效规避高并发阻塞，确保操作的高可用性。"
-      },
-      {
-        "key": "B",
-        "text": "该机制主要依赖外部环境变量进行硬编码注入，缺乏高并发条件下的安全锁机制。"
-      },
-      {
-        "key": "C",
-        "text": "在运行态无法进行动态横向伸缩，属于轻量单机调试环境特有的只读过渡方案。"
-      },
-      {
-        "key": "D",
-        "text": "这是一种完全淘汰的历史过渡方案，在新版本框架下会导致无法通过静态编译器校验。"
-      }
+      {"key": "A", "text": "控制器检测到实际副本数与期望不符，自动在健康节点上重建一个新 Pod"},
+      {"key": "B", "text": "必须由运维手动执行命令重建 Pod"},
+      {"key": "C", "text": "Deployment 会整体删除并重新创建全部 3 个 Pod"},
+      {"key": "D", "text": "副本数期望值自动下调为 2"}
     ],
-    "answer": [
-      "0"
-    ],
-    "explanation": "关于“日志查看与交互式终端执行”的正确答案为 A。解析：在 Kubernetes与容器编排基础 的设计最佳实践中，该机制不仅对运行时进行了优化，更在多核处理器并发下实现了底层的并发保护机制，属于生产环境下推荐的高性能应用模式。",
-    "tags": [
-      "Kubernetes与容器编排基础",
-      "基础考点"
-    ],
-    "difficulty": "medium",
-    "chapter": "course-1",
+    "answer": ["A"],
+    "explanation": "这体现了 K8s 的声明式与调谐（Reconcile）机制：用户声明期望状态（3 副本），控制器持续对比实际状态并自动补齐差额，故障自愈无需人工介入（B 错）。只会补建缺失的 Pod 而非全部重建（C 错）；期望值由用户声明，不会被系统擅自修改（D 错）。",
+    "tags": ["Deployment", "自愈"],
+    "difficulty": "easy",
+    "chapter": "mod-kubernetes-basic-c-2",
     "knowledge_points": [],
-    "estimated_time": 5
+    "estimated_time": 2
   },
   {
     "id": "mod-kubernetes-basic-q-3",
-    "slug": "question-course-2-4",
+    "slug": "question-3",
     "type": "single",
-    "stem": "在学习 [Kubernetes与容器编排基础] 的过程里，关于“Dockerfile 指令深入解析”的核心考点，以下表述最为准确的是？",
+    "stem": "Pod 的 IP 会随重建而变化，Kubernetes 用什么对象为一组 Pod 提供稳定的访问入口和负载均衡？",
     "options": [
-      {
-        "key": "A",
-        "text": "在通常场景下，该机制设计能有效规避高并发阻塞，确保操作的高可用性。"
-      },
-      {
-        "key": "B",
-        "text": "该机制主要依赖外部环境变量进行硬编码注入，缺乏高并发条件下的安全锁机制。"
-      },
-      {
-        "key": "C",
-        "text": "在运行态无法进行动态横向伸缩，属于轻量单机调试环境特有的只读过渡方案。"
-      },
-      {
-        "key": "D",
-        "text": "这是一种完全淘汰的历史过渡方案，在新版本框架下会导致无法通过静态编译器校验。"
-      }
+      {"key": "A", "text": "Service"},
+      {"key": "B", "text": "ConfigMap"},
+      {"key": "C", "text": "Namespace"},
+      {"key": "D", "text": "PersistentVolume"}
     ],
-    "answer": [
-      "0"
-    ],
-    "explanation": "关于“Dockerfile 指令深入解析”的正确答案为 A。解析：在 Kubernetes与容器编排基础 的设计最佳实践中，该机制不仅对运行时进行了优化，更在多核处理器并发下实现了底层的并发保护机制，属于生产环境下推荐的高性能应用模式。",
-    "tags": [
-      "Kubernetes与容器编排基础",
-      "基础考点"
-    ],
-    "difficulty": "medium",
-    "chapter": "course-2",
+    "answer": ["A"],
+    "explanation": "Service 通过 label selector 关联一组 Pod，提供固定的 ClusterIP 和 DNS 名称，流量在健康的后端 Pod 间负载均衡；Pod 重建换 IP 不影响调用方。ConfigMap 存配置（B），Namespace 做资源分组隔离（C），PV 提供持久化存储（D），都与服务发现无关。",
+    "tags": ["Service", "服务发现"],
+    "difficulty": "easy",
+    "chapter": "mod-kubernetes-basic-c-1",
     "knowledge_points": [],
-    "estimated_time": 5
+    "estimated_time": 2
   },
   {
     "id": "mod-kubernetes-basic-q-4",
-    "slug": "question-course-2-5",
+    "slug": "question-4",
     "type": "single",
-    "stem": "在学习 [Kubernetes与容器编排基础] 的过程里，关于“多阶段构建 (Multi-stage) 最佳实践”的核心考点，以下表述最为准确的是？",
+    "stem": "要让集群外部用户通过节点端口访问 Service，应把 Service 的 type 设置为？",
     "options": [
-      {
-        "key": "A",
-        "text": "在通常场景下，该机制设计能有效规避高并发阻塞，确保操作的高可用性。"
-      },
-      {
-        "key": "B",
-        "text": "该机制主要依赖外部环境变量进行硬编码注入，缺乏高并发条件下的安全锁机制。"
-      },
-      {
-        "key": "C",
-        "text": "在运行态无法进行动态横向伸缩，属于轻量单机调试环境特有的只读过渡方案。"
-      },
-      {
-        "key": "D",
-        "text": "这是一种完全淘汰的历史过渡方案，在新版本框架下会导致无法通过静态编译器校验。"
-      }
+      {"key": "A", "text": "ClusterIP"},
+      {"key": "B", "text": "NodePort"},
+      {"key": "C", "text": "ExternalName"},
+      {"key": "D", "text": "Headless"}
     ],
-    "answer": [
-      "0"
-    ],
-    "explanation": "关于“多阶段构建 (Multi-stage) 最佳实践”的正确答案为 A。解析：在 Kubernetes与容器编排基础 的设计最佳实践中，该机制不仅对运行时进行了优化，更在多核处理器并发下实现了底层的并发保护机制，属于生产环境下推荐的高性能应用模式。",
-    "tags": [
-      "Kubernetes与容器编排基础",
-      "基础考点"
-    ],
+    "answer": ["B"],
+    "explanation": "NodePort 在每个节点上开放一个端口（默认 30000-32767），外部通过 节点IP:NodePort 访问服务。ClusterIP 是默认类型，只能集群内访问（A 错）；ExternalName 只是把 Service 映射为一个外部 DNS 名（C 错）；Headless（clusterIP: None）用于直接返回 Pod IP 列表，常配合 StatefulSet 使用（D 错）。生产环境对外暴露通常再前置 LoadBalancer 或 Ingress。",
+    "tags": ["Service", "网络"],
     "difficulty": "medium",
-    "chapter": "course-2",
+    "chapter": "mod-kubernetes-basic-c-2",
     "knowledge_points": [],
-    "estimated_time": 5
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-kubernetes-basic-q-5",
+    "slug": "question-5",
+    "type": "single",
+    "stem": "kubectl 查看 Pod 反复重启的原因时，下列哪个命令组合最有效？",
+    "options": [
+      {"key": "A", "text": "kubectl describe pod <pod> 看事件 + kubectl logs <pod> --previous 看上一次崩溃前的日志"},
+      {"key": "B", "text": "kubectl delete pod <pod> 后观察它是否还重启"},
+      {"key": "C", "text": "kubectl scale --replicas=0 直接把副本缩到零"},
+      {"key": "D", "text": "kubectl cordon <node> 封锁节点"}
+    ],
+    "answer": ["A"],
+    "explanation": "describe 展示 Pod 的 Events（镜像拉取失败、探针失败、OOMKilled 等）和容器状态/退出码；logs --previous 查看崩溃前那个容器实例的日志，这两条是排查 CrashLoopBackOff 的标准手段。删除 Pod 只是让控制器重建，不解释原因（B 错）；缩容到零是掩盖问题（C 错）；cordon 只影响调度与本问题无关（D 错）。",
+    "tags": ["kubectl", "排查"],
+    "difficulty": "medium",
+    "chapter": "mod-kubernetes-basic-c-1",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-kubernetes-basic-q-6",
+    "slug": "question-6",
+    "type": "single",
+    "stem": "Pod 状态显示 CrashLoopBackOff，其含义是？",
+    "options": [
+      {"key": "A", "text": "容器反复崩溃退出，kubelet 以指数退避的间隔不断尝试重启"},
+      {"key": "B", "text": "镜像名称错误导致镜像无法拉取"},
+      {"key": "C", "text": "Pod 因节点资源不足而无法被调度"},
+      {"key": "D", "text": "Pod 正在正常滚动升级中"}
+    ],
+    "answer": ["A"],
+    "explanation": "CrashLoopBackOff 表示容器启动后很快退出，kubelet 按 10s、20s、40s…指数退避重启，常见原因是应用启动报错、配置缺失、依赖不可达或 OOM。镜像拉取失败显示 ImagePullBackOff/ErrImagePull（B 错）；调度失败停在 Pending（C 错）；滚动升级中 Pod 状态是 ContainerCreating/Running 的正常流转（D 错）。",
+    "tags": ["排查", "Pod状态"],
+    "difficulty": "easy",
+    "chapter": "mod-kubernetes-basic-c-2",
+    "knowledge_points": [],
+    "estimated_time": 2
+  },
+  {
+    "id": "mod-kubernetes-basic-q-7",
+    "slug": "question-7",
+    "type": "single",
+    "stem": "存放数据库密码等敏感信息，且希望以环境变量或卷的形式注入 Pod，应优先使用哪种资源对象？",
+    "options": [
+      {"key": "A", "text": "Secret"},
+      {"key": "B", "text": "ConfigMap"},
+      {"key": "C", "text": "Annotation"},
+      {"key": "D", "text": "直接写入镜像的环境变量层"}
+    ],
+    "answer": ["A"],
+    "explanation": "Secret 专为敏感数据设计，默认 base64 编码存储，可配置 etcd 静态加密、独立 RBAC 权限控制，支持 env 和 volume 注入。ConfigMap 面向非敏感配置，内容明文可见（B 错）；Annotation 是元数据注释，不用于注入配置（C 错）；写进镜像意味着任何能拉镜像的人都能拿到密码，且改密码要重新构建（D 错）。",
+    "tags": ["Secret", "配置管理"],
+    "difficulty": "easy",
+    "chapter": "mod-kubernetes-basic-c-1",
+    "knowledge_points": [],
+    "estimated_time": 2
+  },
+  {
+    "id": "mod-kubernetes-basic-q-8",
+    "slug": "question-8",
+    "type": "single",
+    "stem": "关于存活探针（livenessProbe）与就绪探针（readinessProbe）的区别，正确的是？",
+    "options": [
+      {"key": "A", "text": "存活探针失败会重启容器；就绪探针失败只把 Pod 从 Service 端点中摘除，不重启"},
+      {"key": "B", "text": "两种探针失败都会立即删除并重建 Pod"},
+      {"key": "C", "text": "就绪探针失败会重启容器，存活探针失败只摘除流量"},
+      {"key": "D", "text": "两种探针只能配置 HTTP 方式检查"}
+    ],
+    "answer": ["A"],
+    "explanation": "liveness 判断“进程是否还活着”，失败则 kubelet 按重启策略重启容器；readiness 判断“能否接收流量”，失败则从 Service Endpoints 摘除，恢复后自动加回，适合启动预热、依赖暂时不可用等场景。C 恰好说反；两者都支持 httpGet、tcpSocket、exec、grpc 四种检查方式（D 错）。还有 startupProbe 用于保护慢启动应用。",
+    "tags": ["健康检查", "探针"],
+    "difficulty": "medium",
+    "chapter": "mod-kubernetes-basic-c-2",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-kubernetes-basic-q-9",
+    "slug": "question-9",
+    "type": "single",
+    "stem": "Kubernetes 控制平面中，唯一直接读写 etcd、并作为所有组件交互枢纽的是？",
+    "options": [
+      {"key": "A", "text": "kube-apiserver"},
+      {"key": "B", "text": "kube-scheduler"},
+      {"key": "C", "text": "kubelet"},
+      {"key": "D", "text": "kube-proxy"}
+    ],
+    "answer": ["A"],
+    "explanation": "kube-apiserver 是集群的统一入口：kubectl、controller-manager、scheduler、kubelet 都通过它读写集群状态，只有它直接访问 etcd。scheduler 只负责为 Pod 选节点（B 错）；kubelet 是节点上的代理，管理本节点容器（C 错）；kube-proxy 维护 Service 的转发规则（D 错）。",
+    "tags": ["架构", "控制平面"],
+    "difficulty": "medium",
+    "chapter": "mod-kubernetes-basic-c-1",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-kubernetes-basic-q-10",
+    "slug": "question-10",
+    "type": "single",
+    "stem": "Deployment 滚动更新（RollingUpdate）策略的行为是？",
+    "options": [
+      {"key": "A", "text": "按 maxSurge/maxUnavailable 控制节奏，逐步用新版本 Pod 替换旧版本，期间服务不中断"},
+      {"key": "B", "text": "先删除全部旧 Pod，再一次性创建全部新 Pod"},
+      {"key": "C", "text": "新旧版本永久各保留一半流量"},
+      {"key": "D", "text": "只更新 Pod 的标签而不重建容器"}
+    ],
+    "answer": ["A"],
+    "explanation": "RollingUpdate 分批替换：maxSurge 控制可临时超出期望副本数多少、maxUnavailable 控制最多几个不可用，新 Pod 就绪后再逐步终止旧 Pod，实现不停机发布，配合 kubectl rollout undo 可快速回滚。先删后建是 Recreate 策略（B 错）；各留一半是金丝雀/蓝绿的人为流量策略而非滚动更新的默认行为（C 错）；镜像变更必然重建 Pod（D 错）。",
+    "tags": ["Deployment", "滚动更新"],
+    "difficulty": "medium",
+    "chapter": "mod-kubernetes-basic-c-2",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-kubernetes-basic-q-11",
+    "slug": "question-11",
+    "type": "single",
+    "stem": "以 HTTP/HTTPS 方式对外暴露多个服务，并支持按域名和路径路由、统一配置 TLS 证书，应使用哪种资源？",
+    "options": [
+      {"key": "A", "text": "Ingress（配合 Ingress Controller）"},
+      {"key": "B", "text": "为每个服务分别创建 NodePort"},
+      {"key": "C", "text": "HostPath 卷"},
+      {"key": "D", "text": "DaemonSet"}
+    ],
+    "answer": ["A"],
+    "explanation": "Ingress 定义七层路由规则（host、path 到后端 Service 的映射、TLS 配置），由 Nginx Ingress Controller、Traefik 等具体实现承接流量，多个服务共享一个入口 IP。每服务一个 NodePort 端口分散、无域名路由能力（B 错）；HostPath 是存储卷（C 错）；DaemonSet 是每节点跑一个 Pod 的工作负载控制器（D 错）。",
+    "tags": ["Ingress", "网络"],
+    "difficulty": "medium",
+    "chapter": "mod-kubernetes-basic-c-1",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-kubernetes-basic-q-12",
+    "slug": "question-12",
+    "type": "single",
+    "stem": "关于资源的 requests 与 limits，说法正确的是？",
+    "options": [
+      {"key": "A", "text": "requests 是调度依据（保证量），limits 是运行上限；内存超 limit 会被 OOMKill，CPU 超 limit 会被限流"},
+      {"key": "B", "text": "requests 必须等于 limits，否则 Pod 无法创建"},
+      {"key": "C", "text": "CPU 使用超过 limit 时容器会被立即杀死"},
+      {"key": "D", "text": "不设置 requests 时调度器会拒绝调度该 Pod"}
+    ],
+    "answer": ["A"],
+    "explanation": "调度器按 requests 找有足够可分配资源的节点；运行时 limits 封顶：内存是不可压缩资源，超限触发 OOMKill；CPU 是可压缩资源，超限只被 throttle 限流不杀进程（C 错）。requests 与 limits 相等只是 Guaranteed QoS 的条件而非强制（B 错）；不设 requests 默认为 0/继承 LimitRange，仍可调度，只是稳定性差（D 错）。",
+    "tags": ["资源管理", "QoS"],
+    "difficulty": "hard",
+    "chapter": "mod-kubernetes-basic-c-2",
+    "knowledge_points": [],
+    "estimated_time": 4
+  },
+  {
+    "id": "mod-kubernetes-basic-q-13",
+    "slug": "question-13",
+    "type": "single",
+    "stem": "MySQL 这类需要稳定网络标识、固定存储且按顺序启动的有状态应用，最适合的工作负载控制器是？",
+    "options": [
+      {"key": "A", "text": "StatefulSet"},
+      {"key": "B", "text": "Deployment"},
+      {"key": "C", "text": "Job"},
+      {"key": "D", "text": "ReplicaSet"}
+    ],
+    "answer": ["A"],
+    "explanation": "StatefulSet 为每个 Pod 提供稳定的序号名称（mysql-0、mysql-1）、稳定的 DNS 记录（配合 Headless Service）和绑定的独立 PVC，Pod 重建后名称与存储不变，支持有序部署与扩缩容。Deployment/ReplicaSet 的 Pod 无固定身份、共享不了每实例独立存储语义（B、D 错）；Job 用于一次性任务（C 错）。",
+    "tags": ["StatefulSet", "有状态应用"],
+    "difficulty": "medium",
+    "chapter": "mod-kubernetes-basic-c-1",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-kubernetes-basic-q-14",
+    "slug": "question-14",
+    "type": "single",
+    "stem": "关于 Helm 的定位，最准确的描述是？",
+    "options": [
+      {"key": "A", "text": "Kubernetes 的包管理器：把一组资源清单模板化为 Chart，支持参数化安装、升级和回滚"},
+      {"key": "B", "text": "替代 kubelet 的节点代理"},
+      {"key": "C", "text": "容器镜像的构建工具"},
+      {"key": "D", "text": "集群节点的操作系统"}
+    ],
+    "answer": ["A"],
+    "explanation": "Helm Chart 把 Deployment、Service、Ingress 等一整套 YAML 用 Go 模板参数化（values.yaml 提供变量），helm install/upgrade/rollback 管理发布版本，一条命令即可部署 Redis、Prometheus 等复杂应用栈。它不参与节点管理（B 错）、不构建镜像（C 错）、更不是操作系统（D 错）。",
+    "tags": ["Helm"],
+    "difficulty": "easy",
+    "chapter": "mod-kubernetes-basic-c-2",
+    "knowledge_points": [],
+    "estimated_time": 2
+  },
+  {
+    "id": "mod-kubernetes-basic-q-15",
+    "slug": "question-15",
+    "type": "multiple",
+    "stem": "Pod 长时间处于 Pending 状态，可能的原因有哪些？",
+    "options": [
+      {"key": "A", "text": "所有节点的可分配 CPU/内存不足以满足 Pod 的 requests"},
+      {"key": "B", "text": "Pod 的 nodeSelector/亲和性规则没有任何节点能匹配"},
+      {"key": "C", "text": "PVC 无法绑定到可用的 PV，卷未就绪"},
+      {"key": "D", "text": "容器内应用启动后立即崩溃退出"}
+    ],
+    "answer": ["A", "B", "C"],
+    "explanation": "Pending 表示 Pod 还没被成功调度或依赖条件未就绪：资源不足（A）、调度约束无法满足如 nodeSelector、taint 未容忍（B）、存储卷未绑定（C）都是典型原因，kubectl describe pod 的 Events 会给出具体信息。应用崩溃发生在调度成功、容器启动之后，表现为 CrashLoopBackOff 而不是 Pending（D 错）。",
+    "tags": ["排查", "调度"],
+    "difficulty": "hard",
+    "chapter": "mod-kubernetes-basic-c-1",
+    "knowledge_points": [],
+    "estimated_time": 4
+  },
+  {
+    "id": "mod-kubernetes-basic-q-16",
+    "slug": "question-16",
+    "type": "multiple",
+    "stem": "关于 Kubernetes 中的存储对象，下列说法正确的有哪些？",
+    "options": [
+      {"key": "A", "text": "PV（PersistentVolume）是集群级的存储资源，PVC 是用户对存储的申请"},
+      {"key": "B", "text": "StorageClass 支持动态供给：PVC 创建时自动创建符合要求的 PV"},
+      {"key": "C", "text": "emptyDir 卷的生命周期与 Pod 相同，Pod 删除后数据丢失"},
+      {"key": "D", "text": "PVC 删除后其绑定的 PV 中的数据在任何回收策略下都会被永久保留"}
+    ],
+    "answer": ["A", "B", "C"],
+    "explanation": "PV/PVC 是供给与消费的解耦：管理员或 StorageClass 提供 PV，应用用 PVC 声明容量和访问模式来绑定（A 对）；StorageClass + provisioner 实现按需动态建卷，是云环境标准做法（B 对）；emptyDir 是 Pod 级临时卷，适合缓存和容器间共享临时数据（C 对）。PV 的回收策略有 Retain（保留）和 Delete（随 PVC 删除），Delete 策略下数据会被清除，D 错。",
+    "tags": ["存储", "PV/PVC"],
+    "difficulty": "medium",
+    "chapter": "mod-kubernetes-basic-c-2",
+    "knowledge_points": [],
+    "estimated_time": 4
+  },
+  {
+    "id": "mod-kubernetes-basic-q-17",
+    "slug": "question-17",
+    "type": "multiple",
+    "stem": "关于 Namespace 的作用与特性，下列说法正确的有哪些？",
+    "options": [
+      {"key": "A", "text": "可以把同一集群划分成多个虚拟隔离空间，供不同团队/环境使用"},
+      {"key": "B", "text": "可以在 Namespace 级别用 ResourceQuota 限制资源总量"},
+      {"key": "C", "text": "RBAC 授权可以按 Namespace 粒度控制访问权限"},
+      {"key": "D", "text": "不同 Namespace 的 Pod 网络默认完全无法互通"}
+    ],
+    "answer": ["A", "B", "C"],
+    "explanation": "Namespace 提供名称隔离与管理边界：多团队/多环境共享集群（A 对）、ResourceQuota/LimitRange 控制配额（B 对）、RBAC 的 Role/RoleBinding 就是 Namespace 作用域的授权（C 对）。但 K8s 网络模型默认所有 Pod 跨 Namespace 可直接互通，隔离流量需要 NetworkPolicy 显式限制（D 错）。跨空间访问服务可用 svc.namespace.svc.cluster.local 形式的 DNS。",
+    "tags": ["Namespace", "多租户"],
+    "difficulty": "medium",
+    "chapter": "mod-kubernetes-basic-c-1",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-kubernetes-basic-q-18",
+    "slug": "question-18",
+    "type": "multiple",
+    "stem": "下列 kubectl 命令与用途的对应关系，正确的有哪些？",
+    "options": [
+      {"key": "A", "text": "kubectl apply -f app.yaml —— 声明式创建或更新资源"},
+      {"key": "B", "text": "kubectl get pods -o wide —— 查看 Pod 列表及所在节点、IP 等详细信息"},
+      {"key": "C", "text": "kubectl exec -it <pod> -- sh —— 进入 Pod 容器执行交互式命令"},
+      {"key": "D", "text": "kubectl rollout undo deployment/<name> —— 删除整个 Deployment 及其 Pod"}
+    ],
+    "answer": ["A", "B", "C"],
+    "explanation": "apply 按清单文件调谐资源到期望状态，可重复执行（A 对）；get -o wide 附加显示节点、Pod IP 等列（B 对）；exec -it 进入容器排查是日常操作（C 对）。rollout undo 是把 Deployment 回滚到上一个版本（修订历史由 ReplicaSet 保留），并不删除资源——删除用 kubectl delete（D 错）。",
+    "tags": ["kubectl"],
+    "difficulty": "easy",
+    "chapter": "mod-kubernetes-basic-c-2",
+    "knowledge_points": [],
+    "estimated_time": 3
+  },
+  {
+    "id": "mod-kubernetes-basic-q-19",
+    "slug": "question-19",
+    "type": "judge",
+    "stem": "同一个 Pod 内的多个容器共享同一个网络命名空间，可以通过 localhost 加端口互相访问。",
+    "options": [],
+    "answer": ["T"],
+    "explanation": "正确。Pod 内所有容器共享网络命名空间（同一 IP、同一端口空间）和可挂载相同的卷，这正是 Sidecar 模式的基础——如日志收集、服务网格代理（Envoy）与主容器通过 localhost 通信。也因此同 Pod 内两个容器不能监听同一端口。",
+    "tags": ["Pod", "网络"],
+    "difficulty": "easy",
+    "chapter": "mod-kubernetes-basic-c-1",
+    "knowledge_points": [],
+    "estimated_time": 1
+  },
+  {
+    "id": "mod-kubernetes-basic-q-20",
+    "slug": "question-20",
+    "type": "judge",
+    "stem": "在生产环境的 Deployment 清单中，镜像标签使用 latest 是推荐的最佳实践，因为它总能自动获得最新功能。",
+    "options": [],
+    "answer": ["F"],
+    "explanation": "错误。latest 标签内容会漂移：同一标签在不同时间指向不同镜像，导致不可复现的部署、无法精确回滚，且 imagePullPolicy 缓存行为可能让各节点运行不同版本。最佳实践是使用不可变的语义化版本号或镜像 digest（如 app:1.4.2 或 @sha256:...），由 CI/CD 显式推进版本。",
+    "tags": ["镜像管理", "最佳实践"],
+    "difficulty": "easy",
+    "chapter": "mod-kubernetes-basic-c-2",
+    "knowledge_points": [],
+    "estimated_time": 2
+  },
+  {
+    "id": "mod-kubernetes-basic-q-21",
+    "slug": "question-21",
+    "type": "judge",
+    "stem": "kubectl scale deployment web --replicas=5 可以把名为 web 的 Deployment 副本数调整为 5。",
+    "options": [],
+    "answer": ["T"],
+    "explanation": "正确。scale 子命令直接修改副本数期望值，控制器随即增删 Pod 达成新状态。不过命令式修改会与 Git 中的清单产生漂移，正式环境更推荐改 YAML 后 kubectl apply，或使用 HPA（HorizontalPodAutoscaler）按 CPU/内存/自定义指标自动伸缩。",
+    "tags": ["kubectl", "扩缩容"],
+    "difficulty": "easy",
+    "chapter": "mod-kubernetes-basic-c-1",
+    "knowledge_points": [],
+    "estimated_time": 1
+  },
+  {
+    "id": "mod-kubernetes-basic-q-22",
+    "slug": "question-22",
+    "type": "judge",
+    "stem": "Secret 对象中的数据默认只是 base64 编码而非加密，拿到内容即可直接解码还原明文。",
+    "options": [],
+    "answer": ["T"],
+    "explanation": "正确。base64 是编码不是加密，echo xxx | base64 -d 即可还原。因此要真正保护 Secret 需要额外措施：开启 etcd 静态加密（EncryptionConfiguration）、用 RBAC 严控 get secret 权限、避免把 Secret 明文提交进 Git（可用 Sealed Secrets、SOPS、外部密管系统如 Vault）。",
+    "tags": ["Secret", "安全"],
+    "difficulty": "medium",
+    "chapter": "mod-kubernetes-basic-c-2",
+    "knowledge_points": [],
+    "estimated_time": 2
+  },
+  {
+    "id": "mod-kubernetes-basic-q-23",
+    "slug": "question-23",
+    "type": "short",
+    "stem": "Kubernetes 中需要在每个（或指定的每个）节点上都恰好运行一个 Pod 副本的工作负载控制器叫什么？（常用于日志采集、节点监控代理）",
+    "options": [],
+    "answer": ["DaemonSet|daemonset|守护进程集"],
+    "explanation": "答案是 DaemonSet。它保证每个符合条件的节点上运行且仅运行一个该 Pod 副本，新节点加入集群时自动补齐，典型用途包括日志采集器（Fluent Bit/Filebeat）、监控代理（node-exporter）、网络插件（Calico/Flannel）和存储守护进程。",
+    "tags": ["DaemonSet", "工作负载"],
+    "difficulty": "medium",
+    "chapter": "mod-kubernetes-basic-c-1",
+    "knowledge_points": [],
+    "estimated_time": 2
+  },
+  {
+    "id": "mod-kubernetes-basic-q-24",
+    "slug": "question-24",
+    "type": "short",
+    "stem": "Kubernetes 根据 CPU、内存等指标自动调整 Deployment 副本数量的内置自动扩缩容机制，其英文缩写是什么？",
+    "options": [],
+    "answer": ["HPA|hpa|HorizontalPodAutoscaler|Horizontal Pod Autoscaler|水平Pod自动扩缩容"],
+    "explanation": "答案是 HPA（HorizontalPodAutoscaler，水平 Pod 自动扩缩器）。它依赖 metrics-server 或自定义指标源，按目标利用率（如 CPU 60%）周期性计算所需副本数并调整工作负载的 replicas。与之相对：VPA 垂直调整单 Pod 的资源配额，Cluster Autoscaler 则伸缩节点数量。",
+    "tags": ["HPA", "弹性伸缩"],
+    "difficulty": "medium",
+    "chapter": "mod-kubernetes-basic-c-2",
+    "knowledge_points": [],
+    "estimated_time": 2
   }
 ]

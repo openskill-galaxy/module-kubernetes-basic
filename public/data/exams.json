@@ -1,28 +1,62 @@
 [
   {
     "id": "mod-kubernetes-basic-exam-1",
-    "slug": "final-exam",
-    "title": "Kubernetes与容器编排基础 核心期末综合自测",
-    "summary": "全面检验您对 Kubernetes与容器编排基础 所有阶段知识体系的掌握程度。",
+    "slug": "basic-exam",
+    "title": "Kubernetes 基础入门测评",
+    "summary": "覆盖 Pod、Deployment、Service 等核心对象与 kubectl 基本操作的入门测试。",
     "difficulty": "easy",
     "questionIds": [
       "mod-kubernetes-basic-q-1",
       "mod-kubernetes-basic-q-2",
       "mod-kubernetes-basic-q-3",
-      "mod-kubernetes-basic-q-4"
+      "mod-kubernetes-basic-q-6",
+      "mod-kubernetes-basic-q-7",
+      "mod-kubernetes-basic-q-14",
+      "mod-kubernetes-basic-q-18",
+      "mod-kubernetes-basic-q-19",
+      "mod-kubernetes-basic-q-21"
     ],
-    "timeLimitMinutes": 60,
+    "timeLimitMinutes": 15,
     "passingScore": 60
   },
   {
     "id": "mod-kubernetes-basic-exam-2",
-    "slug": "basic-exam",
-    "title": "Kubernetes与容器编排基础 基础概念快速评估",
-    "summary": "针对核心基础概念的摸底评估，题目精炼。",
-    "difficulty": "easy",
+    "slug": "advanced-exam",
+    "title": "Kubernetes 进阶强化测评",
+    "summary": "聚焦探针、滚动更新、Ingress、StatefulSet 与 Namespace 治理等进阶考点。",
+    "difficulty": "medium",
     "questionIds": [
-      "mod-kubernetes-basic-q-1",
-      "mod-kubernetes-basic-q-2"
+      "mod-kubernetes-basic-q-4",
+      "mod-kubernetes-basic-q-5",
+      "mod-kubernetes-basic-q-8",
+      "mod-kubernetes-basic-q-9",
+      "mod-kubernetes-basic-q-10",
+      "mod-kubernetes-basic-q-11",
+      "mod-kubernetes-basic-q-13",
+      "mod-kubernetes-basic-q-17",
+      "mod-kubernetes-basic-q-20",
+      "mod-kubernetes-basic-q-23"
+    ],
+    "timeLimitMinutes": 25,
+    "passingScore": 60
+  },
+  {
+    "id": "mod-kubernetes-basic-exam-3",
+    "slug": "comprehensive-exam",
+    "title": "Kubernetes 综合模拟考试",
+    "summary": "综合资源管理、Pending/CrashLoop 排查、存储体系与安全实践等难点的全真模拟。",
+    "difficulty": "hard",
+    "questionIds": [
+      "mod-kubernetes-basic-q-5",
+      "mod-kubernetes-basic-q-8",
+      "mod-kubernetes-basic-q-10",
+      "mod-kubernetes-basic-q-12",
+      "mod-kubernetes-basic-q-13",
+      "mod-kubernetes-basic-q-15",
+      "mod-kubernetes-basic-q-16",
+      "mod-kubernetes-basic-q-17",
+      "mod-kubernetes-basic-q-22",
+      "mod-kubernetes-basic-q-24"
     ],
     "timeLimitMinutes": 30,
     "passingScore": 60

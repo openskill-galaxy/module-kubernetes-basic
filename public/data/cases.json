@@ -5,11 +5,7 @@
     "description": "通过部署Nginx掌握K8s",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "k8-q-000633",
-      "k8-q-001632",
-      "k8-q-003624"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "部署Nginx"
     ],
@@ -29,11 +25,7 @@
     "description": "通过创建Pod掌握K8s",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "k8-q-002414",
-      "k8-q-002557",
-      "k8-q-001523"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "创建Pod"
     ],
@@ -53,11 +45,7 @@
     "description": "通过创建Deployment掌握K8s",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "k8-q-001468",
-      "k8-q-002499",
-      "k8-q-001304"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "创建Deployment"
     ],
@@ -77,11 +65,7 @@
     "description": "通过滚动更新掌握K8s",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "k8-q-000772",
-      "k8-q-001054",
-      "k8-q-001354"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "滚动更新"
     ],
@@ -101,11 +85,7 @@
     "description": "通过回滚掌握K8s",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "k8-q-002014",
-      "k8-q-000877",
-      "k8-q-000061"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "回滚"
     ],
@@ -125,11 +105,7 @@
     "description": "通过暴露Service掌握K8s",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "k8-q-003224",
-      "k8-q-000152",
-      "k8-q-001888"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "暴露Service"
     ],
@@ -149,11 +125,7 @@
     "description": "通过配置Ingress掌握K8s",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "k8-q-003111",
-      "k8-q-003163",
-      "k8-q-002488"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "配置Ingress"
     ],
@@ -173,11 +145,7 @@
     "description": "通过ConfigMap掌握K8s",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "k8-q-002568",
-      "k8-q-003228",
-      "k8-q-000625"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "ConfigMap"
     ],
@@ -197,11 +165,7 @@
     "description": "通过Secret掌握K8s",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "k8-q-000311",
-      "k8-q-002376",
-      "k8-q-000684"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Secret"
     ],
@@ -221,11 +185,7 @@
     "description": "通过Volume挂载掌握K8s",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "k8-q-001347",
-      "k8-q-000679",
-      "k8-q-001117"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Volume挂载"
     ],
@@ -245,11 +205,7 @@
     "description": "通过PVC持久化掌握K8s",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "k8-q-001012",
-      "k8-q-000738",
-      "k8-q-000098"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "PVC持久化"
     ],
@@ -269,11 +225,7 @@
     "description": "通过Namespace隔离掌握K8s",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "k8-q-000914",
-      "k8-q-001351",
-      "k8-q-001243"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Namespace隔离"
     ],
@@ -293,11 +245,7 @@
     "description": "通过Label查询掌握K8s",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "k8-q-000027",
-      "k8-q-002935",
-      "k8-q-001948"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Label查询"
     ],
@@ -317,11 +265,7 @@
     "description": "通过资源限制掌握K8s",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "k8-q-001211",
-      "k8-q-003418",
-      "k8-q-002689"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "资源限制"
     ],
@@ -341,11 +285,7 @@
     "description": "通过健康检查掌握K8s",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "k8-q-002076",
-      "k8-q-001573",
-      "k8-q-003113"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "健康检查"
     ],
@@ -365,11 +305,7 @@
     "description": "通过HPA入门掌握K8s",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "k8-q-001281",
-      "k8-q-002023",
-      "k8-q-001980"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "HPA入门"
     ],
@@ -389,11 +325,7 @@
     "description": "通过Helm部署掌握K8s",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "k8-q-001314",
-      "k8-q-003373",
-      "k8-q-003428"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Helm部署"
     ],
@@ -413,11 +345,7 @@
     "description": "通过日志排错掌握K8s",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "k8-q-002425",
-      "k8-q-001069",
-      "k8-q-003587"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "日志排错"
     ],
@@ -437,11 +365,7 @@
     "description": "通过Pod禁止掌握K8s",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "k8-q-001044",
-      "k8-q-000384",
-      "k8-q-000114"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Pod禁止"
     ],
@@ -461,11 +385,7 @@
     "description": "通过CrashLoopBackOff掌握K8s",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "k8-q-003596",
-      "k8-q-002739",
-      "k8-q-000679"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "CrashLoopBackOff"
     ],
@@ -485,11 +405,7 @@
     "description": "通过ImagePullBackOff掌握K8s",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "k8-q-000306",
-      "k8-q-003410",
-      "k8-q-002906"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "ImagePullBackOff"
     ],
@@ -509,11 +425,7 @@
     "description": "通过K8s面试掌握K8s",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "k8-q-000995",
-      "k8-q-001755",
-      "k8-q-003605"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "K8s面试"
     ],
@@ -533,11 +445,7 @@
     "description": "通过部署Nginx掌握K8s",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "k8-q-001617",
-      "k8-q-003322",
-      "k8-q-002939"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "部署Nginx"
     ],
@@ -557,11 +465,7 @@
     "description": "通过创建Pod掌握K8s",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "k8-q-002472",
-      "k8-q-001745",
-      "k8-q-002538"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "创建Pod"
     ],
@@ -581,11 +485,7 @@
     "description": "通过创建Deployment掌握K8s",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "k8-q-003252",
-      "k8-q-002464",
-      "k8-q-001569"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "创建Deployment"
     ],
@@ -605,11 +505,7 @@
     "description": "通过滚动更新掌握K8s",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "k8-q-001971",
-      "k8-q-002414",
-      "k8-q-002957"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "滚动更新"
     ],
@@ -629,11 +525,7 @@
     "description": "通过回滚掌握K8s",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "k8-q-000887",
-      "k8-q-002551",
-      "k8-q-002690"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "回滚"
     ],
@@ -653,11 +545,7 @@
     "description": "通过暴露Service掌握K8s",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "k8-q-000058",
-      "k8-q-000693",
-      "k8-q-001428"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "暴露Service"
     ],
@@ -677,11 +565,7 @@
     "description": "通过配置Ingress掌握K8s",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "k8-q-002621",
-      "k8-q-002573",
-      "k8-q-001505"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "配置Ingress"
     ],
@@ -701,11 +585,7 @@
     "description": "通过ConfigMap掌握K8s",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "k8-q-002851",
-      "k8-q-000597",
-      "k8-q-001132"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "ConfigMap"
     ],
@@ -725,11 +605,7 @@
     "description": "通过Secret掌握K8s",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "k8-q-001841",
-      "k8-q-000137",
-      "k8-q-000177"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Secret"
     ],
@@ -749,11 +625,7 @@
     "description": "通过Volume挂载掌握K8s",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "k8-q-003036",
-      "k8-q-001075",
-      "k8-q-003600"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Volume挂载"
     ],
@@ -773,11 +645,7 @@
     "description": "通过PVC持久化掌握K8s",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "k8-q-003104",
-      "k8-q-001958",
-      "k8-q-002763"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "PVC持久化"
     ],
@@ -797,11 +665,7 @@
     "description": "通过Namespace隔离掌握K8s",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "k8-q-000772",
-      "k8-q-000275",
-      "k8-q-001414"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Namespace隔离"
     ],
@@ -821,11 +685,7 @@
     "description": "通过Label查询掌握K8s",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "k8-q-002921",
-      "k8-q-000762",
-      "k8-q-000198"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Label查询"
     ],
@@ -845,11 +705,7 @@
     "description": "通过资源限制掌握K8s",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "k8-q-002817",
-      "k8-q-001677",
-      "k8-q-000432"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "资源限制"
     ],
@@ -869,11 +725,7 @@
     "description": "通过健康检查掌握K8s",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "k8-q-002238",
-      "k8-q-002468",
-      "k8-q-000358"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "健康检查"
     ],
@@ -893,11 +745,7 @@
     "description": "通过HPA入门掌握K8s",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "k8-q-001157",
-      "k8-q-003593",
-      "k8-q-002418"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "HPA入门"
     ],
@@ -917,11 +765,7 @@
     "description": "通过Helm部署掌握K8s",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "k8-q-003046",
-      "k8-q-000020",
-      "k8-q-002320"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Helm部署"
     ],
@@ -941,11 +785,7 @@
     "description": "通过日志排错掌握K8s",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "k8-q-000273",
-      "k8-q-002285",
-      "k8-q-002911"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "日志排错"
     ],
@@ -965,11 +805,7 @@
     "description": "通过Pod禁止掌握K8s",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "k8-q-000827",
-      "k8-q-001631",
-      "k8-q-002350"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Pod禁止"
     ],
@@ -989,11 +825,7 @@
     "description": "通过CrashLoopBackOff掌握K8s",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "k8-q-000603",
-      "k8-q-003540",
-      "k8-q-003574"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "CrashLoopBackOff"
     ],
@@ -1013,11 +845,7 @@
     "description": "通过ImagePullBackOff掌握K8s",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "k8-q-000370",
-      "k8-q-001037",
-      "k8-q-000163"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "ImagePullBackOff"
     ],
@@ -1037,11 +865,7 @@
     "description": "通过K8s面试掌握K8s",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "k8-q-000984",
-      "k8-q-003626",
-      "k8-q-003015"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "K8s面试"
     ],
@@ -1061,11 +885,7 @@
     "description": "通过部署Nginx掌握K8s",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "k8-q-002840",
-      "k8-q-003332",
-      "k8-q-001839"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "部署Nginx"
     ],
@@ -1085,11 +905,7 @@
     "description": "通过创建Pod掌握K8s",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "k8-q-000001",
-      "k8-q-000317",
-      "k8-q-003300"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "创建Pod"
     ],
@@ -1109,11 +925,7 @@
     "description": "通过创建Deployment掌握K8s",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "k8-q-001361",
-      "k8-q-001408",
-      "k8-q-003664"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "创建Deployment"
     ],
@@ -1133,11 +945,7 @@
     "description": "通过滚动更新掌握K8s",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "k8-q-003152",
-      "k8-q-000425",
-      "k8-q-000689"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "滚动更新"
     ],
@@ -1157,11 +965,7 @@
     "description": "通过回滚掌握K8s",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "k8-q-003526",
-      "k8-q-002572",
-      "k8-q-001456"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "回滚"
     ],
@@ -1181,11 +985,7 @@
     "description": "通过暴露Service掌握K8s",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "k8-q-002292",
-      "k8-q-002684",
-      "k8-q-001257"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "暴露Service"
     ],
@@ -1205,11 +1005,7 @@
     "description": "通过配置Ingress掌握K8s",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "k8-q-001281",
-      "k8-q-003107",
-      "k8-q-000215"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "配置Ingress"
     ],
@@ -1229,11 +1025,7 @@
     "description": "通过ConfigMap掌握K8s",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "k8-q-002556",
-      "k8-q-001118",
-      "k8-q-002307"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "ConfigMap"
     ],
@@ -1253,11 +1045,7 @@
     "description": "通过Secret掌握K8s",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "k8-q-001846",
-      "k8-q-002496",
-      "k8-q-001040"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Secret"
     ],
@@ -1277,11 +1065,7 @@
     "description": "通过Volume挂载掌握K8s",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "k8-q-000838",
-      "k8-q-002574",
-      "k8-q-002897"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Volume挂载"
     ],
@@ -1301,11 +1085,7 @@
     "description": "通过PVC持久化掌握K8s",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "k8-q-003590",
-      "k8-q-003686",
-      "k8-q-001523"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "PVC持久化"
     ],
@@ -1325,11 +1105,7 @@
     "description": "通过Namespace隔离掌握K8s",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "k8-q-002046",
-      "k8-q-003239",
-      "k8-q-003173"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Namespace隔离"
     ],
@@ -1349,11 +1125,7 @@
     "description": "通过Label查询掌握K8s",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "k8-q-001069",
-      "k8-q-000939",
-      "k8-q-002595"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Label查询"
     ],
@@ -1373,11 +1145,7 @@
     "description": "通过资源限制掌握K8s",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "k8-q-000183",
-      "k8-q-003404",
-      "k8-q-000495"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "资源限制"
     ],
@@ -1397,11 +1165,7 @@
     "description": "通过健康检查掌握K8s",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "k8-q-002748",
-      "k8-q-003553",
-      "k8-q-001317"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "健康检查"
     ],
@@ -1421,11 +1185,7 @@
     "description": "通过HPA入门掌握K8s",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "k8-q-002592",
-      "k8-q-000295",
-      "k8-q-000400"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "HPA入门"
     ],
@@ -1445,11 +1205,7 @@
     "description": "通过Helm部署掌握K8s",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "k8-q-000129",
-      "k8-q-001299",
-      "k8-q-001597"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Helm部署"
     ],
@@ -1469,11 +1225,7 @@
     "description": "通过日志排错掌握K8s",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "k8-q-001412",
-      "k8-q-002590",
-      "k8-q-000798"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "日志排错"
     ],
@@ -1493,11 +1245,7 @@
     "description": "通过Pod禁止掌握K8s",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "k8-q-001117",
-      "k8-q-002420",
-      "k8-q-001352"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Pod禁止"
     ],
@@ -1517,11 +1265,7 @@
     "description": "通过CrashLoopBackOff掌握K8s",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "k8-q-000182",
-      "k8-q-002489",
-      "k8-q-000188"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "CrashLoopBackOff"
     ],
@@ -1541,11 +1285,7 @@
     "description": "通过ImagePullBackOff掌握K8s",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "k8-q-001206",
-      "k8-q-002795",
-      "k8-q-000494"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "ImagePullBackOff"
     ],
@@ -1565,11 +1305,7 @@
     "description": "通过K8s面试掌握K8s",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "k8-q-000851",
-      "k8-q-002614",
-      "k8-q-002287"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "K8s面试"
     ],
@@ -1589,11 +1325,7 @@
     "description": "通过部署Nginx掌握K8s",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "k8-q-002976",
-      "k8-q-003386",
-      "k8-q-000922"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "部署Nginx"
     ],
@@ -1613,11 +1345,7 @@
     "description": "通过创建Pod掌握K8s",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "k8-q-001406",
-      "k8-q-003449",
-      "k8-q-000765"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "创建Pod"
     ],
@@ -1637,11 +1365,7 @@
     "description": "通过创建Deployment掌握K8s",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "k8-q-001543",
-      "k8-q-003268",
-      "k8-q-001185"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "创建Deployment"
     ],
@@ -1661,11 +1385,7 @@
     "description": "通过滚动更新掌握K8s",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "k8-q-003637",
-      "k8-q-002320",
-      "k8-q-000465"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "滚动更新"
     ],
@@ -1685,11 +1405,7 @@
     "description": "通过回滚掌握K8s",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "k8-q-002808",
-      "k8-q-001768",
-      "k8-q-001380"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "回滚"
     ],
@@ -1709,11 +1425,7 @@
     "description": "通过暴露Service掌握K8s",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "k8-q-002713",
-      "k8-q-000471",
-      "k8-q-001166"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "暴露Service"
     ],
@@ -1733,11 +1445,7 @@
     "description": "通过配置Ingress掌握K8s",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "k8-q-000778",
-      "k8-q-003603",
-      "k8-q-002986"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "配置Ingress"
     ],
@@ -1757,11 +1465,7 @@
     "description": "通过ConfigMap掌握K8s",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "k8-q-000439",
-      "k8-q-002102",
-      "k8-q-001729"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "ConfigMap"
     ],
@@ -1781,11 +1485,7 @@
     "description": "通过Secret掌握K8s",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "k8-q-002655",
-      "k8-q-001281",
-      "k8-q-003126"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Secret"
     ],
@@ -1805,11 +1505,7 @@
     "description": "通过Volume挂载掌握K8s",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "k8-q-003496",
-      "k8-q-001574",
-      "k8-q-001295"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Volume挂载"
     ],
@@ -1829,11 +1525,7 @@
     "description": "通过PVC持久化掌握K8s",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "k8-q-001420",
-      "k8-q-002181",
-      "k8-q-000327"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "PVC持久化"
     ],
@@ -1853,11 +1545,7 @@
     "description": "通过Namespace隔离掌握K8s",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "k8-q-001585",
-      "k8-q-003294",
-      "k8-q-002428"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Namespace隔离"
     ],
@@ -1877,11 +1565,7 @@
     "description": "通过Label查询掌握K8s",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "k8-q-001600",
-      "k8-q-001243",
-      "k8-q-001162"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Label查询"
     ],
@@ -1901,11 +1585,7 @@
     "description": "通过资源限制掌握K8s",
     "difficulty": "easy",
     "duration": 30,
-    "relatedQuestionIds": [
-      "k8-q-003067",
-      "k8-q-000584",
-      "k8-q-002861"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "资源限制"
     ],
@@ -1925,11 +1605,7 @@
     "description": "通过健康检查掌握K8s",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "k8-q-001395",
-      "k8-q-003680",
-      "k8-q-001807"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "健康检查"
     ],
@@ -1949,11 +1625,7 @@
     "description": "通过HPA入门掌握K8s",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "k8-q-003088",
-      "k8-q-002834",
-      "k8-q-001307"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "HPA入门"
     ],
@@ -1973,11 +1645,7 @@
     "description": "通过Helm部署掌握K8s",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "k8-q-002061",
-      "k8-q-002630",
-      "k8-q-003384"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Helm部署"
     ],
@@ -1997,11 +1665,7 @@
     "description": "通过日志排错掌握K8s",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "k8-q-002262",
-      "k8-q-000158",
-      "k8-q-000393"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "日志排错"
     ],
@@ -2021,11 +1685,7 @@
     "description": "通过Pod禁止掌握K8s",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "k8-q-002836",
-      "k8-q-003584",
-      "k8-q-002622"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Pod禁止"
     ],
@@ -2045,11 +1705,7 @@
     "description": "通过CrashLoopBackOff掌握K8s",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "k8-q-000473",
-      "k8-q-001050",
-      "k8-q-000469"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "CrashLoopBackOff"
     ],
@@ -2069,11 +1725,7 @@
     "description": "通过ImagePullBackOff掌握K8s",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "k8-q-002470",
-      "k8-q-001847",
-      "k8-q-000895"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "ImagePullBackOff"
     ],
@@ -2093,11 +1745,7 @@
     "description": "通过K8s面试掌握K8s",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "k8-q-002269",
-      "k8-q-003586",
-      "k8-q-002346"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "K8s面试"
     ],
@@ -2117,11 +1765,7 @@
     "description": "通过部署Nginx掌握K8s",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "k8-q-003692",
-      "k8-q-001584",
-      "k8-q-000573"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "部署Nginx"
     ],
@@ -2141,11 +1785,7 @@
     "description": "通过创建Pod掌握K8s",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "k8-q-002350",
-      "k8-q-002569",
-      "k8-q-001842"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "创建Pod"
     ],
@@ -2165,11 +1805,7 @@
     "description": "通过创建Deployment掌握K8s",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "k8-q-001109",
-      "k8-q-000030",
-      "k8-q-001343"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "创建Deployment"
     ],
@@ -2189,11 +1825,7 @@
     "description": "通过滚动更新掌握K8s",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "k8-q-002480",
-      "k8-q-003312",
-      "k8-q-001511"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "滚动更新"
     ],
@@ -2213,11 +1845,7 @@
     "description": "通过回滚掌握K8s",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "k8-q-001687",
-      "k8-q-000210",
-      "k8-q-000651"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "回滚"
     ],
@@ -2237,11 +1865,7 @@
     "description": "通过暴露Service掌握K8s",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "k8-q-003216",
-      "k8-q-000011",
-      "k8-q-001650"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "暴露Service"
     ],
@@ -2261,11 +1885,7 @@
     "description": "通过配置Ingress掌握K8s",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "k8-q-001465",
-      "k8-q-000176",
-      "k8-q-001170"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "配置Ingress"
     ],
@@ -2285,11 +1905,7 @@
     "description": "通过ConfigMap掌握K8s",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "k8-q-000665",
-      "k8-q-002577",
-      "k8-q-000840"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "ConfigMap"
     ],
@@ -2309,11 +1925,7 @@
     "description": "通过Secret掌握K8s",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "k8-q-002407",
-      "k8-q-002660",
-      "k8-q-001269"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Secret"
     ],
@@ -2333,11 +1945,7 @@
     "description": "通过Volume挂载掌握K8s",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "k8-q-001843",
-      "k8-q-003162",
-      "k8-q-003146"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Volume挂载"
     ],
@@ -2357,11 +1965,7 @@
     "description": "通过PVC持久化掌握K8s",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "k8-q-003557",
-      "k8-q-000932",
-      "k8-q-003087"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "PVC持久化"
     ],
@@ -2381,11 +1985,7 @@
     "description": "通过Namespace隔离掌握K8s",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "k8-q-002269",
-      "k8-q-001875",
-      "k8-q-002721"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Namespace隔离"
     ],
@@ -2405,11 +2005,7 @@
     "description": "通过Label查询掌握K8s",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "k8-q-000959",
-      "k8-q-002129",
-      "k8-q-002925"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Label查询"
     ],
@@ -2429,11 +2025,7 @@
     "description": "通过资源限制掌握K8s",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "k8-q-001992",
-      "k8-q-003128",
-      "k8-q-002137"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "资源限制"
     ],
@@ -2453,11 +2045,7 @@
     "description": "通过健康检查掌握K8s",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "k8-q-003191",
-      "k8-q-003614",
-      "k8-q-000323"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "健康检查"
     ],
@@ -2477,11 +2065,7 @@
     "description": "通过HPA入门掌握K8s",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "k8-q-003032",
-      "k8-q-000572",
-      "k8-q-002766"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "HPA入门"
     ],
@@ -2501,11 +2085,7 @@
     "description": "通过Helm部署掌握K8s",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "k8-q-002132",
-      "k8-q-000152",
-      "k8-q-001101"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Helm部署"
     ],
@@ -2525,11 +2105,7 @@
     "description": "通过日志排错掌握K8s",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "k8-q-001843",
-      "k8-q-002434",
-      "k8-q-001408"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "日志排错"
     ],
@@ -2549,11 +2125,7 @@
     "description": "通过Pod禁止掌握K8s",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "k8-q-001999",
-      "k8-q-000129",
-      "k8-q-002760"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Pod禁止"
     ],
@@ -2573,11 +2145,7 @@
     "description": "通过CrashLoopBackOff掌握K8s",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "k8-q-000907",
-      "k8-q-003087",
-      "k8-q-003097"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "CrashLoopBackOff"
     ],
@@ -2597,11 +2165,7 @@
     "description": "通过ImagePullBackOff掌握K8s",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "k8-q-002270",
-      "k8-q-002302",
-      "k8-q-001485"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "ImagePullBackOff"
     ],
@@ -2621,11 +2185,7 @@
     "description": "通过K8s面试掌握K8s",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "k8-q-001563",
-      "k8-q-000937",
-      "k8-q-003577"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "K8s面试"
     ],
@@ -2645,11 +2205,7 @@
     "description": "通过部署Nginx掌握K8s",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "k8-q-000346",
-      "k8-q-000597",
-      "k8-q-002476"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "部署Nginx"
     ],
@@ -2669,11 +2225,7 @@
     "description": "通过创建Pod掌握K8s",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "k8-q-001250",
-      "k8-q-001718",
-      "k8-q-002407"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "创建Pod"
     ],
@@ -2693,11 +2245,7 @@
     "description": "通过创建Deployment掌握K8s",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "k8-q-000939",
-      "k8-q-000666",
-      "k8-q-002310"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "创建Deployment"
     ],
@@ -2717,11 +2265,7 @@
     "description": "通过滚动更新掌握K8s",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "k8-q-002498",
-      "k8-q-002943",
-      "k8-q-002513"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "滚动更新"
     ],
@@ -2741,11 +2285,7 @@
     "description": "通过回滚掌握K8s",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "k8-q-002389",
-      "k8-q-001142",
-      "k8-q-000255"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "回滚"
     ],
@@ -2765,11 +2305,7 @@
     "description": "通过暴露Service掌握K8s",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "k8-q-003313",
-      "k8-q-003188",
-      "k8-q-000374"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "暴露Service"
     ],
@@ -2789,11 +2325,7 @@
     "description": "通过配置Ingress掌握K8s",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "k8-q-002113",
-      "k8-q-001624",
-      "k8-q-002857"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "配置Ingress"
     ],
@@ -2813,11 +2345,7 @@
     "description": "通过ConfigMap掌握K8s",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "k8-q-000217",
-      "k8-q-001605",
-      "k8-q-001919"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "ConfigMap"
     ],
@@ -2837,11 +2365,7 @@
     "description": "通过Secret掌握K8s",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "k8-q-002138",
-      "k8-q-000008",
-      "k8-q-001251"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Secret"
     ],
@@ -2861,11 +2385,7 @@
     "description": "通过Volume挂载掌握K8s",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "k8-q-000997",
-      "k8-q-001690",
-      "k8-q-000605"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Volume挂载"
     ],
@@ -2885,11 +2405,7 @@
     "description": "通过PVC持久化掌握K8s",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "k8-q-000426",
-      "k8-q-003686",
-      "k8-q-002721"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "PVC持久化"
     ],
@@ -2909,11 +2425,7 @@
     "description": "通过Namespace隔离掌握K8s",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "k8-q-001204",
-      "k8-q-003160",
-      "k8-q-001039"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Namespace隔离"
     ],
@@ -2933,11 +2445,7 @@
     "description": "通过Label查询掌握K8s",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "k8-q-003482",
-      "k8-q-001596",
-      "k8-q-001656"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Label查询"
     ],
@@ -2957,11 +2465,7 @@
     "description": "通过资源限制掌握K8s",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "k8-q-001208",
-      "k8-q-000897",
-      "k8-q-000400"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "资源限制"
     ],
@@ -2981,11 +2485,7 @@
     "description": "通过健康检查掌握K8s",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "k8-q-001701",
-      "k8-q-002331",
-      "k8-q-002143"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "健康检查"
     ],
@@ -3005,11 +2505,7 @@
     "description": "通过HPA入门掌握K8s",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "k8-q-003258",
-      "k8-q-001455",
-      "k8-q-003017"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "HPA入门"
     ],
@@ -3029,11 +2525,7 @@
     "description": "通过Helm部署掌握K8s",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "k8-q-000592",
-      "k8-q-002528",
-      "k8-q-002533"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Helm部署"
     ],
@@ -3053,11 +2545,7 @@
     "description": "通过日志排错掌握K8s",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "k8-q-000424",
-      "k8-q-002835",
-      "k8-q-003692"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "日志排错"
     ],
@@ -3077,11 +2565,7 @@
     "description": "通过Pod禁止掌握K8s",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "k8-q-003295",
-      "k8-q-000680",
-      "k8-q-003471"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Pod禁止"
     ],
@@ -3101,11 +2585,7 @@
     "description": "通过CrashLoopBackOff掌握K8s",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "k8-q-000873",
-      "k8-q-002909",
-      "k8-q-000239"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "CrashLoopBackOff"
     ],
@@ -3125,11 +2605,7 @@
     "description": "通过ImagePullBackOff掌握K8s",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "k8-q-000810",
-      "k8-q-001979",
-      "k8-q-001392"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "ImagePullBackOff"
     ],
@@ -3149,11 +2625,7 @@
     "description": "通过K8s面试掌握K8s",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "k8-q-000427",
-      "k8-q-000184",
-      "k8-q-002126"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "K8s面试"
     ],
@@ -3173,11 +2645,7 @@
     "description": "通过部署Nginx掌握K8s",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "k8-q-001139",
-      "k8-q-003230",
-      "k8-q-000783"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "部署Nginx"
     ],
@@ -3197,11 +2665,7 @@
     "description": "通过创建Pod掌握K8s",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "k8-q-003014",
-      "k8-q-001401",
-      "k8-q-003394"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "创建Pod"
     ],
@@ -3221,11 +2685,7 @@
     "description": "通过创建Deployment掌握K8s",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "k8-q-002486",
-      "k8-q-001878",
-      "k8-q-003618"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "创建Deployment"
     ],
@@ -3245,11 +2705,7 @@
     "description": "通过滚动更新掌握K8s",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "k8-q-001858",
-      "k8-q-000703",
-      "k8-q-000825"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "滚动更新"
     ],
@@ -3269,11 +2725,7 @@
     "description": "通过回滚掌握K8s",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "k8-q-003231",
-      "k8-q-000416",
-      "k8-q-003281"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "回滚"
     ],
@@ -3293,11 +2745,7 @@
     "description": "通过暴露Service掌握K8s",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "k8-q-001837",
-      "k8-q-001734",
-      "k8-q-001928"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "暴露Service"
     ],
@@ -3317,11 +2765,7 @@
     "description": "通过配置Ingress掌握K8s",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "k8-q-003646",
-      "k8-q-001578",
-      "k8-q-001001"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "配置Ingress"
     ],
@@ -3341,11 +2785,7 @@
     "description": "通过ConfigMap掌握K8s",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "k8-q-002739",
-      "k8-q-002179",
-      "k8-q-003441"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "ConfigMap"
     ],
@@ -3365,11 +2805,7 @@
     "description": "通过Secret掌握K8s",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "k8-q-001129",
-      "k8-q-003258",
-      "k8-q-002963"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Secret"
     ],
@@ -3389,11 +2825,7 @@
     "description": "通过Volume挂载掌握K8s",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "k8-q-003696",
-      "k8-q-003057",
-      "k8-q-000596"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Volume挂载"
     ],
@@ -3413,11 +2845,7 @@
     "description": "通过PVC持久化掌握K8s",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "k8-q-000630",
-      "k8-q-001357",
-      "k8-q-003019"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "PVC持久化"
     ],
@@ -3437,11 +2865,7 @@
     "description": "通过Namespace隔离掌握K8s",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "k8-q-002363",
-      "k8-q-002312",
-      "k8-q-002470"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Namespace隔离"
     ],
@@ -3461,11 +2885,7 @@
     "description": "通过Label查询掌握K8s",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "k8-q-002564",
-      "k8-q-003263",
-      "k8-q-003124"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Label查询"
     ],
@@ -3485,11 +2905,7 @@
     "description": "通过资源限制掌握K8s",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "k8-q-000624",
-      "k8-q-001828",
-      "k8-q-001860"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "资源限制"
     ],
@@ -3509,11 +2925,7 @@
     "description": "通过健康检查掌握K8s",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "k8-q-001333",
-      "k8-q-001100",
-      "k8-q-000395"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "健康检查"
     ],
@@ -3533,11 +2945,7 @@
     "description": "通过HPA入门掌握K8s",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "k8-q-000571",
-      "k8-q-001372",
-      "k8-q-001240"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "HPA入门"
     ],
@@ -3557,11 +2965,7 @@
     "description": "通过Helm部署掌握K8s",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "k8-q-000905",
-      "k8-q-002305",
-      "k8-q-002650"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Helm部署"
     ],
@@ -3581,11 +2985,7 @@
     "description": "通过日志排错掌握K8s",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "k8-q-003509",
-      "k8-q-000587",
-      "k8-q-001390"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "日志排错"
     ],
@@ -3605,11 +3005,7 @@
     "description": "通过Pod禁止掌握K8s",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "k8-q-001829",
-      "k8-q-001887",
-      "k8-q-002220"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Pod禁止"
     ],
@@ -3629,11 +3025,7 @@
     "description": "通过CrashLoopBackOff掌握K8s",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "k8-q-001410",
-      "k8-q-003366",
-      "k8-q-000811"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "CrashLoopBackOff"
     ],
@@ -3653,11 +3045,7 @@
     "description": "通过ImagePullBackOff掌握K8s",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "k8-q-001869",
-      "k8-q-000922",
-      "k8-q-002064"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "ImagePullBackOff"
     ],
@@ -3677,11 +3065,7 @@
     "description": "通过K8s面试掌握K8s",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "k8-q-003475",
-      "k8-q-003635",
-      "k8-q-000685"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "K8s面试"
     ],
@@ -3701,11 +3085,7 @@
     "description": "通过部署Nginx掌握K8s",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "k8-q-003126",
-      "k8-q-000587",
-      "k8-q-000437"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "部署Nginx"
     ],
@@ -3725,11 +3105,7 @@
     "description": "通过创建Pod掌握K8s",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "k8-q-003149",
-      "k8-q-003091",
-      "k8-q-002611"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "创建Pod"
     ],
@@ -3749,11 +3125,7 @@
     "description": "通过创建Deployment掌握K8s",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "k8-q-002508",
-      "k8-q-002998",
-      "k8-q-002814"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "创建Deployment"
     ],
@@ -3773,11 +3145,7 @@
     "description": "通过滚动更新掌握K8s",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "k8-q-002908",
-      "k8-q-001212",
-      "k8-q-001449"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "滚动更新"
     ],
@@ -3797,11 +3165,7 @@
     "description": "通过回滚掌握K8s",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "k8-q-000942",
-      "k8-q-000721",
-      "k8-q-002341"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "回滚"
     ],
@@ -3821,11 +3185,7 @@
     "description": "通过暴露Service掌握K8s",
     "difficulty": "medium",
     "duration": 45,
-    "relatedQuestionIds": [
-      "k8-q-003366",
-      "k8-q-001640",
-      "k8-q-003125"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "暴露Service"
     ],
@@ -3845,11 +3205,7 @@
     "description": "通过配置Ingress掌握K8s",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "k8-q-001300",
-      "k8-q-003557",
-      "k8-q-002267"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "配置Ingress"
     ],
@@ -3869,11 +3225,7 @@
     "description": "通过ConfigMap掌握K8s",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "k8-q-002242",
-      "k8-q-002621",
-      "k8-q-000509"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "ConfigMap"
     ],
@@ -3893,11 +3245,7 @@
     "description": "通过Secret掌握K8s",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "k8-q-000503",
-      "k8-q-001664",
-      "k8-q-001336"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Secret"
     ],
@@ -3917,11 +3265,7 @@
     "description": "通过Volume挂载掌握K8s",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "k8-q-001840",
-      "k8-q-003509",
-      "k8-q-002088"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Volume挂载"
     ],
@@ -3941,11 +3285,7 @@
     "description": "通过PVC持久化掌握K8s",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "k8-q-000359",
-      "k8-q-003411",
-      "k8-q-002310"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "PVC持久化"
     ],
@@ -3965,11 +3305,7 @@
     "description": "通过Namespace隔离掌握K8s",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "k8-q-000099",
-      "k8-q-003210",
-      "k8-q-002229"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Namespace隔离"
     ],
@@ -3989,11 +3325,7 @@
     "description": "通过Label查询掌握K8s",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "k8-q-002474",
-      "k8-q-001307",
-      "k8-q-000384"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Label查询"
     ],
@@ -4013,11 +3345,7 @@
     "description": "通过资源限制掌握K8s",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "k8-q-000402",
-      "k8-q-003086",
-      "k8-q-001487"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "资源限制"
     ],
@@ -4037,11 +3365,7 @@
     "description": "通过健康检查掌握K8s",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "k8-q-000386",
-      "k8-q-000327",
-      "k8-q-000071"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "健康检查"
     ],
@@ -4061,11 +3385,7 @@
     "description": "通过HPA入门掌握K8s",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "k8-q-002561",
-      "k8-q-002836",
-      "k8-q-003689"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "HPA入门"
     ],
@@ -4085,11 +3405,7 @@
     "description": "通过Helm部署掌握K8s",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "k8-q-000267",
-      "k8-q-000961",
-      "k8-q-001847"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Helm部署"
     ],
@@ -4109,11 +3425,7 @@
     "description": "通过日志排错掌握K8s",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "k8-q-002047",
-      "k8-q-000053",
-      "k8-q-002231"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "日志排错"
     ],
@@ -4133,11 +3445,7 @@
     "description": "通过Pod禁止掌握K8s",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "k8-q-002278",
-      "k8-q-003397",
-      "k8-q-002604"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Pod禁止"
     ],
@@ -4157,11 +3465,7 @@
     "description": "通过CrashLoopBackOff掌握K8s",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "k8-q-000768",
-      "k8-q-002293",
-      "k8-q-000205"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "CrashLoopBackOff"
     ],
@@ -4181,11 +3485,7 @@
     "description": "通过ImagePullBackOff掌握K8s",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "k8-q-000561",
-      "k8-q-001264",
-      "k8-q-001673"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "ImagePullBackOff"
     ],
@@ -4205,11 +3505,7 @@
     "description": "通过K8s面试掌握K8s",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "k8-q-003406",
-      "k8-q-000669",
-      "k8-q-002564"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "K8s面试"
     ],
@@ -4229,11 +3525,7 @@
     "description": "通过部署Nginx掌握K8s",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "k8-q-003086",
-      "k8-q-002507",
-      "k8-q-001438"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "部署Nginx"
     ],
@@ -4253,11 +3545,7 @@
     "description": "通过创建Pod掌握K8s",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "k8-q-003034",
-      "k8-q-003258",
-      "k8-q-000835"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "创建Pod"
     ],
@@ -4277,11 +3565,7 @@
     "description": "通过创建Deployment掌握K8s",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "k8-q-002872",
-      "k8-q-000321",
-      "k8-q-000944"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "创建Deployment"
     ],
@@ -4301,11 +3585,7 @@
     "description": "通过滚动更新掌握K8s",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "k8-q-002966",
-      "k8-q-002915",
-      "k8-q-001783"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "滚动更新"
     ],
@@ -4325,11 +3605,7 @@
     "description": "通过回滚掌握K8s",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "k8-q-001799",
-      "k8-q-001770",
-      "k8-q-003593"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "回滚"
     ],
@@ -4349,11 +3625,7 @@
     "description": "通过暴露Service掌握K8s",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "k8-q-000304",
-      "k8-q-002957",
-      "k8-q-001635"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "暴露Service"
     ],
@@ -4373,11 +3645,7 @@
     "description": "通过配置Ingress掌握K8s",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "k8-q-001391",
-      "k8-q-003493",
-      "k8-q-000076"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "配置Ingress"
     ],
@@ -4397,11 +3665,7 @@
     "description": "通过ConfigMap掌握K8s",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "k8-q-003482",
-      "k8-q-000663",
-      "k8-q-001458"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "ConfigMap"
     ],
@@ -4421,11 +3685,7 @@
     "description": "通过Secret掌握K8s",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "k8-q-001950",
-      "k8-q-000369",
-      "k8-q-000736"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Secret"
     ],
@@ -4445,11 +3705,7 @@
     "description": "通过Volume挂载掌握K8s",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "k8-q-000313",
-      "k8-q-001457",
-      "k8-q-002694"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Volume挂载"
     ],
@@ -4469,11 +3725,7 @@
     "description": "通过PVC持久化掌握K8s",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "k8-q-003540",
-      "k8-q-001071",
-      "k8-q-000075"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "PVC持久化"
     ],
@@ -4493,11 +3745,7 @@
     "description": "通过Namespace隔离掌握K8s",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "k8-q-003287",
-      "k8-q-001722",
-      "k8-q-001542"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Namespace隔离"
     ],
@@ -4517,11 +3765,7 @@
     "description": "通过Label查询掌握K8s",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "k8-q-003432",
-      "k8-q-003686",
-      "k8-q-000219"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Label查询"
     ],
@@ -4541,11 +3785,7 @@
     "description": "通过资源限制掌握K8s",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "k8-q-000519",
-      "k8-q-000867",
-      "k8-q-000260"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "资源限制"
     ],
@@ -4565,11 +3805,7 @@
     "description": "通过健康检查掌握K8s",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "k8-q-000573",
-      "k8-q-002752",
-      "k8-q-003203"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "健康检查"
     ],
@@ -4589,11 +3825,7 @@
     "description": "通过HPA入门掌握K8s",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "k8-q-003664",
-      "k8-q-000988",
-      "k8-q-001008"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "HPA入门"
     ],
@@ -4613,11 +3845,7 @@
     "description": "通过Helm部署掌握K8s",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "k8-q-000472",
-      "k8-q-003201",
-      "k8-q-001064"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Helm部署"
     ],
@@ -4637,11 +3865,7 @@
     "description": "通过日志排错掌握K8s",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "k8-q-002172",
-      "k8-q-002995",
-      "k8-q-003515"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "日志排错"
     ],
@@ -4661,11 +3885,7 @@
     "description": "通过Pod禁止掌握K8s",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "k8-q-002480",
-      "k8-q-003596",
-      "k8-q-002528"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Pod禁止"
     ],
@@ -4685,11 +3905,7 @@
     "description": "通过CrashLoopBackOff掌握K8s",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "k8-q-001294",
-      "k8-q-002954",
-      "k8-q-000228"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "CrashLoopBackOff"
     ],
@@ -4709,11 +3925,7 @@
     "description": "通过ImagePullBackOff掌握K8s",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "k8-q-002109",
-      "k8-q-003578",
-      "k8-q-001955"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "ImagePullBackOff"
     ],
@@ -4733,11 +3945,7 @@
     "description": "通过K8s面试掌握K8s",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "k8-q-003238",
-      "k8-q-001849",
-      "k8-q-000410"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "K8s面试"
     ],
@@ -4757,11 +3965,7 @@
     "description": "通过部署Nginx掌握K8s",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "k8-q-002383",
-      "k8-q-002976",
-      "k8-q-000848"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "部署Nginx"
     ],
@@ -4781,11 +3985,7 @@
     "description": "通过创建Pod掌握K8s",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "k8-q-003017",
-      "k8-q-002951",
-      "k8-q-000230"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "创建Pod"
     ],
@@ -4805,11 +4005,7 @@
     "description": "通过创建Deployment掌握K8s",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "k8-q-003381",
-      "k8-q-000605",
-      "k8-q-001437"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "创建Deployment"
     ],
@@ -4829,11 +4025,7 @@
     "description": "通过滚动更新掌握K8s",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "k8-q-002781",
-      "k8-q-001505",
-      "k8-q-003582"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "滚动更新"
     ],
@@ -4853,11 +4045,7 @@
     "description": "通过回滚掌握K8s",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "k8-q-000039",
-      "k8-q-002671",
-      "k8-q-002760"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "回滚"
     ],
@@ -4877,11 +4065,7 @@
     "description": "通过暴露Service掌握K8s",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "k8-q-002521",
-      "k8-q-003333",
-      "k8-q-002524"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "暴露Service"
     ],
@@ -4901,11 +4085,7 @@
     "description": "通过配置Ingress掌握K8s",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "k8-q-001397",
-      "k8-q-001778",
-      "k8-q-001400"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "配置Ingress"
     ],
@@ -4925,11 +4105,7 @@
     "description": "通过ConfigMap掌握K8s",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "k8-q-000020",
-      "k8-q-000819",
-      "k8-q-000227"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "ConfigMap"
     ],
@@ -4949,11 +4125,7 @@
     "description": "通过Secret掌握K8s",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "k8-q-000314",
-      "k8-q-003343",
-      "k8-q-002504"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Secret"
     ],
@@ -4973,11 +4145,7 @@
     "description": "通过Volume挂载掌握K8s",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "k8-q-002770",
-      "k8-q-002342",
-      "k8-q-002173"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Volume挂载"
     ],
@@ -4997,11 +4165,7 @@
     "description": "通过PVC持久化掌握K8s",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "k8-q-003689",
-      "k8-q-003022",
-      "k8-q-000342"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "PVC持久化"
     ],
@@ -5021,11 +4185,7 @@
     "description": "通过Namespace隔离掌握K8s",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "k8-q-000458",
-      "k8-q-000509",
-      "k8-q-002221"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Namespace隔离"
     ],
@@ -5045,11 +4205,7 @@
     "description": "通过Label查询掌握K8s",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "k8-q-001941",
-      "k8-q-003002",
-      "k8-q-001296"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Label查询"
     ],
@@ -5069,11 +4225,7 @@
     "description": "通过资源限制掌握K8s",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "k8-q-003500",
-      "k8-q-002440",
-      "k8-q-000998"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "资源限制"
     ],
@@ -5093,11 +4245,7 @@
     "description": "通过健康检查掌握K8s",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "k8-q-000816",
-      "k8-q-003122",
-      "k8-q-002623"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "健康检查"
     ],
@@ -5117,11 +4265,7 @@
     "description": "通过HPA入门掌握K8s",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "k8-q-000672",
-      "k8-q-002979",
-      "k8-q-000924"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "HPA入门"
     ],
@@ -5141,11 +4285,7 @@
     "description": "通过Helm部署掌握K8s",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "k8-q-000418",
-      "k8-q-001466",
-      "k8-q-001915"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Helm部署"
     ],
@@ -5165,11 +4305,7 @@
     "description": "通过日志排错掌握K8s",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "k8-q-002562",
-      "k8-q-000916",
-      "k8-q-000036"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "日志排错"
     ],
@@ -5189,11 +4325,7 @@
     "description": "通过Pod禁止掌握K8s",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "k8-q-000241",
-      "k8-q-001294",
-      "k8-q-001051"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Pod禁止"
     ],
@@ -5213,11 +4345,7 @@
     "description": "通过CrashLoopBackOff掌握K8s",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "k8-q-003212",
-      "k8-q-000606",
-      "k8-q-000211"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "CrashLoopBackOff"
     ],
@@ -5237,11 +4365,7 @@
     "description": "通过ImagePullBackOff掌握K8s",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "k8-q-002964",
-      "k8-q-003567",
-      "k8-q-000208"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "ImagePullBackOff"
     ],
@@ -5261,11 +4385,7 @@
     "description": "通过K8s面试掌握K8s",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "k8-q-001882",
-      "k8-q-001831",
-      "k8-q-001297"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "K8s面试"
     ],
@@ -5285,11 +4405,7 @@
     "description": "通过部署Nginx掌握K8s",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "k8-q-001293",
-      "k8-q-001536",
-      "k8-q-002412"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "部署Nginx"
     ],
@@ -5309,11 +4425,7 @@
     "description": "通过创建Pod掌握K8s",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "k8-q-001499",
-      "k8-q-003416",
-      "k8-q-003122"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "创建Pod"
     ],
@@ -5333,11 +4445,7 @@
     "description": "通过创建Deployment掌握K8s",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "k8-q-003058",
-      "k8-q-000871",
-      "k8-q-001711"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "创建Deployment"
     ],
@@ -5357,11 +4465,7 @@
     "description": "通过滚动更新掌握K8s",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "k8-q-001189",
-      "k8-q-003409",
-      "k8-q-001859"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "滚动更新"
     ],
@@ -5381,11 +4485,7 @@
     "description": "通过回滚掌握K8s",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "k8-q-000489",
-      "k8-q-000516",
-      "k8-q-003157"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "回滚"
     ],
@@ -5405,11 +4505,7 @@
     "description": "通过暴露Service掌握K8s",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "k8-q-000035",
-      "k8-q-003019",
-      "k8-q-001177"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "暴露Service"
     ],
@@ -5429,11 +4525,7 @@
     "description": "通过配置Ingress掌握K8s",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "k8-q-001142",
-      "k8-q-002460",
-      "k8-q-000760"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "配置Ingress"
     ],
@@ -5453,11 +4545,7 @@
     "description": "通过ConfigMap掌握K8s",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "k8-q-001080",
-      "k8-q-000330",
-      "k8-q-002051"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "ConfigMap"
     ],
@@ -5477,11 +4565,7 @@
     "description": "通过Secret掌握K8s",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "k8-q-001024",
-      "k8-q-001345",
-      "k8-q-000755"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Secret"
     ],
@@ -5501,11 +4585,7 @@
     "description": "通过Volume挂载掌握K8s",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "k8-q-003316",
-      "k8-q-001578",
-      "k8-q-003278"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Volume挂载"
     ],
@@ -5525,11 +4605,7 @@
     "description": "通过PVC持久化掌握K8s",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "k8-q-001328",
-      "k8-q-002638",
-      "k8-q-002047"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "PVC持久化"
     ],
@@ -5549,11 +4625,7 @@
     "description": "通过Namespace隔离掌握K8s",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "k8-q-001098",
-      "k8-q-002619",
-      "k8-q-001407"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Namespace隔离"
     ],
@@ -5573,11 +4645,7 @@
     "description": "通过Label查询掌握K8s",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "k8-q-000376",
-      "k8-q-002056",
-      "k8-q-001327"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Label查询"
     ],
@@ -5597,11 +4665,7 @@
     "description": "通过资源限制掌握K8s",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "k8-q-001296",
-      "k8-q-003476",
-      "k8-q-002569"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "资源限制"
     ],
@@ -5621,11 +4685,7 @@
     "description": "通过健康检查掌握K8s",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "k8-q-001188",
-      "k8-q-001276",
-      "k8-q-000266"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "健康检查"
     ],
@@ -5645,11 +4705,7 @@
     "description": "通过HPA入门掌握K8s",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "k8-q-002146",
-      "k8-q-001252",
-      "k8-q-001360"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "HPA入门"
     ],
@@ -5669,11 +4725,7 @@
     "description": "通过Helm部署掌握K8s",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "k8-q-000401",
-      "k8-q-000281",
-      "k8-q-001574"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Helm部署"
     ],
@@ -5693,11 +4745,7 @@
     "description": "通过日志排错掌握K8s",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "k8-q-000535",
-      "k8-q-000798",
-      "k8-q-000315"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "日志排错"
     ],
@@ -5717,11 +4765,7 @@
     "description": "通过Pod禁止掌握K8s",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "k8-q-000843",
-      "k8-q-000042",
-      "k8-q-001481"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Pod禁止"
     ],
@@ -5741,11 +4785,7 @@
     "description": "通过CrashLoopBackOff掌握K8s",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "k8-q-000243",
-      "k8-q-001597",
-      "k8-q-001406"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "CrashLoopBackOff"
     ],
@@ -5765,11 +4805,7 @@
     "description": "通过ImagePullBackOff掌握K8s",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "k8-q-000962",
-      "k8-q-001597",
-      "k8-q-000775"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "ImagePullBackOff"
     ],
@@ -5789,11 +4825,7 @@
     "description": "通过K8s面试掌握K8s",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "k8-q-001721",
-      "k8-q-000333",
-      "k8-q-001518"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "K8s面试"
     ],
@@ -5813,11 +4845,7 @@
     "description": "通过部署Nginx掌握K8s",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "k8-q-000260",
-      "k8-q-000996",
-      "k8-q-003495"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "部署Nginx"
     ],
@@ -5837,11 +4865,7 @@
     "description": "通过创建Pod掌握K8s",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "k8-q-002367",
-      "k8-q-003098",
-      "k8-q-000436"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "创建Pod"
     ],
@@ -5861,11 +4885,7 @@
     "description": "通过创建Deployment掌握K8s",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "k8-q-002511",
-      "k8-q-003281",
-      "k8-q-002646"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "创建Deployment"
     ],
@@ -5885,11 +4905,7 @@
     "description": "通过滚动更新掌握K8s",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "k8-q-000931",
-      "k8-q-002229",
-      "k8-q-001385"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "滚动更新"
     ],
@@ -5909,11 +4925,7 @@
     "description": "通过回滚掌握K8s",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "k8-q-003084",
-      "k8-q-000865",
-      "k8-q-000016"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "回滚"
     ],
@@ -5933,11 +4945,7 @@
     "description": "通过暴露Service掌握K8s",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "k8-q-000396",
-      "k8-q-001650",
-      "k8-q-002907"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "暴露Service"
     ],
@@ -5957,11 +4965,7 @@
     "description": "通过配置Ingress掌握K8s",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "k8-q-001229",
-      "k8-q-002179",
-      "k8-q-002755"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "配置Ingress"
     ],
@@ -5981,11 +4985,7 @@
     "description": "通过ConfigMap掌握K8s",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "k8-q-002415",
-      "k8-q-002393",
-      "k8-q-003504"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "ConfigMap"
     ],
@@ -6005,11 +5005,7 @@
     "description": "通过Secret掌握K8s",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "k8-q-002972",
-      "k8-q-003527",
-      "k8-q-002242"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Secret"
     ],
@@ -6029,11 +5025,7 @@
     "description": "通过Volume挂载掌握K8s",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "k8-q-001537",
-      "k8-q-000998",
-      "k8-q-000133"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Volume挂载"
     ],
@@ -6053,11 +5045,7 @@
     "description": "通过PVC持久化掌握K8s",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "k8-q-002870",
-      "k8-q-002806",
-      "k8-q-000506"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "PVC持久化"
     ],
@@ -6077,11 +5065,7 @@
     "description": "通过Namespace隔离掌握K8s",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "k8-q-000002",
-      "k8-q-001798",
-      "k8-q-000502"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Namespace隔离"
     ],
@@ -6101,11 +5085,7 @@
     "description": "通过Label查询掌握K8s",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "k8-q-001936",
-      "k8-q-001451",
-      "k8-q-000958"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Label查询"
     ],
@@ -6125,11 +5105,7 @@
     "description": "通过资源限制掌握K8s",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "k8-q-001501",
-      "k8-q-000498",
-      "k8-q-001488"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "资源限制"
     ],
@@ -6149,11 +5125,7 @@
     "description": "通过健康检查掌握K8s",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "k8-q-000431",
-      "k8-q-002880",
-      "k8-q-000044"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "健康检查"
     ],
@@ -6173,11 +5145,7 @@
     "description": "通过HPA入门掌握K8s",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "k8-q-002263",
-      "k8-q-002868",
-      "k8-q-003674"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "HPA入门"
     ],
@@ -6197,11 +5165,7 @@
     "description": "通过Helm部署掌握K8s",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "k8-q-001501",
-      "k8-q-003201",
-      "k8-q-000043"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "Helm部署"
     ],
@@ -6221,11 +5185,7 @@
     "description": "通过日志排错掌握K8s",
     "difficulty": "hard",
     "duration": 60,
-    "relatedQuestionIds": [
-      "k8-q-001300",
-      "k8-q-001258",
-      "k8-q-003035"
-    ],
+    "relatedQuestionIds": [],
     "tags": [
       "日志排错"
     ],
