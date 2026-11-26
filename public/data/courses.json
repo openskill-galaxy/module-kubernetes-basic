@@ -1,48 +1,78 @@
 [
   {
     "id": "mod-kubernetes-basic-c-1",
-    "title": "Docker 核心概念与容器管理",
+    "title": "Kubernetes 架构与声明式控制循环",
     "slug": "course-1",
-    "summary": "学习 Docker 基础架构、常用生命周期命令与日志资源监控。",
+    "summary": "理清控制平面（APIServer/etcd/Scheduler/Controller）与工作节点协作，吃透声明式 Reconcile 哲学。",
     "order": 1,
     "difficulty": "easy",
-    "estimatedHours": 90,
+    "estimatedHours": 8,
     "lessons": [
       "mod-kubernetes-basic-l-1",
       "mod-kubernetes-basic-l-2"
     ],
     "tags": [
       "Kubernetes",
-      "K8s",
-      "云原生",
-      "容器编排",
       "Pod",
       "Deployment",
-      "Service",
-      "Helm"
+      "声明式API"
     ]
   },
   {
     "id": "mod-kubernetes-basic-c-2",
-    "title": "Dockerfile 镜像构建实战",
+    "title": "服务发现、Ingress 流量入口与配置管理",
     "slug": "course-2",
-    "summary": "掌握镜像分层原理、Dockerfile 指令集与多阶段构建优化。",
+    "summary": "掌握 ClusterIP/NodePort/LoadBalancer、CoreDNS、Ingress 路由以及 ConfigMap/Secret 注入实践。",
     "order": 2,
-    "difficulty": "easy",
-    "estimatedHours": 90,
+    "difficulty": "medium",
+    "estimatedHours": 10,
     "lessons": [
       "mod-kubernetes-basic-l-3",
       "mod-kubernetes-basic-l-4"
     ],
     "tags": [
-      "Kubernetes",
-      "K8s",
-      "云原生",
-      "容器编排",
-      "Pod",
-      "Deployment",
       "Service",
-      "Helm"
+      "Ingress",
+      "ConfigMap",
+      "Secret"
+    ]
+  },
+  {
+    "id": "mod-kubernetes-basic-c-3",
+    "title": "健康探针、资源 QoS 与弹性伸缩（HPA）",
+    "slug": "course-3",
+    "summary": "正确区分 Startup/Readiness/Liveness 探针，理解 Requests/Limits 对应的 QoS 分级与 HPA 自动扩缩容。",
+    "order": 3,
+    "difficulty": "medium",
+    "estimatedHours": 12,
+    "lessons": [
+      "mod-kubernetes-basic-l-5",
+      "mod-kubernetes-basic-l-6"
+    ],
+    "tags": [
+      "Probe探针",
+      "QoS",
+      "HPA",
+      "滚动发布"
+    ]
+  },
+  {
+    "id": "mod-kubernetes-basic-c-4",
+    "title": "有状态工作负载、存储卷与集群排障实战",
+    "slug": "course-4",
+    "summary": "掌握 StatefulSet + PVC 动态存储编排，以及 CrashLoopBackOff、Pending、OOMKilled 线上排障流程。",
+    "order": 4,
+    "difficulty": "hard",
+    "estimatedHours": 12,
+    "lessons": [
+      "mod-kubernetes-basic-l-7",
+      "mod-kubernetes-basic-l-8"
+    ],
+    "tags": [
+      "StatefulSet",
+      "PVC",
+      "CrashLoopBackOff",
+      "kubectl排障"
     ]
   }
 ]

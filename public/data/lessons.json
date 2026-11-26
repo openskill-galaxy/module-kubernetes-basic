@@ -3,44 +3,126 @@
     "id": "mod-kubernetes-basic-l-1",
     "courseId": "mod-kubernetes-basic-c-1",
     "order": 1,
-    "title": "容器的生命周期与运行控制",
+    "title": "控制平面架构与声明式 Reconcile 循环",
     "slug": "lesson-1-1",
-    "summary": "深入学习 docker run, start, stop, kill 等命令的底层区别。",
-    "contentMarkdown": "# 容器的生命周期与运行控制\n          \n## 1. 概述与背景\n在进行 `Kubernetes与容器编排基础` 的开发实践中，`容器的生命周期与运行控制` 扮演着非常关键的底层支柱角色。本章节将重点解构其核心运行逻辑。\n\n> [!NOTE]\n> 实践本章前，请确保您的本地运行时版本满足模块要求的最新 LTS 标准。\n\n## 2. 核心原理与拓扑图\n其运作逻辑可以用以下三个层级来描述：\n1. **输入解析层**：捕获客户端请求参数，进行类型预校验。\n2. **处理调度层**：基于核心哈希分配算法定位工作节点，防范并发冲突。\n3. **输出回调层**：完成结果状态原子提交，清空缓存生命周期。\n\n## 3. 代码演练与实战演示\n以下是用于处理该模块逻辑的核心配置或执行程序：\n\n```dockerfile\nFROM node:20-alpine AS builder\nWORKDIR /app\nCOPY package*.json ./\nRUN npm ci\nCOPY . .\nRUN npm run build\n\nFROM nginx:alpine\nCOPY --from=builder /app/dist /usr/share/nginx/html\nEXPOSE 80\nCMD [\"nginx\", \"-g\", \"daemon off;\"]\n```\n\n## 4. 最佳实践避坑指南\n- 务必避免在高并发主循环中进行同步 IO 操作，容易导致 CPU 级死锁。\n- 始终为临时运行缓存设置合理的最大生命周期过期限制（TTL），防止内存泄露。\n",
-    "knowledgePoints": [],
-    "estimatedMinutes": 20
+    "summary": "看清 K8s 不是“命令式脚本集合”，而是所有组件围绕 kube-apiserver 与 etcd 持续调谐“期望状态 vs 实际状态”的系统。",
+    "contentMarkdown": "# 控制平面架构与声明式 Reconcile 循环\n\n## 1. 核心组件职责分工\n- **`kube-apiserver`**：集群唯一入口，负责鉴权、准入校验与读写 `etcd`（其他所有组件只跟 APIServer 通信）。\n- **`etcd`**：基于 Raft 协议的强一致分布式键值库，保存集群全部元数据与期望状态。\n- **`kube-scheduler`**：监听未绑定的 Pod，经过过滤（Predicates）和打分（Priorities）选出最合适的 Node。\n- **`kube-controller-manager`**：运行数十个控制器，持续对比“期望副本数（Spec）”与“实际运行数（Status）”，少了就补、多了就删。\n- **`kubelet`（每个工作节点）**：向 APIServer 领取本节点 Pod 清单，调用容器运行时（containerd）拉起容器并定期上报状态。",
+    "knowledgePoints": [
+      "k8-kp-0001",
+      "k8-kp-0014"
+    ],
+    "estimatedMinutes": 35
   },
   {
     "id": "mod-kubernetes-basic-l-2",
     "courseId": "mod-kubernetes-basic-c-1",
     "order": 2,
-    "title": "日志查看与交互式终端执行",
+    "title": "Pod 共享机制与 Deployment 滚动升级",
     "slug": "lesson-1-2",
-    "summary": "使用 docker logs, exec 命令排查容器内进程状态。",
-    "contentMarkdown": "# 日志查看与交互式终端执行\n          \n## 1. 概述与背景\n在进行 `Kubernetes与容器编排基础` 的开发实践中，`日志查看与交互式终端执行` 扮演着非常关键的底层支柱角色。本章节将重点解构其核心运行逻辑。\n\n> [!NOTE]\n> 实践本章前，请确保您的本地运行时版本满足模块要求的最新 LTS 标准。\n\n## 2. 核心原理与拓扑图\n其运作逻辑可以用以下三个层级来描述：\n1. **输入解析层**：捕获客户端请求参数，进行类型预校验。\n2. **处理调度层**：基于核心哈希分配算法定位工作节点，防范并发冲突。\n3. **输出回调层**：完成结果状态原子提交，清空缓存生命周期。\n\n## 3. 代码演练与实战演示\n以下是用于处理该模块逻辑的核心配置或执行程序：\n\n```dockerfile\nFROM node:20-alpine AS builder\nWORKDIR /app\nCOPY package*.json ./\nRUN npm ci\nCOPY . .\nRUN npm run build\n\nFROM nginx:alpine\nCOPY --from=builder /app/dist /usr/share/nginx/html\nEXPOSE 80\nCMD [\"nginx\", \"-g\", \"daemon off;\"]\n```\n\n## 4. 最佳实践避坑指南\n- 务必避免在高并发主循环中进行同步 IO 操作，容易导致 CPU 级死锁。\n- 始终为临时运行缓存设置合理的最大生命周期过期限制（TTL），防止内存泄露。\n",
-    "knowledgePoints": [],
-    "estimatedMinutes": 20
+    "summary": "理解为什么 K8s 最小调度单位是 Pod 而非单个容器，以及 Deployment 如何通过 ReplicaSet 实现零停机滚动更新与秒级回滚。",
+    "contentMarkdown": "# Pod 共享机制与 Deployment 滚动升级\n\n## 1. 为什么需要 Pod？\n同一 Pod 内的多个容器（如主业务容器 + 日志采集 Sidecar）共享同一个 **Pause 容器**提供的网络命名空间（共用一个 Pod IP，通过回环端口通信）与挂载卷，实现紧密耦合但进程解耦的协作模式。\n\n## 2. Deployment 滚动升级与回滚\n生产中绝不直接裸建 Pod（节点宕机不会重建），而是用 **Deployment** 管理 ReplicaSet：\n```bash\nkubectl rollout status deployment/web-api\nkubectl rollout history deployment/web-api\nkubectl rollout undo deployment/web-api   # 发布异常一键回滚到上一版本\n```\n合理设置 `maxUnavailable: 0` 与 `maxSurge: 1`，可保证滚动升级期间先起新副本并通过就绪检查，再优雅下线旧副本。",
+    "knowledgePoints": [
+      "k8-kp-0002",
+      "k8-kp-0003"
+    ],
+    "estimatedMinutes": 35
   },
   {
     "id": "mod-kubernetes-basic-l-3",
     "courseId": "mod-kubernetes-basic-c-2",
     "order": 1,
-    "title": "Dockerfile 指令深入解析",
+    "title": "Service 服务发现、kube-proxy 与 Ingress 路由",
     "slug": "lesson-2-1",
-    "summary": "全面掌握 FROM, RUN, CMD, ENTRYPOINT, COPY 等核心指令编写。",
-    "contentMarkdown": "# Dockerfile 指令深入解析\n          \n## 1. 概述与背景\n在进行 `Kubernetes与容器编排基础` 的开发实践中，`Dockerfile 指令深入解析` 扮演着非常关键的底层支柱角色。本章节将重点解构其核心运行逻辑。\n\n> [!NOTE]\n> 实践本章前，请确保您的本地运行时版本满足模块要求的最新 LTS 标准。\n\n## 2. 核心原理与拓扑图\n其运作逻辑可以用以下三个层级来描述：\n1. **输入解析层**：捕获客户端请求参数，进行类型预校验。\n2. **处理调度层**：基于核心哈希分配算法定位工作节点，防范并发冲突。\n3. **输出回调层**：完成结果状态原子提交，清空缓存生命周期。\n\n## 3. 代码演练与实战演示\n以下是用于处理该模块逻辑的核心配置或执行程序：\n\n```dockerfile\nFROM node:20-alpine AS builder\nWORKDIR /app\nCOPY package*.json ./\nRUN npm ci\nCOPY . .\nRUN npm run build\n\nFROM nginx:alpine\nCOPY --from=builder /app/dist /usr/share/nginx/html\nEXPOSE 80\nCMD [\"nginx\", \"-g\", \"daemon off;\"]\n```\n\n## 4. 最佳实践避坑指南\n- 务必避免在高并发主循环中进行同步 IO 操作，容易导致 CPU 级死锁。\n- 始终为临时运行缓存设置合理的最大生命周期过期限制（TTL），防止内存泄露。\n",
-    "knowledgePoints": [],
-    "estimatedMinutes": 20
+    "summary": "理清 Pod IP 随时漂移的问题如何被 Service 抽象解决，以及四层 Service 与七层 Ingress/Gateway API 的分工。",
+    "contentMarkdown": "# Service 服务发现、kube-proxy 与 Ingress 路由\n\n## 1. 四类 Service 选型速查\n\n| Service 类型 | 访问范围 | 典型用途 |\n| :--- | :--- | :--- |\n| **`ClusterIP`（默认）** | 仅集群内部 | 微服务间通过 `svc-name.namespace.svc.cluster.local` 互调 |\n| `NodePort` | 宿主机固定端口（30000–32767） | 测试环境临时暴露或云 LB 后端节点 |\n| `LoadBalancer` | 云厂商公网/内网 LB | 直接对外暴露 TCP/UDP 或 Ingress Controller 入口 |\n| `Headless（clusterIP: None）` | 直接返回各 Pod IP A 记录 | StatefulSet 数据库集群（如 Redis/Kafka 节点互连） |\n\n## 2. Ingress 七层统一入口\n相比给每个微服务都买一个昂贵的云 LoadBalancer，**Ingress**（如 Nginx Ingress / Envoy Gateway）复用同一个公网入口，按域名（Host）和路径（Path）统一转发流量并集中托管 HTTPS TLS 证书。",
+    "knowledgePoints": [
+      "k8-kp-0004",
+      "k8-kp-0005"
+    ],
+    "estimatedMinutes": 40
   },
   {
     "id": "mod-kubernetes-basic-l-4",
     "courseId": "mod-kubernetes-basic-c-2",
     "order": 2,
-    "title": "多阶段构建 (Multi-stage) 最佳实践",
+    "title": "ConfigMap 与 Secret 配置解耦与安全边界",
     "slug": "lesson-2-2",
-    "summary": "如何将镜像体积缩小 90% 以上的生产级构建优化方案。",
-    "contentMarkdown": "# 多阶段构建 (Multi-stage) 最佳实践\n          \n## 1. 概述与背景\n在进行 `Kubernetes与容器编排基础` 的开发实践中，`多阶段构建 (Multi-stage) 最佳实践` 扮演着非常关键的底层支柱角色。本章节将重点解构其核心运行逻辑。\n\n> [!NOTE]\n> 实践本章前，请确保您的本地运行时版本满足模块要求的最新 LTS 标准。\n\n## 2. 核心原理与拓扑图\n其运作逻辑可以用以下三个层级来描述：\n1. **输入解析层**：捕获客户端请求参数，进行类型预校验。\n2. **处理调度层**：基于核心哈希分配算法定位工作节点，防范并发冲突。\n3. **输出回调层**：完成结果状态原子提交，清空缓存生命周期。\n\n## 3. 代码演练与实战演示\n以下是用于处理该模块逻辑的核心配置或执行程序：\n\n```dockerfile\nFROM node:20-alpine AS builder\nWORKDIR /app\nCOPY package*.json ./\nRUN npm ci\nCOPY . .\nRUN npm run build\n\nFROM nginx:alpine\nCOPY --from=builder /app/dist /usr/share/nginx/html\nEXPOSE 80\nCMD [\"nginx\", \"-g\", \"daemon off;\"]\n```\n\n## 4. 最佳实践避坑指南\n- 务必避免在高并发主循环中进行同步 IO 操作，容易导致 CPU 级死锁。\n- 始终为临时运行缓存设置合理的最大生命周期过期限制（TTL），防止内存泄露。\n",
-    "knowledgePoints": [],
-    "estimatedMinutes": 20
+    "summary": "区分环境变量注入与挂载卷热更新的差异，并认清 K8s Secret 默认只是 Base64 编码而非加密。",
+    "contentMarkdown": "# ConfigMap 与 Secret 配置解耦与安全边界\n\n## 1. 环境变量 vs 卷挂载\n- **以环境变量注入**：简单直观，但 ConfigMap 更新后**不会自动生效**，必须重启 Pod。\n- **以 Volume 挂载为配置文件**：ConfigMap 更新后，kubelet 会自动同步更新容器内文件（注意不能用 `subPath`，否则不会热更新）。\n\n> [!WARNING]\n> **常见安全误区**：Kubernetes Secret 默认仅对内容做 **Base64 编码**，任何人有权限读取 Secret 或 etcd 都能秒级解码！生产环境必须开启 etcd 静态加密（Encryption at Rest）、收紧 RBAC 权限，或结合 External Secrets Operator 对接云 KMS/Vault，绝不把明文 Secret 提交到 Git 仓库。",
+    "knowledgePoints": [
+      "k8-kp-0006",
+      "k8-kp-0007",
+      "k8-kp-0013"
+    ],
+    "estimatedMinutes": 35
+  },
+  {
+    "id": "mod-kubernetes-basic-l-5",
+    "courseId": "mod-kubernetes-basic-c-3",
+    "order": 1,
+    "title": "三大健康探针：Startup、Readiness 与 Liveness",
+    "slug": "lesson-3-1",
+    "summary": "彻底分清就绪探针与存活探针的动作差异，避免把外部数据库故障写进 Liveness 导致全集群雪崩重启。",
+    "contentMarkdown": "# 三大健康探针：Startup、Readiness 与 Liveness\n\n## 1. 三类探针的核心区别\n\n| 探针 | 失败后的 K8s 动作 | 适用目的 |\n| :--- | :--- | :--- |\n| **`startupProbe`** | 超时后重启容器（成功前屏蔽另外两个探针） | 保护启动慢的应用（如 JVM/大模型权重加载），避免启动一半被误杀 |\n| **`readinessProbe`** | **将 Pod 从 Service Endpoints 摘除（不重启）** | 流量摘除：应用未预热完或暂时过载时先不接新流量 |\n| **`livenessProbe`** | **杀掉并重启容器** | 进程自愈：仅用于检测死锁、彻底卡死的不可恢复状态 |\n\n> [!IMPORTANT]\n> **血泪教训**：`livenessProbe` 的 `/healthz` 接口**绝不要去检查下游 MySQL/Redis 是否连通**！否则一旦数据库抖动 10 秒，K8s 会误以为所有业务容器都死锁了，把几百个业务 Pod 同时重启引发更大雪崩！下游依赖检查只放在 `readinessProbe`（且需谨慎评估）。",
+    "knowledgePoints": [
+      "k8-kp-0015"
+    ],
+    "estimatedMinutes": 40,
+    "practiceQuestionIds": [
+      "mod-kubernetes-basic-q-25"
+    ]
+  },
+  {
+    "id": "mod-kubernetes-basic-l-6",
+    "courseId": "mod-kubernetes-basic-c-3",
+    "order": 2,
+    "title": "Requests/Limits、QoS 分级与 HPA 自动伸缩",
+    "slug": "lesson-3-2",
+    "summary": "理解 CPU 限流（Throttling）与内存硬限（OOMKilled）的不同行为，并配置基于指标的 HPA 弹性扩容。",
+    "contentMarkdown": "# Requests/Limits、QoS 分级与 HPA 自动伸缩\n\n## 1. Requests 决定调度，Limits 决定上限\n- **CPU 是可压缩资源**：超出 `limits.cpu` 只会被 CFS 限流变慢（CPU Throttling），不会被杀。\n- **内存是不可压缩资源**：超出 `limits.memory` 会直接触发内核 **OOMKilled（Exit Code 137）**。\n- **QoS 驱逐优先级**：节点内存告急时，K8s 优先驱逐 `BestEffort`（未设任何配额）→ 再驱逐 `Burstable`（Requests < Limits）→ 最后才动 **`Guaranteed`**（Requests == Limits，核心业务推荐）。\n\n## 2. HPA 水平自动扩缩容\nHPA（HorizontalPodAutoscaler）周期性从 Metrics Server 拉取 Pod CPU/内存或自定义 QPS 指标，自动调整 Deployment 副本数（前提是 Pod **必须配置 `resources.requests`**，否则 HPA 无法计算使用率百分比）。",
+    "knowledgePoints": [
+      "k8-kp-0002",
+      "k8-kp-0012"
+    ],
+    "estimatedMinutes": 40,
+    "practiceQuestionIds": [
+      "mod-kubernetes-basic-q-26"
+    ]
+  },
+  {
+    "id": "mod-kubernetes-basic-l-7",
+    "courseId": "mod-kubernetes-basic-c-4",
+    "order": 1,
+    "title": "StatefulSet、PV/PVC 与有状态服务编排",
+    "slug": "lesson-4-1",
+    "summary": "理解数据库/消息队列为何不能用 Deployment，掌握 StatefulSet 稳定网络标识、有序启停与独立 PVC 绑定。",
+    "contentMarkdown": "# StatefulSet、PV/PVC 与有状态服务编排\n\n## 1. Deployment vs StatefulSet 核心差异\nDeployment 里的每个 Pod 都是无差别的“牲口”，名字随机、共用模板、随时替换；而数据库主从、Kafka Broker、ZooKeeper 等有状态集群需要三大保证，这正是 **StatefulSet** 的专长：\n1. **稳定的网络拓扑**：Pod 按 `app-0`、`app-1`、`app-2` 固定编号，配合 Headless Service 拥有永久不变的 DNS 域名，重启后身份不变。\n2. **稳定的独立持久化存储**：通过 `volumeClaimTemplates` 为每个序号 Pod 自动绑定专属 **PVC（PersistentVolumeClaim）**，Pod 漂移到其他节点后仍挂回原来的数据盘。\n3. **严格有序的部署与扩缩容**：按 `0 → 1 → 2` 顺序启动就绪，缩容时按 `2 → 1 → 0` 逆序安全下线。",
+    "knowledgePoints": [
+      "k8-kp-0002",
+      "k8-kp-0009",
+      "k8-kp-0008"
+    ],
+    "estimatedMinutes": 40,
+    "practiceQuestionIds": [
+      "mod-kubernetes-basic-q-27"
+    ]
+  },
+  {
+    "id": "mod-kubernetes-basic-l-8",
+    "courseId": "mod-kubernetes-basic-c-4",
+    "order": 2,
+    "title": "线上 K8s 故障排障三板斧：Pending / CrashLoop / OOM",
+    "slug": "lesson-4-2",
+    "summary": "建立标准排障命令流，5 分钟内定位绝大多数 Pod 启动失败、不断重启与流量不通问题。",
+    "contentMarkdown": "# 线上 K8s 故障排障三板斧：Pending / CrashLoop / OOM\n\n## 1. 黄金排障四条命令\n```bash\nkubectl get pods -o wide                     # 1. 看状态、重启次数与所在节点\nkubectl describe pod <pod-name>              # 2. 重点看底部 Events（调度失败/拉镜像失败/探针失败）\nkubectl logs <pod-name> --previous           # 3. 看上一次崩溃退出前的最后报错日志\nkubectl get endpoints <svc-name>             # 4. 排查 Service 流量不通：确认 Endpoints 列表非空\n```\n\n## 2. 高频异常速查表\n\n| Pod 状态 | 常见根因 | 排查重点 |\n| :--- | :--- | :--- |\n| `Pending` | 集群 CPU/内存不足、PVC 未绑定、亲和性/污点不匹配 | `describe pod` 的 `FailedScheduling` 事件 |\n| `ImagePullBackOff` | 镜像名/Tag 拼错、私有仓库缺少 `imagePullSecrets` | 核对镜像地址与凭证 |\n| `CrashLoopBackOff` | 启动命令报错、缺环境变量、健康探针误杀 | `kubectl logs --previous` 与退出码（`137` 为 OOM，`1` 为程序异常） |",
+    "knowledgePoints": [
+      "k8-kp-0001",
+      "k8-kp-0002",
+      "k8-kp-0004"
+    ],
+    "estimatedMinutes": 40,
+    "practiceQuestionIds": [
+      "mod-kubernetes-basic-q-28"
+    ]
   }
 ]

@@ -29,13 +29,19 @@
       "K8s"
     ],
     "difficulty": "easy",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-kubernetes-basic-q-1",
+      "mod-kubernetes-basic-q-19"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-03T00:00:00.000Z",
     "title": "Pod",
     "summary": "最小部署单元",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-kubernetes-basic-q-1",
+      "mod-kubernetes-basic-q-19"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Pod\n\n最小部署单元",
@@ -50,13 +56,19 @@
       "K8s"
     ],
     "difficulty": "easy",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-kubernetes-basic-q-2",
+      "mod-kubernetes-basic-q-10"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-03T00:00:00.000Z",
     "title": "Deployment",
     "summary": "声明式更新",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-kubernetes-basic-q-2",
+      "mod-kubernetes-basic-q-10"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Deployment\n\n声明式更新",
@@ -71,13 +83,19 @@
       "K8s"
     ],
     "difficulty": "easy",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-kubernetes-basic-q-3",
+      "mod-kubernetes-basic-q-4"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-03T00:00:00.000Z",
     "title": "Service",
     "summary": "网络代理",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-kubernetes-basic-q-3",
+      "mod-kubernetes-basic-q-4"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Service\n\n网络代理",
@@ -92,13 +110,17 @@
       "K8s"
     ],
     "difficulty": "easy",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-kubernetes-basic-q-11"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-03T00:00:00.000Z",
     "title": "Ingress",
     "summary": "流量入口",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-kubernetes-basic-q-11"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Ingress\n\n流量入口",
@@ -134,13 +156,19 @@
       "K8s"
     ],
     "difficulty": "easy",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-kubernetes-basic-q-7",
+      "mod-kubernetes-basic-q-22"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-03T00:00:00.000Z",
     "title": "Secret",
     "summary": "安全配置",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-kubernetes-basic-q-7",
+      "mod-kubernetes-basic-q-22"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Secret\n\n安全配置",
@@ -197,13 +225,17 @@
       "K8s"
     ],
     "difficulty": "medium",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-kubernetes-basic-q-17"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-03T00:00:00.000Z",
     "title": "Namespace",
     "summary": "资源隔离",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-kubernetes-basic-q-17"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Namespace\n\n资源隔离",
@@ -218,13 +250,17 @@
       "K8s"
     ],
     "difficulty": "medium",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-kubernetes-basic-q-14"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-03T00:00:00.000Z",
     "title": "Helm",
     "summary": "包管理器",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-kubernetes-basic-q-14"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# Helm\n\n包管理器",
@@ -239,13 +275,17 @@
       "K8s"
     ],
     "difficulty": "medium",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-kubernetes-basic-q-24"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-03T00:00:00.000Z",
     "title": "HPA",
     "summary": "自动伸缩",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-kubernetes-basic-q-24"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# HPA\n\n自动伸缩",
@@ -302,13 +342,17 @@
       "K8s"
     ],
     "difficulty": "medium",
-    "relatedQuestionIds": [],
+    "relatedQuestionIds": [
+      "mod-kubernetes-basic-q-8"
+    ],
     "relatedCaseIds": [],
     "relatedGlossaryIds": [],
     "updatedAt": "2026-07-03T00:00:00.000Z",
     "title": "探针",
     "summary": "健康检查",
-    "relatedQuestions": [],
+    "relatedQuestions": [
+      "mod-kubernetes-basic-q-8"
+    ],
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# 探针\n\n健康检查",
@@ -333,7 +377,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念16\n\nK8s概念",
-    "slug": "k8s概念16"
+    "slug": "k8s概念16",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0017",
@@ -354,7 +399,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念17\n\nK8s概念",
-    "slug": "k8s概念17"
+    "slug": "k8s概念17",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0018",
@@ -375,7 +421,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念18\n\nK8s概念",
-    "slug": "k8s概念18"
+    "slug": "k8s概念18",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0019",
@@ -396,7 +443,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念19\n\nK8s概念",
-    "slug": "k8s概念19"
+    "slug": "k8s概念19",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0020",
@@ -417,7 +465,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念20\n\nK8s概念",
-    "slug": "k8s概念20"
+    "slug": "k8s概念20",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0021",
@@ -438,7 +487,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念21\n\nK8s概念",
-    "slug": "k8s概念21"
+    "slug": "k8s概念21",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0022",
@@ -459,7 +509,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念22\n\nK8s概念",
-    "slug": "k8s概念22"
+    "slug": "k8s概念22",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0023",
@@ -480,7 +531,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念23\n\nK8s概念",
-    "slug": "k8s概念23"
+    "slug": "k8s概念23",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0024",
@@ -501,7 +553,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念24\n\nK8s概念",
-    "slug": "k8s概念24"
+    "slug": "k8s概念24",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0025",
@@ -522,7 +575,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念25\n\nK8s概念",
-    "slug": "k8s概念25"
+    "slug": "k8s概念25",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0026",
@@ -543,7 +597,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念26\n\nK8s概念",
-    "slug": "k8s概念26"
+    "slug": "k8s概念26",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0027",
@@ -564,7 +619,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念27\n\nK8s概念",
-    "slug": "k8s概念27"
+    "slug": "k8s概念27",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0028",
@@ -585,7 +641,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念28\n\nK8s概念",
-    "slug": "k8s概念28"
+    "slug": "k8s概念28",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0029",
@@ -606,7 +663,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念29\n\nK8s概念",
-    "slug": "k8s概念29"
+    "slug": "k8s概念29",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0030",
@@ -627,7 +685,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念30\n\nK8s概念",
-    "slug": "k8s概念30"
+    "slug": "k8s概念30",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0031",
@@ -648,7 +707,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念31\n\nK8s概念",
-    "slug": "k8s概念31"
+    "slug": "k8s概念31",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0032",
@@ -669,7 +729,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念32\n\nK8s概念",
-    "slug": "k8s概念32"
+    "slug": "k8s概念32",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0033",
@@ -690,7 +751,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念33\n\nK8s概念",
-    "slug": "k8s概念33"
+    "slug": "k8s概念33",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0034",
@@ -711,7 +773,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念34\n\nK8s概念",
-    "slug": "k8s概念34"
+    "slug": "k8s概念34",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0035",
@@ -732,7 +795,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念35\n\nK8s概念",
-    "slug": "k8s概念35"
+    "slug": "k8s概念35",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0036",
@@ -753,7 +817,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念36\n\nK8s概念",
-    "slug": "k8s概念36"
+    "slug": "k8s概念36",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0037",
@@ -774,7 +839,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念37\n\nK8s概念",
-    "slug": "k8s概念37"
+    "slug": "k8s概念37",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0038",
@@ -795,7 +861,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念38\n\nK8s概念",
-    "slug": "k8s概念38"
+    "slug": "k8s概念38",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0039",
@@ -816,7 +883,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念39\n\nK8s概念",
-    "slug": "k8s概念39"
+    "slug": "k8s概念39",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0040",
@@ -837,7 +905,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念40\n\nK8s概念",
-    "slug": "k8s概念40"
+    "slug": "k8s概念40",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0041",
@@ -858,7 +927,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念41\n\nK8s概念",
-    "slug": "k8s概念41"
+    "slug": "k8s概念41",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0042",
@@ -879,7 +949,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念42\n\nK8s概念",
-    "slug": "k8s概念42"
+    "slug": "k8s概念42",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0043",
@@ -900,7 +971,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念43\n\nK8s概念",
-    "slug": "k8s概念43"
+    "slug": "k8s概念43",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0044",
@@ -921,7 +993,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念44\n\nK8s概念",
-    "slug": "k8s概念44"
+    "slug": "k8s概念44",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0045",
@@ -942,7 +1015,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念45\n\nK8s概念",
-    "slug": "k8s概念45"
+    "slug": "k8s概念45",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0046",
@@ -963,7 +1037,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念46\n\nK8s概念",
-    "slug": "k8s概念46"
+    "slug": "k8s概念46",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0047",
@@ -984,7 +1059,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念47\n\nK8s概念",
-    "slug": "k8s概念47"
+    "slug": "k8s概念47",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0048",
@@ -1005,7 +1081,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念48\n\nK8s概念",
-    "slug": "k8s概念48"
+    "slug": "k8s概念48",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0049",
@@ -1026,7 +1103,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念49\n\nK8s概念",
-    "slug": "k8s概念49"
+    "slug": "k8s概念49",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0050",
@@ -1047,7 +1125,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念50\n\nK8s概念",
-    "slug": "k8s概念50"
+    "slug": "k8s概念50",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0051",
@@ -1068,7 +1147,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念51\n\nK8s概念",
-    "slug": "k8s概念51"
+    "slug": "k8s概念51",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0052",
@@ -1089,7 +1169,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念52\n\nK8s概念",
-    "slug": "k8s概念52"
+    "slug": "k8s概念52",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0053",
@@ -1110,7 +1191,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念53\n\nK8s概念",
-    "slug": "k8s概念53"
+    "slug": "k8s概念53",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0054",
@@ -1131,7 +1213,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念54\n\nK8s概念",
-    "slug": "k8s概念54"
+    "slug": "k8s概念54",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0055",
@@ -1152,7 +1235,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念55\n\nK8s概念",
-    "slug": "k8s概念55"
+    "slug": "k8s概念55",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0056",
@@ -1173,7 +1257,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念56\n\nK8s概念",
-    "slug": "k8s概念56"
+    "slug": "k8s概念56",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0057",
@@ -1194,7 +1279,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念57\n\nK8s概念",
-    "slug": "k8s概念57"
+    "slug": "k8s概念57",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0058",
@@ -1215,7 +1301,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念58\n\nK8s概念",
-    "slug": "k8s概念58"
+    "slug": "k8s概念58",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0059",
@@ -1236,7 +1323,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念59\n\nK8s概念",
-    "slug": "k8s概念59"
+    "slug": "k8s概念59",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0060",
@@ -1257,7 +1345,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念60\n\nK8s概念",
-    "slug": "k8s概念60"
+    "slug": "k8s概念60",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0061",
@@ -1278,7 +1367,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念61\n\nK8s概念",
-    "slug": "k8s概念61"
+    "slug": "k8s概念61",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0062",
@@ -1299,7 +1389,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念62\n\nK8s概念",
-    "slug": "k8s概念62"
+    "slug": "k8s概念62",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0063",
@@ -1320,7 +1411,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念63\n\nK8s概念",
-    "slug": "k8s概念63"
+    "slug": "k8s概念63",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0064",
@@ -1341,7 +1433,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念64\n\nK8s概念",
-    "slug": "k8s概念64"
+    "slug": "k8s概念64",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0065",
@@ -1362,7 +1455,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念65\n\nK8s概念",
-    "slug": "k8s概念65"
+    "slug": "k8s概念65",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0066",
@@ -1383,7 +1477,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念66\n\nK8s概念",
-    "slug": "k8s概念66"
+    "slug": "k8s概念66",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0067",
@@ -1404,7 +1499,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念67\n\nK8s概念",
-    "slug": "k8s概念67"
+    "slug": "k8s概念67",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0068",
@@ -1425,7 +1521,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念68\n\nK8s概念",
-    "slug": "k8s概念68"
+    "slug": "k8s概念68",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0069",
@@ -1446,7 +1543,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念69\n\nK8s概念",
-    "slug": "k8s概念69"
+    "slug": "k8s概念69",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0070",
@@ -1467,7 +1565,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念70\n\nK8s概念",
-    "slug": "k8s概念70"
+    "slug": "k8s概念70",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0071",
@@ -1488,7 +1587,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念71\n\nK8s概念",
-    "slug": "k8s概念71"
+    "slug": "k8s概念71",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0072",
@@ -1509,7 +1609,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念72\n\nK8s概念",
-    "slug": "k8s概念72"
+    "slug": "k8s概念72",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0073",
@@ -1530,7 +1631,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念73\n\nK8s概念",
-    "slug": "k8s概念73"
+    "slug": "k8s概念73",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0074",
@@ -1551,7 +1653,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念74\n\nK8s概念",
-    "slug": "k8s概念74"
+    "slug": "k8s概念74",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0075",
@@ -1572,7 +1675,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念75\n\nK8s概念",
-    "slug": "k8s概念75"
+    "slug": "k8s概念75",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0076",
@@ -1593,7 +1697,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念76\n\nK8s概念",
-    "slug": "k8s概念76"
+    "slug": "k8s概念76",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0077",
@@ -1614,7 +1719,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念77\n\nK8s概念",
-    "slug": "k8s概念77"
+    "slug": "k8s概念77",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0078",
@@ -1635,7 +1741,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念78\n\nK8s概念",
-    "slug": "k8s概念78"
+    "slug": "k8s概念78",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0079",
@@ -1656,7 +1763,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念79\n\nK8s概念",
-    "slug": "k8s概念79"
+    "slug": "k8s概念79",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0080",
@@ -1677,7 +1785,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念80\n\nK8s概念",
-    "slug": "k8s概念80"
+    "slug": "k8s概念80",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0081",
@@ -1698,7 +1807,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念81\n\nK8s概念",
-    "slug": "k8s概念81"
+    "slug": "k8s概念81",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0082",
@@ -1719,7 +1829,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念82\n\nK8s概念",
-    "slug": "k8s概念82"
+    "slug": "k8s概念82",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0083",
@@ -1740,7 +1851,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念83\n\nK8s概念",
-    "slug": "k8s概念83"
+    "slug": "k8s概念83",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0084",
@@ -1761,7 +1873,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念84\n\nK8s概念",
-    "slug": "k8s概念84"
+    "slug": "k8s概念84",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0085",
@@ -1782,7 +1895,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念85\n\nK8s概念",
-    "slug": "k8s概念85"
+    "slug": "k8s概念85",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0086",
@@ -1803,7 +1917,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念86\n\nK8s概念",
-    "slug": "k8s概念86"
+    "slug": "k8s概念86",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0087",
@@ -1824,7 +1939,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念87\n\nK8s概念",
-    "slug": "k8s概念87"
+    "slug": "k8s概念87",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0088",
@@ -1845,7 +1961,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念88\n\nK8s概念",
-    "slug": "k8s概念88"
+    "slug": "k8s概念88",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0089",
@@ -1866,7 +1983,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念89\n\nK8s概念",
-    "slug": "k8s概念89"
+    "slug": "k8s概念89",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0090",
@@ -1887,7 +2005,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念90\n\nK8s概念",
-    "slug": "k8s概念90"
+    "slug": "k8s概念90",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0091",
@@ -1908,7 +2027,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念91\n\nK8s概念",
-    "slug": "k8s概念91"
+    "slug": "k8s概念91",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0092",
@@ -1929,7 +2049,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念92\n\nK8s概念",
-    "slug": "k8s概念92"
+    "slug": "k8s概念92",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0093",
@@ -1950,7 +2071,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念93\n\nK8s概念",
-    "slug": "k8s概念93"
+    "slug": "k8s概念93",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0094",
@@ -1971,7 +2093,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念94\n\nK8s概念",
-    "slug": "k8s概念94"
+    "slug": "k8s概念94",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0095",
@@ -1992,7 +2115,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念95\n\nK8s概念",
-    "slug": "k8s概念95"
+    "slug": "k8s概念95",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0096",
@@ -2013,7 +2137,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念96\n\nK8s概念",
-    "slug": "k8s概念96"
+    "slug": "k8s概念96",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0097",
@@ -2034,7 +2159,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念97\n\nK8s概念",
-    "slug": "k8s概念97"
+    "slug": "k8s概念97",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0098",
@@ -2055,7 +2181,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念98\n\nK8s概念",
-    "slug": "k8s概念98"
+    "slug": "k8s概念98",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0099",
@@ -2076,7 +2203,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念99\n\nK8s概念",
-    "slug": "k8s概念99"
+    "slug": "k8s概念99",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0100",
@@ -2097,7 +2225,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念100\n\nK8s概念",
-    "slug": "k8s概念100"
+    "slug": "k8s概念100",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0101",
@@ -2118,7 +2247,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念101\n\nK8s概念",
-    "slug": "k8s概念101"
+    "slug": "k8s概念101",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0102",
@@ -2139,7 +2269,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念102\n\nK8s概念",
-    "slug": "k8s概念102"
+    "slug": "k8s概念102",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0103",
@@ -2160,7 +2291,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念103\n\nK8s概念",
-    "slug": "k8s概念103"
+    "slug": "k8s概念103",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0104",
@@ -2181,7 +2313,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念104\n\nK8s概念",
-    "slug": "k8s概念104"
+    "slug": "k8s概念104",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0105",
@@ -2202,7 +2335,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念105\n\nK8s概念",
-    "slug": "k8s概念105"
+    "slug": "k8s概念105",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0106",
@@ -2223,7 +2357,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念106\n\nK8s概念",
-    "slug": "k8s概念106"
+    "slug": "k8s概念106",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0107",
@@ -2244,7 +2379,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念107\n\nK8s概念",
-    "slug": "k8s概念107"
+    "slug": "k8s概念107",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0108",
@@ -2265,7 +2401,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念108\n\nK8s概念",
-    "slug": "k8s概念108"
+    "slug": "k8s概念108",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0109",
@@ -2286,7 +2423,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念109\n\nK8s概念",
-    "slug": "k8s概念109"
+    "slug": "k8s概念109",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0110",
@@ -2307,7 +2445,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念110\n\nK8s概念",
-    "slug": "k8s概念110"
+    "slug": "k8s概念110",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0111",
@@ -2328,7 +2467,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念111\n\nK8s概念",
-    "slug": "k8s概念111"
+    "slug": "k8s概念111",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0112",
@@ -2349,7 +2489,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念112\n\nK8s概念",
-    "slug": "k8s概念112"
+    "slug": "k8s概念112",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0113",
@@ -2370,7 +2511,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念113\n\nK8s概念",
-    "slug": "k8s概念113"
+    "slug": "k8s概念113",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0114",
@@ -2391,7 +2533,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念114\n\nK8s概念",
-    "slug": "k8s概念114"
+    "slug": "k8s概念114",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0115",
@@ -2412,7 +2555,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念115\n\nK8s概念",
-    "slug": "k8s概念115"
+    "slug": "k8s概念115",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0116",
@@ -2433,7 +2577,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念116\n\nK8s概念",
-    "slug": "k8s概念116"
+    "slug": "k8s概念116",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0117",
@@ -2454,7 +2599,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念117\n\nK8s概念",
-    "slug": "k8s概念117"
+    "slug": "k8s概念117",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0118",
@@ -2475,7 +2621,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念118\n\nK8s概念",
-    "slug": "k8s概念118"
+    "slug": "k8s概念118",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0119",
@@ -2496,7 +2643,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念119\n\nK8s概念",
-    "slug": "k8s概念119"
+    "slug": "k8s概念119",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0120",
@@ -2517,7 +2665,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念120\n\nK8s概念",
-    "slug": "k8s概念120"
+    "slug": "k8s概念120",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0121",
@@ -2538,7 +2687,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念121\n\nK8s概念",
-    "slug": "k8s概念121"
+    "slug": "k8s概念121",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0122",
@@ -2559,7 +2709,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念122\n\nK8s概念",
-    "slug": "k8s概念122"
+    "slug": "k8s概念122",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0123",
@@ -2580,7 +2731,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念123\n\nK8s概念",
-    "slug": "k8s概念123"
+    "slug": "k8s概念123",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0124",
@@ -2601,7 +2753,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念124\n\nK8s概念",
-    "slug": "k8s概念124"
+    "slug": "k8s概念124",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0125",
@@ -2622,7 +2775,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念125\n\nK8s概念",
-    "slug": "k8s概念125"
+    "slug": "k8s概念125",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0126",
@@ -2643,7 +2797,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念126\n\nK8s概念",
-    "slug": "k8s概念126"
+    "slug": "k8s概念126",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0127",
@@ -2664,7 +2819,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念127\n\nK8s概念",
-    "slug": "k8s概念127"
+    "slug": "k8s概念127",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0128",
@@ -2685,7 +2841,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念128\n\nK8s概念",
-    "slug": "k8s概念128"
+    "slug": "k8s概念128",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0129",
@@ -2706,7 +2863,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念129\n\nK8s概念",
-    "slug": "k8s概念129"
+    "slug": "k8s概念129",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0130",
@@ -2727,7 +2885,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念130\n\nK8s概念",
-    "slug": "k8s概念130"
+    "slug": "k8s概念130",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0131",
@@ -2748,7 +2907,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念131\n\nK8s概念",
-    "slug": "k8s概念131"
+    "slug": "k8s概念131",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0132",
@@ -2769,7 +2929,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念132\n\nK8s概念",
-    "slug": "k8s概念132"
+    "slug": "k8s概念132",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0133",
@@ -2790,7 +2951,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念133\n\nK8s概念",
-    "slug": "k8s概念133"
+    "slug": "k8s概念133",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0134",
@@ -2811,7 +2973,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念134\n\nK8s概念",
-    "slug": "k8s概念134"
+    "slug": "k8s概念134",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0135",
@@ -2832,7 +2995,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念135\n\nK8s概念",
-    "slug": "k8s概念135"
+    "slug": "k8s概念135",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0136",
@@ -2853,7 +3017,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念136\n\nK8s概念",
-    "slug": "k8s概念136"
+    "slug": "k8s概念136",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0137",
@@ -2874,7 +3039,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念137\n\nK8s概念",
-    "slug": "k8s概念137"
+    "slug": "k8s概念137",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0138",
@@ -2895,7 +3061,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念138\n\nK8s概念",
-    "slug": "k8s概念138"
+    "slug": "k8s概念138",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0139",
@@ -2916,7 +3083,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念139\n\nK8s概念",
-    "slug": "k8s概念139"
+    "slug": "k8s概念139",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0140",
@@ -2937,7 +3105,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念140\n\nK8s概念",
-    "slug": "k8s概念140"
+    "slug": "k8s概念140",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0141",
@@ -2958,7 +3127,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念141\n\nK8s概念",
-    "slug": "k8s概念141"
+    "slug": "k8s概念141",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0142",
@@ -2979,7 +3149,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念142\n\nK8s概念",
-    "slug": "k8s概念142"
+    "slug": "k8s概念142",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0143",
@@ -3000,7 +3171,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念143\n\nK8s概念",
-    "slug": "k8s概念143"
+    "slug": "k8s概念143",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0144",
@@ -3021,7 +3193,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念144\n\nK8s概念",
-    "slug": "k8s概念144"
+    "slug": "k8s概念144",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0145",
@@ -3042,7 +3215,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念145\n\nK8s概念",
-    "slug": "k8s概念145"
+    "slug": "k8s概念145",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0146",
@@ -3063,7 +3237,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念146\n\nK8s概念",
-    "slug": "k8s概念146"
+    "slug": "k8s概念146",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0147",
@@ -3084,7 +3259,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念147\n\nK8s概念",
-    "slug": "k8s概念147"
+    "slug": "k8s概念147",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0148",
@@ -3105,7 +3281,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念148\n\nK8s概念",
-    "slug": "k8s概念148"
+    "slug": "k8s概念148",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0149",
@@ -3126,7 +3303,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念149\n\nK8s概念",
-    "slug": "k8s概念149"
+    "slug": "k8s概念149",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0150",
@@ -3147,7 +3325,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念150\n\nK8s概念",
-    "slug": "k8s概念150"
+    "slug": "k8s概念150",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0151",
@@ -3168,7 +3347,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念151\n\nK8s概念",
-    "slug": "k8s概念151"
+    "slug": "k8s概念151",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0152",
@@ -3189,7 +3369,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念152\n\nK8s概念",
-    "slug": "k8s概念152"
+    "slug": "k8s概念152",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0153",
@@ -3210,7 +3391,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念153\n\nK8s概念",
-    "slug": "k8s概念153"
+    "slug": "k8s概念153",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0154",
@@ -3231,7 +3413,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念154\n\nK8s概念",
-    "slug": "k8s概念154"
+    "slug": "k8s概念154",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0155",
@@ -3252,7 +3435,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念155\n\nK8s概念",
-    "slug": "k8s概念155"
+    "slug": "k8s概念155",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0156",
@@ -3273,7 +3457,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念156\n\nK8s概念",
-    "slug": "k8s概念156"
+    "slug": "k8s概念156",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0157",
@@ -3294,7 +3479,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念157\n\nK8s概念",
-    "slug": "k8s概念157"
+    "slug": "k8s概念157",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0158",
@@ -3315,7 +3501,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念158\n\nK8s概念",
-    "slug": "k8s概念158"
+    "slug": "k8s概念158",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0159",
@@ -3336,7 +3523,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念159\n\nK8s概念",
-    "slug": "k8s概念159"
+    "slug": "k8s概念159",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0160",
@@ -3357,7 +3545,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念160\n\nK8s概念",
-    "slug": "k8s概念160"
+    "slug": "k8s概念160",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0161",
@@ -3378,7 +3567,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念161\n\nK8s概念",
-    "slug": "k8s概念161"
+    "slug": "k8s概念161",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0162",
@@ -3399,7 +3589,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念162\n\nK8s概念",
-    "slug": "k8s概念162"
+    "slug": "k8s概念162",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0163",
@@ -3420,7 +3611,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念163\n\nK8s概念",
-    "slug": "k8s概念163"
+    "slug": "k8s概念163",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0164",
@@ -3441,7 +3633,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念164\n\nK8s概念",
-    "slug": "k8s概念164"
+    "slug": "k8s概念164",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0165",
@@ -3462,7 +3655,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念165\n\nK8s概念",
-    "slug": "k8s概念165"
+    "slug": "k8s概念165",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0166",
@@ -3483,7 +3677,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念166\n\nK8s概念",
-    "slug": "k8s概念166"
+    "slug": "k8s概念166",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0167",
@@ -3504,7 +3699,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念167\n\nK8s概念",
-    "slug": "k8s概念167"
+    "slug": "k8s概念167",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0168",
@@ -3525,7 +3721,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念168\n\nK8s概念",
-    "slug": "k8s概念168"
+    "slug": "k8s概念168",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0169",
@@ -3546,7 +3743,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念169\n\nK8s概念",
-    "slug": "k8s概念169"
+    "slug": "k8s概念169",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0170",
@@ -3567,7 +3765,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念170\n\nK8s概念",
-    "slug": "k8s概念170"
+    "slug": "k8s概念170",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0171",
@@ -3588,7 +3787,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念171\n\nK8s概念",
-    "slug": "k8s概念171"
+    "slug": "k8s概念171",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0172",
@@ -3609,7 +3809,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念172\n\nK8s概念",
-    "slug": "k8s概念172"
+    "slug": "k8s概念172",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0173",
@@ -3630,7 +3831,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念173\n\nK8s概念",
-    "slug": "k8s概念173"
+    "slug": "k8s概念173",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0174",
@@ -3651,7 +3853,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念174\n\nK8s概念",
-    "slug": "k8s概念174"
+    "slug": "k8s概念174",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0175",
@@ -3672,7 +3875,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念175\n\nK8s概念",
-    "slug": "k8s概念175"
+    "slug": "k8s概念175",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0176",
@@ -3693,7 +3897,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念176\n\nK8s概念",
-    "slug": "k8s概念176"
+    "slug": "k8s概念176",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0177",
@@ -3714,7 +3919,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念177\n\nK8s概念",
-    "slug": "k8s概念177"
+    "slug": "k8s概念177",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0178",
@@ -3735,7 +3941,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念178\n\nK8s概念",
-    "slug": "k8s概念178"
+    "slug": "k8s概念178",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0179",
@@ -3756,7 +3963,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念179\n\nK8s概念",
-    "slug": "k8s概念179"
+    "slug": "k8s概念179",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0180",
@@ -3777,7 +3985,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念180\n\nK8s概念",
-    "slug": "k8s概念180"
+    "slug": "k8s概念180",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0181",
@@ -3798,7 +4007,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念181\n\nK8s概念",
-    "slug": "k8s概念181"
+    "slug": "k8s概念181",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0182",
@@ -3819,7 +4029,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念182\n\nK8s概念",
-    "slug": "k8s概念182"
+    "slug": "k8s概念182",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0183",
@@ -3840,7 +4051,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念183\n\nK8s概念",
-    "slug": "k8s概念183"
+    "slug": "k8s概念183",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0184",
@@ -3861,7 +4073,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念184\n\nK8s概念",
-    "slug": "k8s概念184"
+    "slug": "k8s概念184",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0185",
@@ -3882,7 +4095,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念185\n\nK8s概念",
-    "slug": "k8s概念185"
+    "slug": "k8s概念185",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0186",
@@ -3903,7 +4117,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念186\n\nK8s概念",
-    "slug": "k8s概念186"
+    "slug": "k8s概念186",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0187",
@@ -3924,7 +4139,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念187\n\nK8s概念",
-    "slug": "k8s概念187"
+    "slug": "k8s概念187",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0188",
@@ -3945,7 +4161,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念188\n\nK8s概念",
-    "slug": "k8s概念188"
+    "slug": "k8s概念188",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0189",
@@ -3966,7 +4183,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念189\n\nK8s概念",
-    "slug": "k8s概念189"
+    "slug": "k8s概念189",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0190",
@@ -3987,7 +4205,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念190\n\nK8s概念",
-    "slug": "k8s概念190"
+    "slug": "k8s概念190",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0191",
@@ -4008,7 +4227,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念191\n\nK8s概念",
-    "slug": "k8s概念191"
+    "slug": "k8s概念191",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0192",
@@ -4029,7 +4249,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念192\n\nK8s概念",
-    "slug": "k8s概念192"
+    "slug": "k8s概念192",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0193",
@@ -4050,7 +4271,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念193\n\nK8s概念",
-    "slug": "k8s概念193"
+    "slug": "k8s概念193",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0194",
@@ -4071,7 +4293,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念194\n\nK8s概念",
-    "slug": "k8s概念194"
+    "slug": "k8s概念194",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0195",
@@ -4092,7 +4315,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念195\n\nK8s概念",
-    "slug": "k8s概念195"
+    "slug": "k8s概念195",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0196",
@@ -4113,7 +4337,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念196\n\nK8s概念",
-    "slug": "k8s概念196"
+    "slug": "k8s概念196",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0197",
@@ -4134,7 +4359,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念197\n\nK8s概念",
-    "slug": "k8s概念197"
+    "slug": "k8s概念197",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0198",
@@ -4155,7 +4381,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念198\n\nK8s概念",
-    "slug": "k8s概念198"
+    "slug": "k8s概念198",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0199",
@@ -4176,7 +4403,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念199\n\nK8s概念",
-    "slug": "k8s概念199"
+    "slug": "k8s概念199",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0200",
@@ -4197,7 +4425,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念200\n\nK8s概念",
-    "slug": "k8s概念200"
+    "slug": "k8s概念200",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0201",
@@ -4218,7 +4447,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念201\n\nK8s概念",
-    "slug": "k8s概念201"
+    "slug": "k8s概念201",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0202",
@@ -4239,7 +4469,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念202\n\nK8s概念",
-    "slug": "k8s概念202"
+    "slug": "k8s概念202",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0203",
@@ -4260,7 +4491,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念203\n\nK8s概念",
-    "slug": "k8s概念203"
+    "slug": "k8s概念203",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0204",
@@ -4281,7 +4513,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念204\n\nK8s概念",
-    "slug": "k8s概念204"
+    "slug": "k8s概念204",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0205",
@@ -4302,7 +4535,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念205\n\nK8s概念",
-    "slug": "k8s概念205"
+    "slug": "k8s概念205",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0206",
@@ -4323,7 +4557,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念206\n\nK8s概念",
-    "slug": "k8s概念206"
+    "slug": "k8s概念206",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0207",
@@ -4344,7 +4579,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念207\n\nK8s概念",
-    "slug": "k8s概念207"
+    "slug": "k8s概念207",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0208",
@@ -4365,7 +4601,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念208\n\nK8s概念",
-    "slug": "k8s概念208"
+    "slug": "k8s概念208",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0209",
@@ -4386,7 +4623,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念209\n\nK8s概念",
-    "slug": "k8s概念209"
+    "slug": "k8s概念209",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0210",
@@ -4407,7 +4645,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念210\n\nK8s概念",
-    "slug": "k8s概念210"
+    "slug": "k8s概念210",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0211",
@@ -4428,7 +4667,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念211\n\nK8s概念",
-    "slug": "k8s概念211"
+    "slug": "k8s概念211",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0212",
@@ -4449,7 +4689,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念212\n\nK8s概念",
-    "slug": "k8s概念212"
+    "slug": "k8s概念212",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0213",
@@ -4470,7 +4711,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念213\n\nK8s概念",
-    "slug": "k8s概念213"
+    "slug": "k8s概念213",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0214",
@@ -4491,7 +4733,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念214\n\nK8s概念",
-    "slug": "k8s概念214"
+    "slug": "k8s概念214",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0215",
@@ -4512,7 +4755,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念215\n\nK8s概念",
-    "slug": "k8s概念215"
+    "slug": "k8s概念215",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0216",
@@ -4533,7 +4777,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念216\n\nK8s概念",
-    "slug": "k8s概念216"
+    "slug": "k8s概念216",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0217",
@@ -4554,7 +4799,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念217\n\nK8s概念",
-    "slug": "k8s概念217"
+    "slug": "k8s概念217",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0218",
@@ -4575,7 +4821,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念218\n\nK8s概念",
-    "slug": "k8s概念218"
+    "slug": "k8s概念218",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0219",
@@ -4596,7 +4843,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念219\n\nK8s概念",
-    "slug": "k8s概念219"
+    "slug": "k8s概念219",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0220",
@@ -4617,7 +4865,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念220\n\nK8s概念",
-    "slug": "k8s概念220"
+    "slug": "k8s概念220",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0221",
@@ -4638,7 +4887,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念221\n\nK8s概念",
-    "slug": "k8s概念221"
+    "slug": "k8s概念221",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0222",
@@ -4659,7 +4909,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念222\n\nK8s概念",
-    "slug": "k8s概念222"
+    "slug": "k8s概念222",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0223",
@@ -4680,7 +4931,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念223\n\nK8s概念",
-    "slug": "k8s概念223"
+    "slug": "k8s概念223",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0224",
@@ -4701,7 +4953,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念224\n\nK8s概念",
-    "slug": "k8s概念224"
+    "slug": "k8s概念224",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0225",
@@ -4722,7 +4975,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念225\n\nK8s概念",
-    "slug": "k8s概念225"
+    "slug": "k8s概念225",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0226",
@@ -4743,7 +4997,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念226\n\nK8s概念",
-    "slug": "k8s概念226"
+    "slug": "k8s概念226",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0227",
@@ -4764,7 +5019,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念227\n\nK8s概念",
-    "slug": "k8s概念227"
+    "slug": "k8s概念227",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0228",
@@ -4785,7 +5041,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念228\n\nK8s概念",
-    "slug": "k8s概念228"
+    "slug": "k8s概念228",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0229",
@@ -4806,7 +5063,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念229\n\nK8s概念",
-    "slug": "k8s概念229"
+    "slug": "k8s概念229",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0230",
@@ -4827,7 +5085,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念230\n\nK8s概念",
-    "slug": "k8s概念230"
+    "slug": "k8s概念230",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0231",
@@ -4848,7 +5107,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念231\n\nK8s概念",
-    "slug": "k8s概念231"
+    "slug": "k8s概念231",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0232",
@@ -4869,7 +5129,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念232\n\nK8s概念",
-    "slug": "k8s概念232"
+    "slug": "k8s概念232",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0233",
@@ -4890,7 +5151,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念233\n\nK8s概念",
-    "slug": "k8s概念233"
+    "slug": "k8s概念233",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0234",
@@ -4911,7 +5173,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念234\n\nK8s概念",
-    "slug": "k8s概念234"
+    "slug": "k8s概念234",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0235",
@@ -4932,7 +5195,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念235\n\nK8s概念",
-    "slug": "k8s概念235"
+    "slug": "k8s概念235",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0236",
@@ -4953,7 +5217,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念236\n\nK8s概念",
-    "slug": "k8s概念236"
+    "slug": "k8s概念236",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0237",
@@ -4974,7 +5239,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念237\n\nK8s概念",
-    "slug": "k8s概念237"
+    "slug": "k8s概念237",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0238",
@@ -4995,7 +5261,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念238\n\nK8s概念",
-    "slug": "k8s概念238"
+    "slug": "k8s概念238",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0239",
@@ -5016,7 +5283,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念239\n\nK8s概念",
-    "slug": "k8s概念239"
+    "slug": "k8s概念239",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0240",
@@ -5037,7 +5305,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念240\n\nK8s概念",
-    "slug": "k8s概念240"
+    "slug": "k8s概念240",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0241",
@@ -5058,7 +5327,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念241\n\nK8s概念",
-    "slug": "k8s概念241"
+    "slug": "k8s概念241",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0242",
@@ -5079,7 +5349,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念242\n\nK8s概念",
-    "slug": "k8s概念242"
+    "slug": "k8s概念242",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0243",
@@ -5100,7 +5371,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念243\n\nK8s概念",
-    "slug": "k8s概念243"
+    "slug": "k8s概念243",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0244",
@@ -5121,7 +5393,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念244\n\nK8s概念",
-    "slug": "k8s概念244"
+    "slug": "k8s概念244",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0245",
@@ -5142,7 +5415,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念245\n\nK8s概念",
-    "slug": "k8s概念245"
+    "slug": "k8s概念245",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0246",
@@ -5163,7 +5437,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念246\n\nK8s概念",
-    "slug": "k8s概念246"
+    "slug": "k8s概念246",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0247",
@@ -5184,7 +5459,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念247\n\nK8s概念",
-    "slug": "k8s概念247"
+    "slug": "k8s概念247",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0248",
@@ -5205,7 +5481,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念248\n\nK8s概念",
-    "slug": "k8s概念248"
+    "slug": "k8s概念248",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0249",
@@ -5226,7 +5503,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念249\n\nK8s概念",
-    "slug": "k8s概念249"
+    "slug": "k8s概念249",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0250",
@@ -5247,7 +5525,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念250\n\nK8s概念",
-    "slug": "k8s概念250"
+    "slug": "k8s概念250",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0251",
@@ -5268,7 +5547,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念251\n\nK8s概念",
-    "slug": "k8s概念251"
+    "slug": "k8s概念251",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0252",
@@ -5289,7 +5569,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念252\n\nK8s概念",
-    "slug": "k8s概念252"
+    "slug": "k8s概念252",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0253",
@@ -5310,7 +5591,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念253\n\nK8s概念",
-    "slug": "k8s概念253"
+    "slug": "k8s概念253",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0254",
@@ -5331,7 +5613,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念254\n\nK8s概念",
-    "slug": "k8s概念254"
+    "slug": "k8s概念254",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0255",
@@ -5352,7 +5635,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念255\n\nK8s概念",
-    "slug": "k8s概念255"
+    "slug": "k8s概念255",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0256",
@@ -5373,7 +5657,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念256\n\nK8s概念",
-    "slug": "k8s概念256"
+    "slug": "k8s概念256",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0257",
@@ -5394,7 +5679,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念257\n\nK8s概念",
-    "slug": "k8s概念257"
+    "slug": "k8s概念257",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0258",
@@ -5415,7 +5701,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念258\n\nK8s概念",
-    "slug": "k8s概念258"
+    "slug": "k8s概念258",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0259",
@@ -5436,7 +5723,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念259\n\nK8s概念",
-    "slug": "k8s概念259"
+    "slug": "k8s概念259",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0260",
@@ -5457,7 +5745,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念260\n\nK8s概念",
-    "slug": "k8s概念260"
+    "slug": "k8s概念260",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0261",
@@ -5478,7 +5767,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念261\n\nK8s概念",
-    "slug": "k8s概念261"
+    "slug": "k8s概念261",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0262",
@@ -5499,7 +5789,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念262\n\nK8s概念",
-    "slug": "k8s概念262"
+    "slug": "k8s概念262",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0263",
@@ -5520,7 +5811,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念263\n\nK8s概念",
-    "slug": "k8s概念263"
+    "slug": "k8s概念263",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0264",
@@ -5541,7 +5833,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念264\n\nK8s概念",
-    "slug": "k8s概念264"
+    "slug": "k8s概念264",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0265",
@@ -5562,7 +5855,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念265\n\nK8s概念",
-    "slug": "k8s概念265"
+    "slug": "k8s概念265",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0266",
@@ -5583,7 +5877,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念266\n\nK8s概念",
-    "slug": "k8s概念266"
+    "slug": "k8s概念266",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0267",
@@ -5604,7 +5899,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念267\n\nK8s概念",
-    "slug": "k8s概念267"
+    "slug": "k8s概念267",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0268",
@@ -5625,7 +5921,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念268\n\nK8s概念",
-    "slug": "k8s概念268"
+    "slug": "k8s概念268",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0269",
@@ -5646,7 +5943,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念269\n\nK8s概念",
-    "slug": "k8s概念269"
+    "slug": "k8s概念269",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0270",
@@ -5667,7 +5965,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念270\n\nK8s概念",
-    "slug": "k8s概念270"
+    "slug": "k8s概念270",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0271",
@@ -5688,7 +5987,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念271\n\nK8s概念",
-    "slug": "k8s概念271"
+    "slug": "k8s概念271",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0272",
@@ -5709,7 +6009,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念272\n\nK8s概念",
-    "slug": "k8s概念272"
+    "slug": "k8s概念272",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0273",
@@ -5730,7 +6031,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念273\n\nK8s概念",
-    "slug": "k8s概念273"
+    "slug": "k8s概念273",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0274",
@@ -5751,7 +6053,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念274\n\nK8s概念",
-    "slug": "k8s概念274"
+    "slug": "k8s概念274",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0275",
@@ -5772,7 +6075,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念275\n\nK8s概念",
-    "slug": "k8s概念275"
+    "slug": "k8s概念275",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0276",
@@ -5793,7 +6097,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念276\n\nK8s概念",
-    "slug": "k8s概念276"
+    "slug": "k8s概念276",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0277",
@@ -5814,7 +6119,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念277\n\nK8s概念",
-    "slug": "k8s概念277"
+    "slug": "k8s概念277",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0278",
@@ -5835,7 +6141,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念278\n\nK8s概念",
-    "slug": "k8s概念278"
+    "slug": "k8s概念278",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0279",
@@ -5856,7 +6163,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念279\n\nK8s概念",
-    "slug": "k8s概念279"
+    "slug": "k8s概念279",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0280",
@@ -5877,7 +6185,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念280\n\nK8s概念",
-    "slug": "k8s概念280"
+    "slug": "k8s概念280",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0281",
@@ -5898,7 +6207,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念281\n\nK8s概念",
-    "slug": "k8s概念281"
+    "slug": "k8s概念281",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0282",
@@ -5919,7 +6229,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念282\n\nK8s概念",
-    "slug": "k8s概念282"
+    "slug": "k8s概念282",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0283",
@@ -5940,7 +6251,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念283\n\nK8s概念",
-    "slug": "k8s概念283"
+    "slug": "k8s概念283",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0284",
@@ -5961,7 +6273,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念284\n\nK8s概念",
-    "slug": "k8s概念284"
+    "slug": "k8s概念284",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0285",
@@ -5982,7 +6295,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念285\n\nK8s概念",
-    "slug": "k8s概念285"
+    "slug": "k8s概念285",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0286",
@@ -6003,7 +6317,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念286\n\nK8s概念",
-    "slug": "k8s概念286"
+    "slug": "k8s概念286",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0287",
@@ -6024,7 +6339,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念287\n\nK8s概念",
-    "slug": "k8s概念287"
+    "slug": "k8s概念287",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0288",
@@ -6045,7 +6361,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念288\n\nK8s概念",
-    "slug": "k8s概念288"
+    "slug": "k8s概念288",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0289",
@@ -6066,7 +6383,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念289\n\nK8s概念",
-    "slug": "k8s概念289"
+    "slug": "k8s概念289",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0290",
@@ -6087,7 +6405,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念290\n\nK8s概念",
-    "slug": "k8s概念290"
+    "slug": "k8s概念290",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0291",
@@ -6108,7 +6427,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念291\n\nK8s概念",
-    "slug": "k8s概念291"
+    "slug": "k8s概念291",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0292",
@@ -6129,7 +6449,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念292\n\nK8s概念",
-    "slug": "k8s概念292"
+    "slug": "k8s概念292",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0293",
@@ -6150,7 +6471,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念293\n\nK8s概念",
-    "slug": "k8s概念293"
+    "slug": "k8s概念293",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0294",
@@ -6171,7 +6493,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念294\n\nK8s概念",
-    "slug": "k8s概念294"
+    "slug": "k8s概念294",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0295",
@@ -6192,7 +6515,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念295\n\nK8s概念",
-    "slug": "k8s概念295"
+    "slug": "k8s概念295",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0296",
@@ -6213,7 +6537,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念296\n\nK8s概念",
-    "slug": "k8s概念296"
+    "slug": "k8s概念296",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0297",
@@ -6234,7 +6559,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念297\n\nK8s概念",
-    "slug": "k8s概念297"
+    "slug": "k8s概念297",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0298",
@@ -6255,7 +6581,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念298\n\nK8s概念",
-    "slug": "k8s概念298"
+    "slug": "k8s概念298",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0299",
@@ -6276,7 +6603,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念299\n\nK8s概念",
-    "slug": "k8s概念299"
+    "slug": "k8s概念299",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0300",
@@ -6297,7 +6625,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念300\n\nK8s概念",
-    "slug": "k8s概念300"
+    "slug": "k8s概念300",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0301",
@@ -6318,7 +6647,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念301\n\nK8s概念",
-    "slug": "k8s概念301"
+    "slug": "k8s概念301",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0302",
@@ -6339,7 +6669,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念302\n\nK8s概念",
-    "slug": "k8s概念302"
+    "slug": "k8s概念302",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0303",
@@ -6360,7 +6691,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念303\n\nK8s概念",
-    "slug": "k8s概念303"
+    "slug": "k8s概念303",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0304",
@@ -6381,7 +6713,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念304\n\nK8s概念",
-    "slug": "k8s概念304"
+    "slug": "k8s概念304",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0305",
@@ -6402,7 +6735,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念305\n\nK8s概念",
-    "slug": "k8s概念305"
+    "slug": "k8s概念305",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0306",
@@ -6423,7 +6757,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念306\n\nK8s概念",
-    "slug": "k8s概念306"
+    "slug": "k8s概念306",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0307",
@@ -6444,7 +6779,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念307\n\nK8s概念",
-    "slug": "k8s概念307"
+    "slug": "k8s概念307",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0308",
@@ -6465,7 +6801,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念308\n\nK8s概念",
-    "slug": "k8s概念308"
+    "slug": "k8s概念308",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0309",
@@ -6486,7 +6823,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念309\n\nK8s概念",
-    "slug": "k8s概念309"
+    "slug": "k8s概念309",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0310",
@@ -6507,7 +6845,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念310\n\nK8s概念",
-    "slug": "k8s概念310"
+    "slug": "k8s概念310",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0311",
@@ -6528,7 +6867,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念311\n\nK8s概念",
-    "slug": "k8s概念311"
+    "slug": "k8s概念311",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0312",
@@ -6549,7 +6889,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念312\n\nK8s概念",
-    "slug": "k8s概念312"
+    "slug": "k8s概念312",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0313",
@@ -6570,7 +6911,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念313\n\nK8s概念",
-    "slug": "k8s概念313"
+    "slug": "k8s概念313",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0314",
@@ -6591,7 +6933,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念314\n\nK8s概念",
-    "slug": "k8s概念314"
+    "slug": "k8s概念314",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0315",
@@ -6612,7 +6955,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念315\n\nK8s概念",
-    "slug": "k8s概念315"
+    "slug": "k8s概念315",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0316",
@@ -6633,7 +6977,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念316\n\nK8s概念",
-    "slug": "k8s概念316"
+    "slug": "k8s概念316",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0317",
@@ -6654,7 +6999,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念317\n\nK8s概念",
-    "slug": "k8s概念317"
+    "slug": "k8s概念317",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0318",
@@ -6675,7 +7021,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念318\n\nK8s概念",
-    "slug": "k8s概念318"
+    "slug": "k8s概念318",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0319",
@@ -6696,7 +7043,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念319\n\nK8s概念",
-    "slug": "k8s概念319"
+    "slug": "k8s概念319",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0320",
@@ -6717,7 +7065,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念320\n\nK8s概念",
-    "slug": "k8s概念320"
+    "slug": "k8s概念320",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0321",
@@ -6738,7 +7087,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念321\n\nK8s概念",
-    "slug": "k8s概念321"
+    "slug": "k8s概念321",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0322",
@@ -6759,7 +7109,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念322\n\nK8s概念",
-    "slug": "k8s概念322"
+    "slug": "k8s概念322",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0323",
@@ -6780,7 +7131,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念323\n\nK8s概念",
-    "slug": "k8s概念323"
+    "slug": "k8s概念323",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0324",
@@ -6801,7 +7153,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念324\n\nK8s概念",
-    "slug": "k8s概念324"
+    "slug": "k8s概念324",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0325",
@@ -6822,7 +7175,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念325\n\nK8s概念",
-    "slug": "k8s概念325"
+    "slug": "k8s概念325",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0326",
@@ -6843,7 +7197,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念326\n\nK8s概念",
-    "slug": "k8s概念326"
+    "slug": "k8s概念326",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0327",
@@ -6864,7 +7219,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念327\n\nK8s概念",
-    "slug": "k8s概念327"
+    "slug": "k8s概念327",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0328",
@@ -6885,7 +7241,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念328\n\nK8s概念",
-    "slug": "k8s概念328"
+    "slug": "k8s概念328",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0329",
@@ -6906,7 +7263,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念329\n\nK8s概念",
-    "slug": "k8s概念329"
+    "slug": "k8s概念329",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0330",
@@ -6927,7 +7285,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念330\n\nK8s概念",
-    "slug": "k8s概念330"
+    "slug": "k8s概念330",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0331",
@@ -6948,7 +7307,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念331\n\nK8s概念",
-    "slug": "k8s概念331"
+    "slug": "k8s概念331",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0332",
@@ -6969,7 +7329,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念332\n\nK8s概念",
-    "slug": "k8s概念332"
+    "slug": "k8s概念332",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0333",
@@ -6990,7 +7351,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念333\n\nK8s概念",
-    "slug": "k8s概念333"
+    "slug": "k8s概念333",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0334",
@@ -7011,7 +7373,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念334\n\nK8s概念",
-    "slug": "k8s概念334"
+    "slug": "k8s概念334",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0335",
@@ -7032,7 +7395,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念335\n\nK8s概念",
-    "slug": "k8s概念335"
+    "slug": "k8s概念335",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0336",
@@ -7053,7 +7417,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念336\n\nK8s概念",
-    "slug": "k8s概念336"
+    "slug": "k8s概念336",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0337",
@@ -7074,7 +7439,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念337\n\nK8s概念",
-    "slug": "k8s概念337"
+    "slug": "k8s概念337",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0338",
@@ -7095,7 +7461,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念338\n\nK8s概念",
-    "slug": "k8s概念338"
+    "slug": "k8s概念338",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0339",
@@ -7116,7 +7483,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念339\n\nK8s概念",
-    "slug": "k8s概念339"
+    "slug": "k8s概念339",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0340",
@@ -7137,7 +7505,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念340\n\nK8s概念",
-    "slug": "k8s概念340"
+    "slug": "k8s概念340",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0341",
@@ -7158,7 +7527,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念341\n\nK8s概念",
-    "slug": "k8s概念341"
+    "slug": "k8s概念341",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0342",
@@ -7179,7 +7549,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念342\n\nK8s概念",
-    "slug": "k8s概念342"
+    "slug": "k8s概念342",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0343",
@@ -7200,7 +7571,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念343\n\nK8s概念",
-    "slug": "k8s概念343"
+    "slug": "k8s概念343",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0344",
@@ -7221,7 +7593,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念344\n\nK8s概念",
-    "slug": "k8s概念344"
+    "slug": "k8s概念344",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0345",
@@ -7242,7 +7615,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念345\n\nK8s概念",
-    "slug": "k8s概念345"
+    "slug": "k8s概念345",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0346",
@@ -7263,7 +7637,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念346\n\nK8s概念",
-    "slug": "k8s概念346"
+    "slug": "k8s概念346",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0347",
@@ -7284,7 +7659,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念347\n\nK8s概念",
-    "slug": "k8s概念347"
+    "slug": "k8s概念347",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0348",
@@ -7305,7 +7681,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念348\n\nK8s概念",
-    "slug": "k8s概念348"
+    "slug": "k8s概念348",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0349",
@@ -7326,7 +7703,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念349\n\nK8s概念",
-    "slug": "k8s概念349"
+    "slug": "k8s概念349",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0350",
@@ -7347,7 +7725,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念350\n\nK8s概念",
-    "slug": "k8s概念350"
+    "slug": "k8s概念350",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0351",
@@ -7368,7 +7747,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念351\n\nK8s概念",
-    "slug": "k8s概念351"
+    "slug": "k8s概念351",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0352",
@@ -7389,7 +7769,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念352\n\nK8s概念",
-    "slug": "k8s概念352"
+    "slug": "k8s概念352",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0353",
@@ -7410,7 +7791,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念353\n\nK8s概念",
-    "slug": "k8s概念353"
+    "slug": "k8s概念353",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0354",
@@ -7431,7 +7813,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念354\n\nK8s概念",
-    "slug": "k8s概念354"
+    "slug": "k8s概念354",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0355",
@@ -7452,7 +7835,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念355\n\nK8s概念",
-    "slug": "k8s概念355"
+    "slug": "k8s概念355",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0356",
@@ -7473,7 +7857,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念356\n\nK8s概念",
-    "slug": "k8s概念356"
+    "slug": "k8s概念356",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0357",
@@ -7494,7 +7879,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念357\n\nK8s概念",
-    "slug": "k8s概念357"
+    "slug": "k8s概念357",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0358",
@@ -7515,7 +7901,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念358\n\nK8s概念",
-    "slug": "k8s概念358"
+    "slug": "k8s概念358",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0359",
@@ -7536,7 +7923,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念359\n\nK8s概念",
-    "slug": "k8s概念359"
+    "slug": "k8s概念359",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0360",
@@ -7557,7 +7945,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念360\n\nK8s概念",
-    "slug": "k8s概念360"
+    "slug": "k8s概念360",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0361",
@@ -7578,7 +7967,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念361\n\nK8s概念",
-    "slug": "k8s概念361"
+    "slug": "k8s概念361",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0362",
@@ -7599,7 +7989,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念362\n\nK8s概念",
-    "slug": "k8s概念362"
+    "slug": "k8s概念362",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0363",
@@ -7620,7 +8011,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念363\n\nK8s概念",
-    "slug": "k8s概念363"
+    "slug": "k8s概念363",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0364",
@@ -7641,7 +8033,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念364\n\nK8s概念",
-    "slug": "k8s概念364"
+    "slug": "k8s概念364",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0365",
@@ -7662,7 +8055,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念365\n\nK8s概念",
-    "slug": "k8s概念365"
+    "slug": "k8s概念365",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0366",
@@ -7683,7 +8077,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念366\n\nK8s概念",
-    "slug": "k8s概念366"
+    "slug": "k8s概念366",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0367",
@@ -7704,7 +8099,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念367\n\nK8s概念",
-    "slug": "k8s概念367"
+    "slug": "k8s概念367",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0368",
@@ -7725,7 +8121,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念368\n\nK8s概念",
-    "slug": "k8s概念368"
+    "slug": "k8s概念368",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0369",
@@ -7746,7 +8143,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念369\n\nK8s概念",
-    "slug": "k8s概念369"
+    "slug": "k8s概念369",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0370",
@@ -7767,7 +8165,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念370\n\nK8s概念",
-    "slug": "k8s概念370"
+    "slug": "k8s概念370",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0371",
@@ -7788,7 +8187,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念371\n\nK8s概念",
-    "slug": "k8s概念371"
+    "slug": "k8s概念371",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0372",
@@ -7809,7 +8209,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念372\n\nK8s概念",
-    "slug": "k8s概念372"
+    "slug": "k8s概念372",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0373",
@@ -7830,7 +8231,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念373\n\nK8s概念",
-    "slug": "k8s概念373"
+    "slug": "k8s概念373",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0374",
@@ -7851,7 +8253,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念374\n\nK8s概念",
-    "slug": "k8s概念374"
+    "slug": "k8s概念374",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0375",
@@ -7872,7 +8275,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念375\n\nK8s概念",
-    "slug": "k8s概念375"
+    "slug": "k8s概念375",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0376",
@@ -7893,7 +8297,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念376\n\nK8s概念",
-    "slug": "k8s概念376"
+    "slug": "k8s概念376",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0377",
@@ -7914,7 +8319,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念377\n\nK8s概念",
-    "slug": "k8s概念377"
+    "slug": "k8s概念377",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0378",
@@ -7935,7 +8341,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念378\n\nK8s概念",
-    "slug": "k8s概念378"
+    "slug": "k8s概念378",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0379",
@@ -7956,7 +8363,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念379\n\nK8s概念",
-    "slug": "k8s概念379"
+    "slug": "k8s概念379",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0380",
@@ -7977,7 +8385,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念380\n\nK8s概念",
-    "slug": "k8s概念380"
+    "slug": "k8s概念380",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0381",
@@ -7998,7 +8407,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念381\n\nK8s概念",
-    "slug": "k8s概念381"
+    "slug": "k8s概念381",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0382",
@@ -8019,7 +8429,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念382\n\nK8s概念",
-    "slug": "k8s概念382"
+    "slug": "k8s概念382",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0383",
@@ -8040,7 +8451,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念383\n\nK8s概念",
-    "slug": "k8s概念383"
+    "slug": "k8s概念383",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0384",
@@ -8061,7 +8473,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念384\n\nK8s概念",
-    "slug": "k8s概念384"
+    "slug": "k8s概念384",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0385",
@@ -8082,7 +8495,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念385\n\nK8s概念",
-    "slug": "k8s概念385"
+    "slug": "k8s概念385",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0386",
@@ -8103,7 +8517,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念386\n\nK8s概念",
-    "slug": "k8s概念386"
+    "slug": "k8s概念386",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0387",
@@ -8124,7 +8539,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念387\n\nK8s概念",
-    "slug": "k8s概念387"
+    "slug": "k8s概念387",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0388",
@@ -8145,7 +8561,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念388\n\nK8s概念",
-    "slug": "k8s概念388"
+    "slug": "k8s概念388",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0389",
@@ -8166,7 +8583,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念389\n\nK8s概念",
-    "slug": "k8s概念389"
+    "slug": "k8s概念389",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0390",
@@ -8187,7 +8605,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念390\n\nK8s概念",
-    "slug": "k8s概念390"
+    "slug": "k8s概念390",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0391",
@@ -8208,7 +8627,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念391\n\nK8s概念",
-    "slug": "k8s概念391"
+    "slug": "k8s概念391",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0392",
@@ -8229,7 +8649,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念392\n\nK8s概念",
-    "slug": "k8s概念392"
+    "slug": "k8s概念392",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0393",
@@ -8250,7 +8671,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念393\n\nK8s概念",
-    "slug": "k8s概念393"
+    "slug": "k8s概念393",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0394",
@@ -8271,7 +8693,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念394\n\nK8s概念",
-    "slug": "k8s概念394"
+    "slug": "k8s概念394",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0395",
@@ -8292,7 +8715,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念395\n\nK8s概念",
-    "slug": "k8s概念395"
+    "slug": "k8s概念395",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0396",
@@ -8313,7 +8737,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念396\n\nK8s概念",
-    "slug": "k8s概念396"
+    "slug": "k8s概念396",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0397",
@@ -8334,7 +8759,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念397\n\nK8s概念",
-    "slug": "k8s概念397"
+    "slug": "k8s概念397",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0398",
@@ -8355,7 +8781,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念398\n\nK8s概念",
-    "slug": "k8s概念398"
+    "slug": "k8s概念398",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0399",
@@ -8376,7 +8803,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念399\n\nK8s概念",
-    "slug": "k8s概念399"
+    "slug": "k8s概念399",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0400",
@@ -8397,7 +8825,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念400\n\nK8s概念",
-    "slug": "k8s概念400"
+    "slug": "k8s概念400",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0401",
@@ -8418,7 +8847,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念401\n\nK8s概念",
-    "slug": "k8s概念401"
+    "slug": "k8s概念401",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0402",
@@ -8439,7 +8869,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念402\n\nK8s概念",
-    "slug": "k8s概念402"
+    "slug": "k8s概念402",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0403",
@@ -8460,7 +8891,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念403\n\nK8s概念",
-    "slug": "k8s概念403"
+    "slug": "k8s概念403",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0404",
@@ -8481,7 +8913,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念404\n\nK8s概念",
-    "slug": "k8s概念404"
+    "slug": "k8s概念404",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0405",
@@ -8502,7 +8935,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念405\n\nK8s概念",
-    "slug": "k8s概念405"
+    "slug": "k8s概念405",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0406",
@@ -8523,7 +8957,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念406\n\nK8s概念",
-    "slug": "k8s概念406"
+    "slug": "k8s概念406",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0407",
@@ -8544,7 +8979,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念407\n\nK8s概念",
-    "slug": "k8s概念407"
+    "slug": "k8s概念407",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0408",
@@ -8565,7 +9001,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念408\n\nK8s概念",
-    "slug": "k8s概念408"
+    "slug": "k8s概念408",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0409",
@@ -8586,7 +9023,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念409\n\nK8s概念",
-    "slug": "k8s概念409"
+    "slug": "k8s概念409",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0410",
@@ -8607,7 +9045,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念410\n\nK8s概念",
-    "slug": "k8s概念410"
+    "slug": "k8s概念410",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0411",
@@ -8628,7 +9067,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念411\n\nK8s概念",
-    "slug": "k8s概念411"
+    "slug": "k8s概念411",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0412",
@@ -8649,7 +9089,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念412\n\nK8s概念",
-    "slug": "k8s概念412"
+    "slug": "k8s概念412",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0413",
@@ -8670,7 +9111,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念413\n\nK8s概念",
-    "slug": "k8s概念413"
+    "slug": "k8s概念413",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0414",
@@ -8691,7 +9133,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念414\n\nK8s概念",
-    "slug": "k8s概念414"
+    "slug": "k8s概念414",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0415",
@@ -8712,7 +9155,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念415\n\nK8s概念",
-    "slug": "k8s概念415"
+    "slug": "k8s概念415",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0416",
@@ -8733,7 +9177,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念416\n\nK8s概念",
-    "slug": "k8s概念416"
+    "slug": "k8s概念416",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0417",
@@ -8754,7 +9199,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念417\n\nK8s概念",
-    "slug": "k8s概念417"
+    "slug": "k8s概念417",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0418",
@@ -8775,7 +9221,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念418\n\nK8s概念",
-    "slug": "k8s概念418"
+    "slug": "k8s概念418",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0419",
@@ -8796,7 +9243,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念419\n\nK8s概念",
-    "slug": "k8s概念419"
+    "slug": "k8s概念419",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0420",
@@ -8817,7 +9265,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念420\n\nK8s概念",
-    "slug": "k8s概念420"
+    "slug": "k8s概念420",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0421",
@@ -8838,7 +9287,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念421\n\nK8s概念",
-    "slug": "k8s概念421"
+    "slug": "k8s概念421",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0422",
@@ -8859,7 +9309,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念422\n\nK8s概念",
-    "slug": "k8s概念422"
+    "slug": "k8s概念422",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0423",
@@ -8880,7 +9331,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念423\n\nK8s概念",
-    "slug": "k8s概念423"
+    "slug": "k8s概念423",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0424",
@@ -8901,7 +9353,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念424\n\nK8s概念",
-    "slug": "k8s概念424"
+    "slug": "k8s概念424",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0425",
@@ -8922,7 +9375,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念425\n\nK8s概念",
-    "slug": "k8s概念425"
+    "slug": "k8s概念425",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0426",
@@ -8943,7 +9397,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念426\n\nK8s概念",
-    "slug": "k8s概念426"
+    "slug": "k8s概念426",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0427",
@@ -8964,7 +9419,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念427\n\nK8s概念",
-    "slug": "k8s概念427"
+    "slug": "k8s概念427",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0428",
@@ -8985,7 +9441,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念428\n\nK8s概念",
-    "slug": "k8s概念428"
+    "slug": "k8s概念428",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0429",
@@ -9006,7 +9463,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念429\n\nK8s概念",
-    "slug": "k8s概念429"
+    "slug": "k8s概念429",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0430",
@@ -9027,7 +9485,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念430\n\nK8s概念",
-    "slug": "k8s概念430"
+    "slug": "k8s概念430",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0431",
@@ -9048,7 +9507,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念431\n\nK8s概念",
-    "slug": "k8s概念431"
+    "slug": "k8s概念431",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0432",
@@ -9069,7 +9529,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念432\n\nK8s概念",
-    "slug": "k8s概念432"
+    "slug": "k8s概念432",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0433",
@@ -9090,7 +9551,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念433\n\nK8s概念",
-    "slug": "k8s概念433"
+    "slug": "k8s概念433",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0434",
@@ -9111,7 +9573,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念434\n\nK8s概念",
-    "slug": "k8s概念434"
+    "slug": "k8s概念434",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0435",
@@ -9132,7 +9595,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念435\n\nK8s概念",
-    "slug": "k8s概念435"
+    "slug": "k8s概念435",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0436",
@@ -9153,7 +9617,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念436\n\nK8s概念",
-    "slug": "k8s概念436"
+    "slug": "k8s概念436",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0437",
@@ -9174,7 +9639,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念437\n\nK8s概念",
-    "slug": "k8s概念437"
+    "slug": "k8s概念437",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0438",
@@ -9195,7 +9661,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念438\n\nK8s概念",
-    "slug": "k8s概念438"
+    "slug": "k8s概念438",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0439",
@@ -9216,7 +9683,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念439\n\nK8s概念",
-    "slug": "k8s概念439"
+    "slug": "k8s概念439",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0440",
@@ -9237,7 +9705,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念440\n\nK8s概念",
-    "slug": "k8s概念440"
+    "slug": "k8s概念440",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0441",
@@ -9258,7 +9727,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念441\n\nK8s概念",
-    "slug": "k8s概念441"
+    "slug": "k8s概念441",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0442",
@@ -9279,7 +9749,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念442\n\nK8s概念",
-    "slug": "k8s概念442"
+    "slug": "k8s概念442",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0443",
@@ -9300,7 +9771,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念443\n\nK8s概念",
-    "slug": "k8s概念443"
+    "slug": "k8s概念443",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0444",
@@ -9321,7 +9793,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念444\n\nK8s概念",
-    "slug": "k8s概念444"
+    "slug": "k8s概念444",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0445",
@@ -9342,7 +9815,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念445\n\nK8s概念",
-    "slug": "k8s概念445"
+    "slug": "k8s概念445",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0446",
@@ -9363,7 +9837,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念446\n\nK8s概念",
-    "slug": "k8s概念446"
+    "slug": "k8s概念446",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0447",
@@ -9384,7 +9859,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念447\n\nK8s概念",
-    "slug": "k8s概念447"
+    "slug": "k8s概念447",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0448",
@@ -9405,7 +9881,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念448\n\nK8s概念",
-    "slug": "k8s概念448"
+    "slug": "k8s概念448",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0449",
@@ -9426,7 +9903,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念449\n\nK8s概念",
-    "slug": "k8s概念449"
+    "slug": "k8s概念449",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0450",
@@ -9447,7 +9925,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念450\n\nK8s概念",
-    "slug": "k8s概念450"
+    "slug": "k8s概念450",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0451",
@@ -9468,7 +9947,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念451\n\nK8s概念",
-    "slug": "k8s概念451"
+    "slug": "k8s概念451",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0452",
@@ -9489,7 +9969,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念452\n\nK8s概念",
-    "slug": "k8s概念452"
+    "slug": "k8s概念452",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0453",
@@ -9510,7 +9991,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念453\n\nK8s概念",
-    "slug": "k8s概念453"
+    "slug": "k8s概念453",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0454",
@@ -9531,7 +10013,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念454\n\nK8s概念",
-    "slug": "k8s概念454"
+    "slug": "k8s概念454",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0455",
@@ -9552,7 +10035,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念455\n\nK8s概念",
-    "slug": "k8s概念455"
+    "slug": "k8s概念455",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0456",
@@ -9573,7 +10057,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念456\n\nK8s概念",
-    "slug": "k8s概念456"
+    "slug": "k8s概念456",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0457",
@@ -9594,7 +10079,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念457\n\nK8s概念",
-    "slug": "k8s概念457"
+    "slug": "k8s概念457",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0458",
@@ -9615,7 +10101,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念458\n\nK8s概念",
-    "slug": "k8s概念458"
+    "slug": "k8s概念458",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0459",
@@ -9636,7 +10123,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念459\n\nK8s概念",
-    "slug": "k8s概念459"
+    "slug": "k8s概念459",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0460",
@@ -9657,7 +10145,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念460\n\nK8s概念",
-    "slug": "k8s概念460"
+    "slug": "k8s概念460",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0461",
@@ -9678,7 +10167,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念461\n\nK8s概念",
-    "slug": "k8s概念461"
+    "slug": "k8s概念461",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0462",
@@ -9699,7 +10189,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念462\n\nK8s概念",
-    "slug": "k8s概念462"
+    "slug": "k8s概念462",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0463",
@@ -9720,7 +10211,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念463\n\nK8s概念",
-    "slug": "k8s概念463"
+    "slug": "k8s概念463",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0464",
@@ -9741,7 +10233,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念464\n\nK8s概念",
-    "slug": "k8s概念464"
+    "slug": "k8s概念464",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0465",
@@ -9762,7 +10255,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念465\n\nK8s概念",
-    "slug": "k8s概念465"
+    "slug": "k8s概念465",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0466",
@@ -9783,7 +10277,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念466\n\nK8s概念",
-    "slug": "k8s概念466"
+    "slug": "k8s概念466",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0467",
@@ -9804,7 +10299,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念467\n\nK8s概念",
-    "slug": "k8s概念467"
+    "slug": "k8s概念467",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0468",
@@ -9825,7 +10321,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念468\n\nK8s概念",
-    "slug": "k8s概念468"
+    "slug": "k8s概念468",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0469",
@@ -9846,7 +10343,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念469\n\nK8s概念",
-    "slug": "k8s概念469"
+    "slug": "k8s概念469",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0470",
@@ -9867,7 +10365,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念470\n\nK8s概念",
-    "slug": "k8s概念470"
+    "slug": "k8s概念470",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0471",
@@ -9888,7 +10387,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念471\n\nK8s概念",
-    "slug": "k8s概念471"
+    "slug": "k8s概念471",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0472",
@@ -9909,7 +10409,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念472\n\nK8s概念",
-    "slug": "k8s概念472"
+    "slug": "k8s概念472",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0473",
@@ -9930,7 +10431,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念473\n\nK8s概念",
-    "slug": "k8s概念473"
+    "slug": "k8s概念473",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0474",
@@ -9951,7 +10453,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念474\n\nK8s概念",
-    "slug": "k8s概念474"
+    "slug": "k8s概念474",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0475",
@@ -9972,7 +10475,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念475\n\nK8s概念",
-    "slug": "k8s概念475"
+    "slug": "k8s概念475",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0476",
@@ -9993,7 +10497,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念476\n\nK8s概念",
-    "slug": "k8s概念476"
+    "slug": "k8s概念476",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0477",
@@ -10014,7 +10519,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念477\n\nK8s概念",
-    "slug": "k8s概念477"
+    "slug": "k8s概念477",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0478",
@@ -10035,7 +10541,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念478\n\nK8s概念",
-    "slug": "k8s概念478"
+    "slug": "k8s概念478",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0479",
@@ -10056,7 +10563,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念479\n\nK8s概念",
-    "slug": "k8s概念479"
+    "slug": "k8s概念479",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0480",
@@ -10077,7 +10585,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念480\n\nK8s概念",
-    "slug": "k8s概念480"
+    "slug": "k8s概念480",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0481",
@@ -10098,7 +10607,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念481\n\nK8s概念",
-    "slug": "k8s概念481"
+    "slug": "k8s概念481",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0482",
@@ -10119,7 +10629,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念482\n\nK8s概念",
-    "slug": "k8s概念482"
+    "slug": "k8s概念482",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0483",
@@ -10140,7 +10651,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念483\n\nK8s概念",
-    "slug": "k8s概念483"
+    "slug": "k8s概念483",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0484",
@@ -10161,7 +10673,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念484\n\nK8s概念",
-    "slug": "k8s概念484"
+    "slug": "k8s概念484",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0485",
@@ -10182,7 +10695,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念485\n\nK8s概念",
-    "slug": "k8s概念485"
+    "slug": "k8s概念485",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0486",
@@ -10203,7 +10717,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念486\n\nK8s概念",
-    "slug": "k8s概念486"
+    "slug": "k8s概念486",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0487",
@@ -10224,7 +10739,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念487\n\nK8s概念",
-    "slug": "k8s概念487"
+    "slug": "k8s概念487",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0488",
@@ -10245,7 +10761,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念488\n\nK8s概念",
-    "slug": "k8s概念488"
+    "slug": "k8s概念488",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0489",
@@ -10266,7 +10783,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念489\n\nK8s概念",
-    "slug": "k8s概念489"
+    "slug": "k8s概念489",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0490",
@@ -10287,7 +10805,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念490\n\nK8s概念",
-    "slug": "k8s概念490"
+    "slug": "k8s概念490",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0491",
@@ -10308,7 +10827,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念491\n\nK8s概念",
-    "slug": "k8s概念491"
+    "slug": "k8s概念491",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0492",
@@ -10329,7 +10849,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念492\n\nK8s概念",
-    "slug": "k8s概念492"
+    "slug": "k8s概念492",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0493",
@@ -10350,7 +10871,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念493\n\nK8s概念",
-    "slug": "k8s概念493"
+    "slug": "k8s概念493",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0494",
@@ -10371,7 +10893,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念494\n\nK8s概念",
-    "slug": "k8s概念494"
+    "slug": "k8s概念494",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0495",
@@ -10392,7 +10915,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念495\n\nK8s概念",
-    "slug": "k8s概念495"
+    "slug": "k8s概念495",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0496",
@@ -10413,7 +10937,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念496\n\nK8s概念",
-    "slug": "k8s概念496"
+    "slug": "k8s概念496",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0497",
@@ -10434,7 +10959,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念497\n\nK8s概念",
-    "slug": "k8s概念497"
+    "slug": "k8s概念497",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0498",
@@ -10455,7 +10981,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念498\n\nK8s概念",
-    "slug": "k8s概念498"
+    "slug": "k8s概念498",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0499",
@@ -10476,7 +11003,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念499\n\nK8s概念",
-    "slug": "k8s概念499"
+    "slug": "k8s概念499",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0500",
@@ -10497,7 +11025,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念500\n\nK8s概念",
-    "slug": "k8s概念500"
+    "slug": "k8s概念500",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0501",
@@ -10518,7 +11047,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念501\n\nK8s概念",
-    "slug": "k8s概念501"
+    "slug": "k8s概念501",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0502",
@@ -10539,7 +11069,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念502\n\nK8s概念",
-    "slug": "k8s概念502"
+    "slug": "k8s概念502",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0503",
@@ -10560,7 +11091,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念503\n\nK8s概念",
-    "slug": "k8s概念503"
+    "slug": "k8s概念503",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0504",
@@ -10581,7 +11113,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念504\n\nK8s概念",
-    "slug": "k8s概念504"
+    "slug": "k8s概念504",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0505",
@@ -10602,7 +11135,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念505\n\nK8s概念",
-    "slug": "k8s概念505"
+    "slug": "k8s概念505",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0506",
@@ -10623,7 +11157,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念506\n\nK8s概念",
-    "slug": "k8s概念506"
+    "slug": "k8s概念506",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0507",
@@ -10644,7 +11179,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念507\n\nK8s概念",
-    "slug": "k8s概念507"
+    "slug": "k8s概念507",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0508",
@@ -10665,7 +11201,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念508\n\nK8s概念",
-    "slug": "k8s概念508"
+    "slug": "k8s概念508",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0509",
@@ -10686,7 +11223,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念509\n\nK8s概念",
-    "slug": "k8s概念509"
+    "slug": "k8s概念509",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0510",
@@ -10707,7 +11245,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念510\n\nK8s概念",
-    "slug": "k8s概念510"
+    "slug": "k8s概念510",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0511",
@@ -10728,7 +11267,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念511\n\nK8s概念",
-    "slug": "k8s概念511"
+    "slug": "k8s概念511",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0512",
@@ -10749,7 +11289,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念512\n\nK8s概念",
-    "slug": "k8s概念512"
+    "slug": "k8s概念512",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0513",
@@ -10770,7 +11311,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念513\n\nK8s概念",
-    "slug": "k8s概念513"
+    "slug": "k8s概念513",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0514",
@@ -10791,7 +11333,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念514\n\nK8s概念",
-    "slug": "k8s概念514"
+    "slug": "k8s概念514",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0515",
@@ -10812,7 +11355,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念515\n\nK8s概念",
-    "slug": "k8s概念515"
+    "slug": "k8s概念515",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0516",
@@ -10833,7 +11377,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念516\n\nK8s概念",
-    "slug": "k8s概念516"
+    "slug": "k8s概念516",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0517",
@@ -10854,7 +11399,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念517\n\nK8s概念",
-    "slug": "k8s概念517"
+    "slug": "k8s概念517",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0518",
@@ -10875,7 +11421,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念518\n\nK8s概念",
-    "slug": "k8s概念518"
+    "slug": "k8s概念518",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0519",
@@ -10896,7 +11443,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念519\n\nK8s概念",
-    "slug": "k8s概念519"
+    "slug": "k8s概念519",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0520",
@@ -10917,7 +11465,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念520\n\nK8s概念",
-    "slug": "k8s概念520"
+    "slug": "k8s概念520",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0521",
@@ -10938,7 +11487,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念521\n\nK8s概念",
-    "slug": "k8s概念521"
+    "slug": "k8s概念521",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0522",
@@ -10959,7 +11509,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念522\n\nK8s概念",
-    "slug": "k8s概念522"
+    "slug": "k8s概念522",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0523",
@@ -10980,7 +11531,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念523\n\nK8s概念",
-    "slug": "k8s概念523"
+    "slug": "k8s概念523",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0524",
@@ -11001,7 +11553,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念524\n\nK8s概念",
-    "slug": "k8s概念524"
+    "slug": "k8s概念524",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0525",
@@ -11022,7 +11575,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念525\n\nK8s概念",
-    "slug": "k8s概念525"
+    "slug": "k8s概念525",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0526",
@@ -11043,7 +11597,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念526\n\nK8s概念",
-    "slug": "k8s概念526"
+    "slug": "k8s概念526",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0527",
@@ -11064,7 +11619,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念527\n\nK8s概念",
-    "slug": "k8s概念527"
+    "slug": "k8s概念527",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0528",
@@ -11085,7 +11641,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念528\n\nK8s概念",
-    "slug": "k8s概念528"
+    "slug": "k8s概念528",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0529",
@@ -11106,7 +11663,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念529\n\nK8s概念",
-    "slug": "k8s概念529"
+    "slug": "k8s概念529",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0530",
@@ -11127,7 +11685,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念530\n\nK8s概念",
-    "slug": "k8s概念530"
+    "slug": "k8s概念530",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0531",
@@ -11148,7 +11707,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念531\n\nK8s概念",
-    "slug": "k8s概念531"
+    "slug": "k8s概念531",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0532",
@@ -11169,7 +11729,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念532\n\nK8s概念",
-    "slug": "k8s概念532"
+    "slug": "k8s概念532",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0533",
@@ -11190,7 +11751,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念533\n\nK8s概念",
-    "slug": "k8s概念533"
+    "slug": "k8s概念533",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0534",
@@ -11211,7 +11773,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念534\n\nK8s概念",
-    "slug": "k8s概念534"
+    "slug": "k8s概念534",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0535",
@@ -11232,7 +11795,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念535\n\nK8s概念",
-    "slug": "k8s概念535"
+    "slug": "k8s概念535",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0536",
@@ -11253,7 +11817,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念536\n\nK8s概念",
-    "slug": "k8s概念536"
+    "slug": "k8s概念536",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0537",
@@ -11274,7 +11839,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念537\n\nK8s概念",
-    "slug": "k8s概念537"
+    "slug": "k8s概念537",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0538",
@@ -11295,7 +11861,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念538\n\nK8s概念",
-    "slug": "k8s概念538"
+    "slug": "k8s概念538",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0539",
@@ -11316,7 +11883,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念539\n\nK8s概念",
-    "slug": "k8s概念539"
+    "slug": "k8s概念539",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0540",
@@ -11337,7 +11905,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念540\n\nK8s概念",
-    "slug": "k8s概念540"
+    "slug": "k8s概念540",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0541",
@@ -11358,7 +11927,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念541\n\nK8s概念",
-    "slug": "k8s概念541"
+    "slug": "k8s概念541",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0542",
@@ -11379,7 +11949,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念542\n\nK8s概念",
-    "slug": "k8s概念542"
+    "slug": "k8s概念542",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0543",
@@ -11400,7 +11971,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念543\n\nK8s概念",
-    "slug": "k8s概念543"
+    "slug": "k8s概念543",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0544",
@@ -11421,7 +11993,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念544\n\nK8s概念",
-    "slug": "k8s概念544"
+    "slug": "k8s概念544",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0545",
@@ -11442,7 +12015,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念545\n\nK8s概念",
-    "slug": "k8s概念545"
+    "slug": "k8s概念545",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0546",
@@ -11463,7 +12037,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念546\n\nK8s概念",
-    "slug": "k8s概念546"
+    "slug": "k8s概念546",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0547",
@@ -11484,7 +12059,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念547\n\nK8s概念",
-    "slug": "k8s概念547"
+    "slug": "k8s概念547",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0548",
@@ -11505,7 +12081,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念548\n\nK8s概念",
-    "slug": "k8s概念548"
+    "slug": "k8s概念548",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0549",
@@ -11526,7 +12103,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念549\n\nK8s概念",
-    "slug": "k8s概念549"
+    "slug": "k8s概念549",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0550",
@@ -11547,7 +12125,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念550\n\nK8s概念",
-    "slug": "k8s概念550"
+    "slug": "k8s概念550",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0551",
@@ -11568,7 +12147,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念551\n\nK8s概念",
-    "slug": "k8s概念551"
+    "slug": "k8s概念551",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0552",
@@ -11589,7 +12169,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念552\n\nK8s概念",
-    "slug": "k8s概念552"
+    "slug": "k8s概念552",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0553",
@@ -11610,7 +12191,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念553\n\nK8s概念",
-    "slug": "k8s概念553"
+    "slug": "k8s概念553",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0554",
@@ -11631,7 +12213,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念554\n\nK8s概念",
-    "slug": "k8s概念554"
+    "slug": "k8s概念554",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0555",
@@ -11652,7 +12235,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念555\n\nK8s概念",
-    "slug": "k8s概念555"
+    "slug": "k8s概念555",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0556",
@@ -11673,7 +12257,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念556\n\nK8s概念",
-    "slug": "k8s概念556"
+    "slug": "k8s概念556",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0557",
@@ -11694,7 +12279,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念557\n\nK8s概念",
-    "slug": "k8s概念557"
+    "slug": "k8s概念557",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0558",
@@ -11715,7 +12301,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念558\n\nK8s概念",
-    "slug": "k8s概念558"
+    "slug": "k8s概念558",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0559",
@@ -11736,7 +12323,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念559\n\nK8s概念",
-    "slug": "k8s概念559"
+    "slug": "k8s概念559",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0560",
@@ -11757,7 +12345,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念560\n\nK8s概念",
-    "slug": "k8s概念560"
+    "slug": "k8s概念560",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0561",
@@ -11778,7 +12367,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念561\n\nK8s概念",
-    "slug": "k8s概念561"
+    "slug": "k8s概念561",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0562",
@@ -11799,7 +12389,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念562\n\nK8s概念",
-    "slug": "k8s概念562"
+    "slug": "k8s概念562",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0563",
@@ -11820,7 +12411,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念563\n\nK8s概念",
-    "slug": "k8s概念563"
+    "slug": "k8s概念563",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0564",
@@ -11841,7 +12433,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念564\n\nK8s概念",
-    "slug": "k8s概念564"
+    "slug": "k8s概念564",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0565",
@@ -11862,7 +12455,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念565\n\nK8s概念",
-    "slug": "k8s概念565"
+    "slug": "k8s概念565",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0566",
@@ -11883,7 +12477,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念566\n\nK8s概念",
-    "slug": "k8s概念566"
+    "slug": "k8s概念566",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0567",
@@ -11904,7 +12499,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念567\n\nK8s概念",
-    "slug": "k8s概念567"
+    "slug": "k8s概念567",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0568",
@@ -11925,7 +12521,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念568\n\nK8s概念",
-    "slug": "k8s概念568"
+    "slug": "k8s概念568",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0569",
@@ -11946,7 +12543,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念569\n\nK8s概念",
-    "slug": "k8s概念569"
+    "slug": "k8s概念569",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0570",
@@ -11967,7 +12565,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念570\n\nK8s概念",
-    "slug": "k8s概念570"
+    "slug": "k8s概念570",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0571",
@@ -11988,7 +12587,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念571\n\nK8s概念",
-    "slug": "k8s概念571"
+    "slug": "k8s概念571",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0572",
@@ -12009,7 +12609,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念572\n\nK8s概念",
-    "slug": "k8s概念572"
+    "slug": "k8s概念572",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0573",
@@ -12030,7 +12631,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念573\n\nK8s概念",
-    "slug": "k8s概念573"
+    "slug": "k8s概念573",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0574",
@@ -12051,7 +12653,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念574\n\nK8s概念",
-    "slug": "k8s概念574"
+    "slug": "k8s概念574",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0575",
@@ -12072,7 +12675,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念575\n\nK8s概念",
-    "slug": "k8s概念575"
+    "slug": "k8s概念575",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0576",
@@ -12093,7 +12697,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念576\n\nK8s概念",
-    "slug": "k8s概念576"
+    "slug": "k8s概念576",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0577",
@@ -12114,7 +12719,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念577\n\nK8s概念",
-    "slug": "k8s概念577"
+    "slug": "k8s概念577",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0578",
@@ -12135,7 +12741,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念578\n\nK8s概念",
-    "slug": "k8s概念578"
+    "slug": "k8s概念578",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0579",
@@ -12156,7 +12763,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念579\n\nK8s概念",
-    "slug": "k8s概念579"
+    "slug": "k8s概念579",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0580",
@@ -12177,7 +12785,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念580\n\nK8s概念",
-    "slug": "k8s概念580"
+    "slug": "k8s概念580",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0581",
@@ -12198,7 +12807,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念581\n\nK8s概念",
-    "slug": "k8s概念581"
+    "slug": "k8s概念581",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0582",
@@ -12219,7 +12829,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念582\n\nK8s概念",
-    "slug": "k8s概念582"
+    "slug": "k8s概念582",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0583",
@@ -12240,7 +12851,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念583\n\nK8s概念",
-    "slug": "k8s概念583"
+    "slug": "k8s概念583",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0584",
@@ -12261,7 +12873,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念584\n\nK8s概念",
-    "slug": "k8s概念584"
+    "slug": "k8s概念584",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0585",
@@ -12282,7 +12895,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念585\n\nK8s概念",
-    "slug": "k8s概念585"
+    "slug": "k8s概念585",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0586",
@@ -12303,7 +12917,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念586\n\nK8s概念",
-    "slug": "k8s概念586"
+    "slug": "k8s概念586",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0587",
@@ -12324,7 +12939,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念587\n\nK8s概念",
-    "slug": "k8s概念587"
+    "slug": "k8s概念587",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0588",
@@ -12345,7 +12961,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念588\n\nK8s概念",
-    "slug": "k8s概念588"
+    "slug": "k8s概念588",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0589",
@@ -12366,7 +12983,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念589\n\nK8s概念",
-    "slug": "k8s概念589"
+    "slug": "k8s概念589",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0590",
@@ -12387,7 +13005,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念590\n\nK8s概念",
-    "slug": "k8s概念590"
+    "slug": "k8s概念590",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0591",
@@ -12408,7 +13027,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念591\n\nK8s概念",
-    "slug": "k8s概念591"
+    "slug": "k8s概念591",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0592",
@@ -12429,7 +13049,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念592\n\nK8s概念",
-    "slug": "k8s概念592"
+    "slug": "k8s概念592",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0593",
@@ -12450,7 +13071,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念593\n\nK8s概念",
-    "slug": "k8s概念593"
+    "slug": "k8s概念593",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0594",
@@ -12471,7 +13093,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念594\n\nK8s概念",
-    "slug": "k8s概念594"
+    "slug": "k8s概念594",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0595",
@@ -12492,7 +13115,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念595\n\nK8s概念",
-    "slug": "k8s概念595"
+    "slug": "k8s概念595",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0596",
@@ -12513,7 +13137,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念596\n\nK8s概念",
-    "slug": "k8s概念596"
+    "slug": "k8s概念596",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0597",
@@ -12534,7 +13159,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念597\n\nK8s概念",
-    "slug": "k8s概念597"
+    "slug": "k8s概念597",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0598",
@@ -12555,7 +13181,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念598\n\nK8s概念",
-    "slug": "k8s概念598"
+    "slug": "k8s概念598",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0599",
@@ -12576,7 +13203,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念599\n\nK8s概念",
-    "slug": "k8s概念599"
+    "slug": "k8s概念599",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0600",
@@ -12597,7 +13225,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念600\n\nK8s概念",
-    "slug": "k8s概念600"
+    "slug": "k8s概念600",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0601",
@@ -12618,7 +13247,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念601\n\nK8s概念",
-    "slug": "k8s概念601"
+    "slug": "k8s概念601",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0602",
@@ -12639,7 +13269,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念602\n\nK8s概念",
-    "slug": "k8s概念602"
+    "slug": "k8s概念602",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0603",
@@ -12660,7 +13291,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念603\n\nK8s概念",
-    "slug": "k8s概念603"
+    "slug": "k8s概念603",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0604",
@@ -12681,7 +13313,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念604\n\nK8s概念",
-    "slug": "k8s概念604"
+    "slug": "k8s概念604",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0605",
@@ -12702,7 +13335,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念605\n\nK8s概念",
-    "slug": "k8s概念605"
+    "slug": "k8s概念605",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0606",
@@ -12723,7 +13357,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念606\n\nK8s概念",
-    "slug": "k8s概念606"
+    "slug": "k8s概念606",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0607",
@@ -12744,7 +13379,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念607\n\nK8s概念",
-    "slug": "k8s概念607"
+    "slug": "k8s概念607",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0608",
@@ -12765,7 +13401,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念608\n\nK8s概念",
-    "slug": "k8s概念608"
+    "slug": "k8s概念608",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0609",
@@ -12786,7 +13423,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念609\n\nK8s概念",
-    "slug": "k8s概念609"
+    "slug": "k8s概念609",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0610",
@@ -12807,7 +13445,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念610\n\nK8s概念",
-    "slug": "k8s概念610"
+    "slug": "k8s概念610",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0611",
@@ -12828,7 +13467,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念611\n\nK8s概念",
-    "slug": "k8s概念611"
+    "slug": "k8s概念611",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0612",
@@ -12849,7 +13489,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念612\n\nK8s概念",
-    "slug": "k8s概念612"
+    "slug": "k8s概念612",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0613",
@@ -12870,7 +13511,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念613\n\nK8s概念",
-    "slug": "k8s概念613"
+    "slug": "k8s概念613",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0614",
@@ -12891,7 +13533,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念614\n\nK8s概念",
-    "slug": "k8s概念614"
+    "slug": "k8s概念614",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0615",
@@ -12912,7 +13555,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念615\n\nK8s概念",
-    "slug": "k8s概念615"
+    "slug": "k8s概念615",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0616",
@@ -12933,7 +13577,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念616\n\nK8s概念",
-    "slug": "k8s概念616"
+    "slug": "k8s概念616",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0617",
@@ -12954,7 +13599,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念617\n\nK8s概念",
-    "slug": "k8s概念617"
+    "slug": "k8s概念617",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0618",
@@ -12975,7 +13621,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念618\n\nK8s概念",
-    "slug": "k8s概念618"
+    "slug": "k8s概念618",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0619",
@@ -12996,7 +13643,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念619\n\nK8s概念",
-    "slug": "k8s概念619"
+    "slug": "k8s概念619",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0620",
@@ -13017,7 +13665,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念620\n\nK8s概念",
-    "slug": "k8s概念620"
+    "slug": "k8s概念620",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0621",
@@ -13038,7 +13687,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念621\n\nK8s概念",
-    "slug": "k8s概念621"
+    "slug": "k8s概念621",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0622",
@@ -13059,7 +13709,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念622\n\nK8s概念",
-    "slug": "k8s概念622"
+    "slug": "k8s概念622",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0623",
@@ -13080,7 +13731,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念623\n\nK8s概念",
-    "slug": "k8s概念623"
+    "slug": "k8s概念623",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0624",
@@ -13101,7 +13753,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念624\n\nK8s概念",
-    "slug": "k8s概念624"
+    "slug": "k8s概念624",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0625",
@@ -13122,7 +13775,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念625\n\nK8s概念",
-    "slug": "k8s概念625"
+    "slug": "k8s概念625",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0626",
@@ -13143,7 +13797,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念626\n\nK8s概念",
-    "slug": "k8s概念626"
+    "slug": "k8s概念626",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0627",
@@ -13164,7 +13819,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念627\n\nK8s概念",
-    "slug": "k8s概念627"
+    "slug": "k8s概念627",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0628",
@@ -13185,7 +13841,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念628\n\nK8s概念",
-    "slug": "k8s概念628"
+    "slug": "k8s概念628",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0629",
@@ -13206,7 +13863,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念629\n\nK8s概念",
-    "slug": "k8s概念629"
+    "slug": "k8s概念629",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0630",
@@ -13227,7 +13885,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念630\n\nK8s概念",
-    "slug": "k8s概念630"
+    "slug": "k8s概念630",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0631",
@@ -13248,7 +13907,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念631\n\nK8s概念",
-    "slug": "k8s概念631"
+    "slug": "k8s概念631",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0632",
@@ -13269,7 +13929,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念632\n\nK8s概念",
-    "slug": "k8s概念632"
+    "slug": "k8s概念632",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0633",
@@ -13290,7 +13951,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念633\n\nK8s概念",
-    "slug": "k8s概念633"
+    "slug": "k8s概念633",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0634",
@@ -13311,7 +13973,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念634\n\nK8s概念",
-    "slug": "k8s概念634"
+    "slug": "k8s概念634",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0635",
@@ -13332,7 +13995,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念635\n\nK8s概念",
-    "slug": "k8s概念635"
+    "slug": "k8s概念635",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0636",
@@ -13353,7 +14017,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念636\n\nK8s概念",
-    "slug": "k8s概念636"
+    "slug": "k8s概念636",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0637",
@@ -13374,7 +14039,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念637\n\nK8s概念",
-    "slug": "k8s概念637"
+    "slug": "k8s概念637",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0638",
@@ -13395,7 +14061,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念638\n\nK8s概念",
-    "slug": "k8s概念638"
+    "slug": "k8s概念638",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0639",
@@ -13416,7 +14083,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念639\n\nK8s概念",
-    "slug": "k8s概念639"
+    "slug": "k8s概念639",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0640",
@@ -13437,7 +14105,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念640\n\nK8s概念",
-    "slug": "k8s概念640"
+    "slug": "k8s概念640",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0641",
@@ -13458,7 +14127,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念641\n\nK8s概念",
-    "slug": "k8s概念641"
+    "slug": "k8s概念641",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0642",
@@ -13479,7 +14149,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念642\n\nK8s概念",
-    "slug": "k8s概念642"
+    "slug": "k8s概念642",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0643",
@@ -13500,7 +14171,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念643\n\nK8s概念",
-    "slug": "k8s概念643"
+    "slug": "k8s概念643",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0644",
@@ -13521,7 +14193,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念644\n\nK8s概念",
-    "slug": "k8s概念644"
+    "slug": "k8s概念644",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0645",
@@ -13542,7 +14215,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念645\n\nK8s概念",
-    "slug": "k8s概念645"
+    "slug": "k8s概念645",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0646",
@@ -13563,7 +14237,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念646\n\nK8s概念",
-    "slug": "k8s概念646"
+    "slug": "k8s概念646",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0647",
@@ -13584,7 +14259,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念647\n\nK8s概念",
-    "slug": "k8s概念647"
+    "slug": "k8s概念647",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0648",
@@ -13605,7 +14281,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念648\n\nK8s概念",
-    "slug": "k8s概念648"
+    "slug": "k8s概念648",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0649",
@@ -13626,7 +14303,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念649\n\nK8s概念",
-    "slug": "k8s概念649"
+    "slug": "k8s概念649",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0650",
@@ -13647,7 +14325,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念650\n\nK8s概念",
-    "slug": "k8s概念650"
+    "slug": "k8s概念650",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0651",
@@ -13668,7 +14347,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念651\n\nK8s概念",
-    "slug": "k8s概念651"
+    "slug": "k8s概念651",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0652",
@@ -13689,7 +14369,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念652\n\nK8s概念",
-    "slug": "k8s概念652"
+    "slug": "k8s概念652",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0653",
@@ -13710,7 +14391,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念653\n\nK8s概念",
-    "slug": "k8s概念653"
+    "slug": "k8s概念653",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0654",
@@ -13731,7 +14413,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念654\n\nK8s概念",
-    "slug": "k8s概念654"
+    "slug": "k8s概念654",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0655",
@@ -13752,7 +14435,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念655\n\nK8s概念",
-    "slug": "k8s概念655"
+    "slug": "k8s概念655",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0656",
@@ -13773,7 +14457,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念656\n\nK8s概念",
-    "slug": "k8s概念656"
+    "slug": "k8s概念656",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0657",
@@ -13794,7 +14479,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念657\n\nK8s概念",
-    "slug": "k8s概念657"
+    "slug": "k8s概念657",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0658",
@@ -13815,7 +14501,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念658\n\nK8s概念",
-    "slug": "k8s概念658"
+    "slug": "k8s概念658",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0659",
@@ -13836,7 +14523,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念659\n\nK8s概念",
-    "slug": "k8s概念659"
+    "slug": "k8s概念659",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0660",
@@ -13857,7 +14545,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念660\n\nK8s概念",
-    "slug": "k8s概念660"
+    "slug": "k8s概念660",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0661",
@@ -13878,7 +14567,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念661\n\nK8s概念",
-    "slug": "k8s概念661"
+    "slug": "k8s概念661",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0662",
@@ -13899,7 +14589,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念662\n\nK8s概念",
-    "slug": "k8s概念662"
+    "slug": "k8s概念662",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0663",
@@ -13920,7 +14611,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念663\n\nK8s概念",
-    "slug": "k8s概念663"
+    "slug": "k8s概念663",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0664",
@@ -13941,7 +14633,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念664\n\nK8s概念",
-    "slug": "k8s概念664"
+    "slug": "k8s概念664",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0665",
@@ -13962,7 +14655,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念665\n\nK8s概念",
-    "slug": "k8s概念665"
+    "slug": "k8s概念665",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0666",
@@ -13983,7 +14677,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念666\n\nK8s概念",
-    "slug": "k8s概念666"
+    "slug": "k8s概念666",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0667",
@@ -14004,7 +14699,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念667\n\nK8s概念",
-    "slug": "k8s概念667"
+    "slug": "k8s概念667",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0668",
@@ -14025,7 +14721,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念668\n\nK8s概念",
-    "slug": "k8s概念668"
+    "slug": "k8s概念668",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0669",
@@ -14046,7 +14743,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念669\n\nK8s概念",
-    "slug": "k8s概念669"
+    "slug": "k8s概念669",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0670",
@@ -14067,7 +14765,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念670\n\nK8s概念",
-    "slug": "k8s概念670"
+    "slug": "k8s概念670",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0671",
@@ -14088,7 +14787,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念671\n\nK8s概念",
-    "slug": "k8s概念671"
+    "slug": "k8s概念671",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0672",
@@ -14109,7 +14809,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念672\n\nK8s概念",
-    "slug": "k8s概念672"
+    "slug": "k8s概念672",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0673",
@@ -14130,7 +14831,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念673\n\nK8s概念",
-    "slug": "k8s概念673"
+    "slug": "k8s概念673",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0674",
@@ -14151,7 +14853,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念674\n\nK8s概念",
-    "slug": "k8s概念674"
+    "slug": "k8s概念674",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0675",
@@ -14172,7 +14875,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念675\n\nK8s概念",
-    "slug": "k8s概念675"
+    "slug": "k8s概念675",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0676",
@@ -14193,7 +14897,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念676\n\nK8s概念",
-    "slug": "k8s概念676"
+    "slug": "k8s概念676",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0677",
@@ -14214,7 +14919,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念677\n\nK8s概念",
-    "slug": "k8s概念677"
+    "slug": "k8s概念677",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0678",
@@ -14235,7 +14941,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念678\n\nK8s概念",
-    "slug": "k8s概念678"
+    "slug": "k8s概念678",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0679",
@@ -14256,7 +14963,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念679\n\nK8s概念",
-    "slug": "k8s概念679"
+    "slug": "k8s概念679",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0680",
@@ -14277,7 +14985,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念680\n\nK8s概念",
-    "slug": "k8s概念680"
+    "slug": "k8s概念680",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0681",
@@ -14298,7 +15007,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念681\n\nK8s概念",
-    "slug": "k8s概念681"
+    "slug": "k8s概念681",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0682",
@@ -14319,7 +15029,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念682\n\nK8s概念",
-    "slug": "k8s概念682"
+    "slug": "k8s概念682",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0683",
@@ -14340,7 +15051,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念683\n\nK8s概念",
-    "slug": "k8s概念683"
+    "slug": "k8s概念683",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0684",
@@ -14361,7 +15073,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念684\n\nK8s概念",
-    "slug": "k8s概念684"
+    "slug": "k8s概念684",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0685",
@@ -14382,7 +15095,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念685\n\nK8s概念",
-    "slug": "k8s概念685"
+    "slug": "k8s概念685",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0686",
@@ -14403,7 +15117,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念686\n\nK8s概念",
-    "slug": "k8s概念686"
+    "slug": "k8s概念686",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0687",
@@ -14424,7 +15139,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念687\n\nK8s概念",
-    "slug": "k8s概念687"
+    "slug": "k8s概念687",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0688",
@@ -14445,7 +15161,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念688\n\nK8s概念",
-    "slug": "k8s概念688"
+    "slug": "k8s概念688",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0689",
@@ -14466,7 +15183,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念689\n\nK8s概念",
-    "slug": "k8s概念689"
+    "slug": "k8s概念689",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0690",
@@ -14487,7 +15205,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念690\n\nK8s概念",
-    "slug": "k8s概念690"
+    "slug": "k8s概念690",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0691",
@@ -14508,7 +15227,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念691\n\nK8s概念",
-    "slug": "k8s概念691"
+    "slug": "k8s概念691",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0692",
@@ -14529,7 +15249,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念692\n\nK8s概念",
-    "slug": "k8s概念692"
+    "slug": "k8s概念692",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0693",
@@ -14550,7 +15271,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念693\n\nK8s概念",
-    "slug": "k8s概念693"
+    "slug": "k8s概念693",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0694",
@@ -14571,7 +15293,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念694\n\nK8s概念",
-    "slug": "k8s概念694"
+    "slug": "k8s概念694",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0695",
@@ -14592,7 +15315,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念695\n\nK8s概念",
-    "slug": "k8s概念695"
+    "slug": "k8s概念695",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0696",
@@ -14613,7 +15337,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念696\n\nK8s概念",
-    "slug": "k8s概念696"
+    "slug": "k8s概念696",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0697",
@@ -14634,7 +15359,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念697\n\nK8s概念",
-    "slug": "k8s概念697"
+    "slug": "k8s概念697",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0698",
@@ -14655,7 +15381,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念698\n\nK8s概念",
-    "slug": "k8s概念698"
+    "slug": "k8s概念698",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0699",
@@ -14676,7 +15403,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念699\n\nK8s概念",
-    "slug": "k8s概念699"
+    "slug": "k8s概念699",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0700",
@@ -14697,7 +15425,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念700\n\nK8s概念",
-    "slug": "k8s概念700"
+    "slug": "k8s概念700",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0701",
@@ -14718,7 +15447,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念701\n\nK8s概念",
-    "slug": "k8s概念701"
+    "slug": "k8s概念701",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0702",
@@ -14739,7 +15469,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念702\n\nK8s概念",
-    "slug": "k8s概念702"
+    "slug": "k8s概念702",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0703",
@@ -14760,7 +15491,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念703\n\nK8s概念",
-    "slug": "k8s概念703"
+    "slug": "k8s概念703",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0704",
@@ -14781,7 +15513,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念704\n\nK8s概念",
-    "slug": "k8s概念704"
+    "slug": "k8s概念704",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0705",
@@ -14802,7 +15535,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念705\n\nK8s概念",
-    "slug": "k8s概念705"
+    "slug": "k8s概念705",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0706",
@@ -14823,7 +15557,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念706\n\nK8s概念",
-    "slug": "k8s概念706"
+    "slug": "k8s概念706",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0707",
@@ -14844,7 +15579,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念707\n\nK8s概念",
-    "slug": "k8s概念707"
+    "slug": "k8s概念707",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0708",
@@ -14865,7 +15601,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念708\n\nK8s概念",
-    "slug": "k8s概念708"
+    "slug": "k8s概念708",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0709",
@@ -14886,7 +15623,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念709\n\nK8s概念",
-    "slug": "k8s概念709"
+    "slug": "k8s概念709",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0710",
@@ -14907,7 +15645,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念710\n\nK8s概念",
-    "slug": "k8s概念710"
+    "slug": "k8s概念710",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0711",
@@ -14928,7 +15667,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念711\n\nK8s概念",
-    "slug": "k8s概念711"
+    "slug": "k8s概念711",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0712",
@@ -14949,7 +15689,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念712\n\nK8s概念",
-    "slug": "k8s概念712"
+    "slug": "k8s概念712",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0713",
@@ -14970,7 +15711,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念713\n\nK8s概念",
-    "slug": "k8s概念713"
+    "slug": "k8s概念713",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0714",
@@ -14991,7 +15733,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念714\n\nK8s概念",
-    "slug": "k8s概念714"
+    "slug": "k8s概念714",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0715",
@@ -15012,7 +15755,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念715\n\nK8s概念",
-    "slug": "k8s概念715"
+    "slug": "k8s概念715",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0716",
@@ -15033,7 +15777,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念716\n\nK8s概念",
-    "slug": "k8s概念716"
+    "slug": "k8s概念716",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0717",
@@ -15054,7 +15799,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念717\n\nK8s概念",
-    "slug": "k8s概念717"
+    "slug": "k8s概念717",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0718",
@@ -15075,7 +15821,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念718\n\nK8s概念",
-    "slug": "k8s概念718"
+    "slug": "k8s概念718",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0719",
@@ -15096,7 +15843,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念719\n\nK8s概念",
-    "slug": "k8s概念719"
+    "slug": "k8s概念719",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0720",
@@ -15117,7 +15865,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念720\n\nK8s概念",
-    "slug": "k8s概念720"
+    "slug": "k8s概念720",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0721",
@@ -15138,7 +15887,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念721\n\nK8s概念",
-    "slug": "k8s概念721"
+    "slug": "k8s概念721",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0722",
@@ -15159,7 +15909,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念722\n\nK8s概念",
-    "slug": "k8s概念722"
+    "slug": "k8s概念722",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0723",
@@ -15180,7 +15931,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念723\n\nK8s概念",
-    "slug": "k8s概念723"
+    "slug": "k8s概念723",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0724",
@@ -15201,7 +15953,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念724\n\nK8s概念",
-    "slug": "k8s概念724"
+    "slug": "k8s概念724",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0725",
@@ -15222,7 +15975,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念725\n\nK8s概念",
-    "slug": "k8s概念725"
+    "slug": "k8s概念725",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0726",
@@ -15243,7 +15997,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念726\n\nK8s概念",
-    "slug": "k8s概念726"
+    "slug": "k8s概念726",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0727",
@@ -15264,7 +16019,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念727\n\nK8s概念",
-    "slug": "k8s概念727"
+    "slug": "k8s概念727",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0728",
@@ -15285,7 +16041,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念728\n\nK8s概念",
-    "slug": "k8s概念728"
+    "slug": "k8s概念728",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0729",
@@ -15306,7 +16063,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念729\n\nK8s概念",
-    "slug": "k8s概念729"
+    "slug": "k8s概念729",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0730",
@@ -15327,7 +16085,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念730\n\nK8s概念",
-    "slug": "k8s概念730"
+    "slug": "k8s概念730",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0731",
@@ -15348,7 +16107,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念731\n\nK8s概念",
-    "slug": "k8s概念731"
+    "slug": "k8s概念731",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0732",
@@ -15369,7 +16129,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念732\n\nK8s概念",
-    "slug": "k8s概念732"
+    "slug": "k8s概念732",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0733",
@@ -15390,7 +16151,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念733\n\nK8s概念",
-    "slug": "k8s概念733"
+    "slug": "k8s概念733",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0734",
@@ -15411,7 +16173,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念734\n\nK8s概念",
-    "slug": "k8s概念734"
+    "slug": "k8s概念734",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0735",
@@ -15432,7 +16195,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s概念735\n\nK8s概念",
-    "slug": "k8s概念735"
+    "slug": "k8s概念735",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0736",
@@ -15453,7 +16217,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s深736\n\nK8s深入",
-    "slug": "k8s深736"
+    "slug": "k8s深736",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0737",
@@ -15474,7 +16239,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s深737\n\nK8s深入",
-    "slug": "k8s深737"
+    "slug": "k8s深737",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0738",
@@ -15495,7 +16261,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s深738\n\nK8s深入",
-    "slug": "k8s深738"
+    "slug": "k8s深738",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0739",
@@ -15516,7 +16283,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s深739\n\nK8s深入",
-    "slug": "k8s深739"
+    "slug": "k8s深739",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0740",
@@ -15537,7 +16305,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s深740\n\nK8s深入",
-    "slug": "k8s深740"
+    "slug": "k8s深740",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0741",
@@ -15558,7 +16327,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s深741\n\nK8s深入",
-    "slug": "k8s深741"
+    "slug": "k8s深741",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0742",
@@ -15579,7 +16349,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s深742\n\nK8s深入",
-    "slug": "k8s深742"
+    "slug": "k8s深742",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0743",
@@ -15600,7 +16371,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s深743\n\nK8s深入",
-    "slug": "k8s深743"
+    "slug": "k8s深743",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0744",
@@ -15621,7 +16393,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s深744\n\nK8s深入",
-    "slug": "k8s深744"
+    "slug": "k8s深744",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0745",
@@ -15642,7 +16415,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s深745\n\nK8s深入",
-    "slug": "k8s深745"
+    "slug": "k8s深745",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0746",
@@ -15663,7 +16437,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s深746\n\nK8s深入",
-    "slug": "k8s深746"
+    "slug": "k8s深746",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0747",
@@ -15684,7 +16459,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s深747\n\nK8s深入",
-    "slug": "k8s深747"
+    "slug": "k8s深747",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0748",
@@ -15705,7 +16481,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s深748\n\nK8s深入",
-    "slug": "k8s深748"
+    "slug": "k8s深748",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0749",
@@ -15726,7 +16503,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s深749\n\nK8s深入",
-    "slug": "k8s深749"
+    "slug": "k8s深749",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0750",
@@ -15747,7 +16525,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s深750\n\nK8s深入",
-    "slug": "k8s深750"
+    "slug": "k8s深750",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0751",
@@ -15768,7 +16547,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s深751\n\nK8s深入",
-    "slug": "k8s深751"
+    "slug": "k8s深751",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0752",
@@ -15789,7 +16569,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s深752\n\nK8s深入",
-    "slug": "k8s深752"
+    "slug": "k8s深752",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0753",
@@ -15810,7 +16591,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s深753\n\nK8s深入",
-    "slug": "k8s深753"
+    "slug": "k8s深753",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0754",
@@ -15831,7 +16613,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s深754\n\nK8s深入",
-    "slug": "k8s深754"
+    "slug": "k8s深754",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0755",
@@ -15852,7 +16635,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s深755\n\nK8s深入",
-    "slug": "k8s深755"
+    "slug": "k8s深755",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0756",
@@ -15873,7 +16657,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s深756\n\nK8s深入",
-    "slug": "k8s深756"
+    "slug": "k8s深756",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0757",
@@ -15894,7 +16679,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s深757\n\nK8s深入",
-    "slug": "k8s深757"
+    "slug": "k8s深757",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0758",
@@ -15915,7 +16701,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s深758\n\nK8s深入",
-    "slug": "k8s深758"
+    "slug": "k8s深758",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0759",
@@ -15936,7 +16723,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s深759\n\nK8s深入",
-    "slug": "k8s深759"
+    "slug": "k8s深759",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0760",
@@ -15957,7 +16745,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s深760\n\nK8s深入",
-    "slug": "k8s深760"
+    "slug": "k8s深760",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0761",
@@ -15978,7 +16767,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s深761\n\nK8s深入",
-    "slug": "k8s深761"
+    "slug": "k8s深761",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0762",
@@ -15999,7 +16789,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s深762\n\nK8s深入",
-    "slug": "k8s深762"
+    "slug": "k8s深762",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0763",
@@ -16020,7 +16811,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s深763\n\nK8s深入",
-    "slug": "k8s深763"
+    "slug": "k8s深763",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0764",
@@ -16041,7 +16833,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s深764\n\nK8s深入",
-    "slug": "k8s深764"
+    "slug": "k8s深764",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0765",
@@ -16062,7 +16855,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s深765\n\nK8s深入",
-    "slug": "k8s深765"
+    "slug": "k8s深765",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0766",
@@ -16083,7 +16877,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s深766\n\nK8s深入",
-    "slug": "k8s深766"
+    "slug": "k8s深766",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0767",
@@ -16104,7 +16899,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s深767\n\nK8s深入",
-    "slug": "k8s深767"
+    "slug": "k8s深767",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0768",
@@ -16125,7 +16921,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s深768\n\nK8s深入",
-    "slug": "k8s深768"
+    "slug": "k8s深768",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0769",
@@ -16146,7 +16943,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s深769\n\nK8s深入",
-    "slug": "k8s深769"
+    "slug": "k8s深769",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0770",
@@ -16167,7 +16965,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s深770\n\nK8s深入",
-    "slug": "k8s深770"
+    "slug": "k8s深770",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0771",
@@ -16188,7 +16987,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s深771\n\nK8s深入",
-    "slug": "k8s深771"
+    "slug": "k8s深771",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0772",
@@ -16209,7 +17009,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s深772\n\nK8s深入",
-    "slug": "k8s深772"
+    "slug": "k8s深772",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0773",
@@ -16230,7 +17031,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s深773\n\nK8s深入",
-    "slug": "k8s深773"
+    "slug": "k8s深773",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0774",
@@ -16251,7 +17053,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s深774\n\nK8s深入",
-    "slug": "k8s深774"
+    "slug": "k8s深774",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0775",
@@ -16272,7 +17075,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s深775\n\nK8s深入",
-    "slug": "k8s深775"
+    "slug": "k8s深775",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0776",
@@ -16293,7 +17097,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s深776\n\nK8s深入",
-    "slug": "k8s深776"
+    "slug": "k8s深776",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0777",
@@ -16314,7 +17119,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s深777\n\nK8s深入",
-    "slug": "k8s深777"
+    "slug": "k8s深777",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0778",
@@ -16335,7 +17141,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s深778\n\nK8s深入",
-    "slug": "k8s深778"
+    "slug": "k8s深778",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0779",
@@ -16356,7 +17163,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s深779\n\nK8s深入",
-    "slug": "k8s深779"
+    "slug": "k8s深779",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0780",
@@ -16377,7 +17185,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s深780\n\nK8s深入",
-    "slug": "k8s深780"
+    "slug": "k8s深780",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0781",
@@ -16398,7 +17207,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s深781\n\nK8s深入",
-    "slug": "k8s深781"
+    "slug": "k8s深781",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0782",
@@ -16419,7 +17229,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s深782\n\nK8s深入",
-    "slug": "k8s深782"
+    "slug": "k8s深782",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0783",
@@ -16440,7 +17251,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s深783\n\nK8s深入",
-    "slug": "k8s深783"
+    "slug": "k8s深783",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0784",
@@ -16461,7 +17273,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s深784\n\nK8s深入",
-    "slug": "k8s深784"
+    "slug": "k8s深784",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0785",
@@ -16482,7 +17295,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s深785\n\nK8s深入",
-    "slug": "k8s深785"
+    "slug": "k8s深785",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0786",
@@ -16503,7 +17317,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s深786\n\nK8s深入",
-    "slug": "k8s深786"
+    "slug": "k8s深786",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0787",
@@ -16524,7 +17339,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s深787\n\nK8s深入",
-    "slug": "k8s深787"
+    "slug": "k8s深787",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0788",
@@ -16545,7 +17361,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s深788\n\nK8s深入",
-    "slug": "k8s深788"
+    "slug": "k8s深788",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0789",
@@ -16566,7 +17383,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s深789\n\nK8s深入",
-    "slug": "k8s深789"
+    "slug": "k8s深789",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0790",
@@ -16587,7 +17405,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s深790\n\nK8s深入",
-    "slug": "k8s深790"
+    "slug": "k8s深790",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0791",
@@ -16608,7 +17427,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s深791\n\nK8s深入",
-    "slug": "k8s深791"
+    "slug": "k8s深791",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0792",
@@ -16629,7 +17449,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s深792\n\nK8s深入",
-    "slug": "k8s深792"
+    "slug": "k8s深792",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0793",
@@ -16650,7 +17471,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s深793\n\nK8s深入",
-    "slug": "k8s深793"
+    "slug": "k8s深793",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0794",
@@ -16671,7 +17493,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s深794\n\nK8s深入",
-    "slug": "k8s深794"
+    "slug": "k8s深794",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0795",
@@ -16692,7 +17515,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s深795\n\nK8s深入",
-    "slug": "k8s深795"
+    "slug": "k8s深795",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0796",
@@ -16713,7 +17537,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s深796\n\nK8s深入",
-    "slug": "k8s深796"
+    "slug": "k8s深796",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0797",
@@ -16734,7 +17559,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s深797\n\nK8s深入",
-    "slug": "k8s深797"
+    "slug": "k8s深797",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0798",
@@ -16755,7 +17581,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s深798\n\nK8s深入",
-    "slug": "k8s深798"
+    "slug": "k8s深798",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0799",
@@ -16776,7 +17603,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s深799\n\nK8s深入",
-    "slug": "k8s深799"
+    "slug": "k8s深799",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0800",
@@ -16797,7 +17625,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s深800\n\nK8s深入",
-    "slug": "k8s深800"
+    "slug": "k8s深800",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0801",
@@ -16818,7 +17647,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s深801\n\nK8s深入",
-    "slug": "k8s深801"
+    "slug": "k8s深801",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0802",
@@ -16839,7 +17669,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s深802\n\nK8s深入",
-    "slug": "k8s深802"
+    "slug": "k8s深802",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0803",
@@ -16860,7 +17691,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s深803\n\nK8s深入",
-    "slug": "k8s深803"
+    "slug": "k8s深803",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0804",
@@ -16881,7 +17713,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s深804\n\nK8s深入",
-    "slug": "k8s深804"
+    "slug": "k8s深804",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0805",
@@ -16902,7 +17735,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s深805\n\nK8s深入",
-    "slug": "k8s深805"
+    "slug": "k8s深805",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0806",
@@ -16923,7 +17757,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s深806\n\nK8s深入",
-    "slug": "k8s深806"
+    "slug": "k8s深806",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0807",
@@ -16944,7 +17779,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s深807\n\nK8s深入",
-    "slug": "k8s深807"
+    "slug": "k8s深807",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0808",
@@ -16965,7 +17801,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s深808\n\nK8s深入",
-    "slug": "k8s深808"
+    "slug": "k8s深808",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0809",
@@ -16986,7 +17823,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s深809\n\nK8s深入",
-    "slug": "k8s深809"
+    "slug": "k8s深809",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0810",
@@ -17007,7 +17845,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s深810\n\nK8s深入",
-    "slug": "k8s深810"
+    "slug": "k8s深810",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0811",
@@ -17028,7 +17867,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s深811\n\nK8s深入",
-    "slug": "k8s深811"
+    "slug": "k8s深811",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0812",
@@ -17049,7 +17889,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s深812\n\nK8s深入",
-    "slug": "k8s深812"
+    "slug": "k8s深812",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0813",
@@ -17070,7 +17911,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s深813\n\nK8s深入",
-    "slug": "k8s深813"
+    "slug": "k8s深813",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0814",
@@ -17091,7 +17933,8 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s深814\n\nK8s深入",
-    "slug": "k8s深814"
+    "slug": "k8s深814",
+    "editorialStatus": "draft"
   },
   {
     "id": "k8-kp-0815",
@@ -17112,6 +17955,7 @@
     "relatedCases": [],
     "glossary": [],
     "contentMarkdown": "# K8s深815\n\nK8s深入",
-    "slug": "k8s深815"
+    "slug": "k8s深815",
+    "editorialStatus": "draft"
   }
 ]

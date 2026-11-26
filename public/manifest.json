@@ -1,6 +1,7 @@
 {
-  "short_name": "OpenSkill Module",
-  "name": "OpenSkill Galaxy — 学习自测模块",
+  "short_name": "Kubernetes与容",
+  "name": "OpenSkill Galaxy — Kubernetes与容器编排基础",
+  "description": "面向DockerLinux云计算和后端部署学习者的K8sPodDeploymentServiceIngressConfigMapSecretVolumeNamespaceHelm日志排错与云原生项目部署训练。",
   "icons": [
     {
       "src": "favicon.svg",
@@ -8,9 +9,10 @@
       "sizes": "any"
     }
   ],
-  "start_url": ".",
-  "background_color": "#fbfbfd",
-  "theme_color": "#4f46e5",
+  "start_url": "/module-kubernetes-basic/",
+  "scope": "/module-kubernetes-basic/",
+  "background_color": "#f4f5fa",
+  "theme_color": "#3039c9",
   "display": "standalone",
   "orientation": "portrait"
 }

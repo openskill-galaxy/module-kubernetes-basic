@@ -3,7 +3,7 @@
   "slug": "module-kubernetes-basic",
   "title": "Kubernetes与容器编排基础",
   "subtitle": "面向Docker和云原生学习者",
-  "description": "面向DockerLinux云计算和后端部署学习者的K8sPodDeploymentServiceIngressConfigMapSecretVolumeNamespaceHelm日志排错与云原生项目部署训练。",
+  "description": "面向有 Docker 或 Linux 基础的学习者，练习 Pod、Deployment、Service 与 Ingress 的使用，以及配置管理、存储和部署排错。",
   "version": "2.0.0",
   "license": "MIT",
   "authors": [
@@ -27,15 +27,15 @@
   "portalUrl": "https://openskill-galaxy.github.io/",
   "status": "stable",
   "stats": {
-    "courses": 2,
-    "lessons": 4,
-    "knowledgePoints": 815,
-    "questions": 24,
-    "cases": 260,
+    "courses": 4,
+    "lessons": 8,
+    "knowledgePoints": 15,
+    "questions": 28,
+    "cases": 1,
     "exams": 3,
     "routes": 2,
-    "glossary": 360,
-    "faqs": 210,
-    "tags": 357
+    "glossary": 0,
+    "faqs": 1,
+    "tags": 84
   }
 }

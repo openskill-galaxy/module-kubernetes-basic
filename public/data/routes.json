@@ -2,58 +2,100 @@
   {
     "id": "mod-kubernetes-basic-route-1",
     "slug": "professional-path",
-    "title": "Kubernetes与容器编排基础 专业级成长路线",
-    "summary": "带您由浅入深、由原理到实战系统通关 Kubernetes与容器编排基础 核心要点。",
+    "title": "Kubernetes 生产编排与排障完整路线",
+    "summary": "从控制平面与声明式循环、Service/Ingress 与配置安全，到探针/QoS/HPA、StatefulSet 与线上排障的完整路径。",
     "steps": [
       {
         "order": 1,
-        "title": "容器的生命周期与运行控制",
-        "description": "学习课时: 深入学习 docker run, start, stop, kill 等命令的底层区别。",
+        "title": "控制平面架构与声明式 Reconcile 循环",
+        "description": "建立 K8s 核心组件协作与声明式调谐心智模型。",
         "courseId": "mod-kubernetes-basic-c-1",
         "lessonId": "mod-kubernetes-basic-l-1"
       },
       {
         "order": 2,
-        "title": "日志查看与交互式终端执行",
-        "description": "学习课时: 使用 docker logs, exec 命令排查容器内进程状态。",
+        "title": "Pod 共享机制与 Deployment 滚动升级",
+        "description": "掌握 Pod 协作模型与零停机滚动升级/秒级回滚。",
         "courseId": "mod-kubernetes-basic-c-1",
         "lessonId": "mod-kubernetes-basic-l-2"
       },
       {
         "order": 3,
-        "title": "Dockerfile 指令深入解析",
-        "description": "学习课时: 全面掌握 FROM, RUN, CMD, ENTRYPOINT, COPY 等核心指令编写。",
+        "title": "Service 服务发现、kube-proxy 与 Ingress 路由",
+        "description": "打通集群内服务发现与外部七层 HTTPS 入口。",
         "courseId": "mod-kubernetes-basic-c-2",
         "lessonId": "mod-kubernetes-basic-l-3"
       },
       {
         "order": 4,
-        "title": "多阶段构建 (Multi-stage) 最佳实践",
-        "description": "学习课时: 如何将镜像体积缩小 90% 以上的生产级构建优化方案。",
+        "title": "ConfigMap 与 Secret 配置解耦与安全边界",
+        "description": "规避 Secret 明文风险并掌握配置挂载热更新。",
         "courseId": "mod-kubernetes-basic-c-2",
         "lessonId": "mod-kubernetes-basic-l-4"
+      },
+      {
+        "order": 5,
+        "title": "三大健康探针：Startup、Readiness 与 Liveness",
+        "description": "正确配置探针，杜绝 Liveness 误杀引发雪崩。",
+        "courseId": "mod-kubernetes-basic-c-3",
+        "lessonId": "mod-kubernetes-basic-l-5"
+      },
+      {
+        "order": 6,
+        "title": "Requests/Limits、QoS 分级与 HPA 自动伸缩",
+        "description": "掌握资源配额、驱逐优先级与自动扩缩容。",
+        "courseId": "mod-kubernetes-basic-c-3",
+        "lessonId": "mod-kubernetes-basic-l-6"
+      },
+      {
+        "order": 7,
+        "title": "StatefulSet、PV/PVC 与有状态服务编排",
+        "description": "理解稳定网络标识与独立持久化存储卷绑定。",
+        "courseId": "mod-kubernetes-basic-c-4",
+        "lessonId": "mod-kubernetes-basic-l-7"
+      },
+      {
+        "order": 8,
+        "title": "线上 K8s 故障排障三板斧：Pending / CrashLoop / OOM",
+        "description": "掌握高频线上异常的 5 分钟标准排障流程。",
+        "courseId": "mod-kubernetes-basic-c-4",
+        "lessonId": "mod-kubernetes-basic-l-8"
       }
     ]
   },
   {
     "id": "mod-kubernetes-basic-route-2",
     "slug": "quick-start-path",
-    "title": "Kubernetes与容器编排基础 快速通关极速路线",
-    "summary": "专为快速开发或面试突击设计的速成学习路径。",
+    "title": "Kubernetes 业务上线与排障 4 课速成路线",
+    "summary": "聚焦开发与运维最常用的 Deployment 发布、Service/Ingress、健康探针与线上排障。",
     "steps": [
       {
         "order": 1,
-        "title": "容器的生命周期与运行控制",
-        "description": "学习课时: 深入学习 docker run, start, stop, kill 等命令的底层区别。",
+        "title": "Pod 共享机制与 Deployment 滚动升级",
+        "description": "掌握日常发布与异常一键回滚。",
         "courseId": "mod-kubernetes-basic-c-1",
-        "lessonId": "mod-kubernetes-basic-l-1"
+        "lessonId": "mod-kubernetes-basic-l-2"
+      },
+      {
+        "order": 2,
+        "title": "Service 服务发现、kube-proxy 与 Ingress 路由",
+        "description": "解决服务互调与外网域名接入。",
+        "courseId": "mod-kubernetes-basic-c-2",
+        "lessonId": "mod-kubernetes-basic-l-3"
       },
       {
         "order": 3,
-        "title": "Dockerfile 指令深入解析",
-        "description": "学习课时: 全面掌握 FROM, RUN, CMD, ENTRYPOINT, COPY 等核心指令编写。",
-        "courseId": "mod-kubernetes-basic-c-2",
-        "lessonId": "mod-kubernetes-basic-l-3"
+        "title": "三大健康探针：Startup、Readiness 与 Liveness",
+        "description": "保障服务零丢包滚动发布与自愈。",
+        "courseId": "mod-kubernetes-basic-c-3",
+        "lessonId": "mod-kubernetes-basic-l-5"
+      },
+      {
+        "order": 4,
+        "title": "线上 K8s 故障排障三板斧：Pending / CrashLoop / OOM",
+        "description": "快速定位 Pod 异常与流量不通。",
+        "courseId": "mod-kubernetes-basic-c-4",
+        "lessonId": "mod-kubernetes-basic-l-8"
       }
     ]
   }
